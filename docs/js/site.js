@@ -412,7 +412,8 @@ function about() {
   <div><h2>Accessibility</h2><p>Text size, contrast, colour theme and motion can be set under Display. Section views and the three-dimensional specimen views respond to the arrow keys, and every region shown in three dimensions is also listed as text. Charts are accompanied by data tables, and spectrograms carry text descriptions.</p><h2>Source code</h2><p><a href="${GH}">${GH.replace('https://', '')}</a></p>
     <h2>Corrections and contact</h2><p>Corrections, missing attributions and suggestions for datasets are received through the <a href="${GH}/issues">issue tracker</a> of the repository.</p></div></div>
   <section style="margin-bottom:3rem"><h2>Version</h2><p>Version ${RELEASES[0][0]}, updated ${RELEASES[0][1]}.</p>
-    <div class="tbl"><table><thead><tr><th>Version</th><th>Date</th><th>Changes</th></tr></thead><tbody>${RELEASES.map(r => `<tr><td>${r[0]}</td><td style="white-space:nowrap">${r[1]}</td><td>${esc(r[2])}</td></tr>`).join('')}</tbody></table></div></section></div>`;
+    <div class="tbl"><table><thead><tr><th>Version</th><th>Date</th><th>Changes</th></tr></thead><tbody>${RELEASES.map(r => `<tr><td>${r[0]}</td><td style="white-space:nowrap">${r[1]}</td><td>${esc(r[2])}</td></tr>`).join('')}</tbody></table></div></section>
+  <section class="text" style="margin-bottom:3rem" aria-labelledby="about-creator"><h2 id="about-creator">About the Creator</h2><p>Animal Communication &amp; Neuroscience is an independent project developed by Jordan Lopez, an undergraduate student studying Computational Neuroscience and Cognitive Science at the University of Southern California. The project brings together publicly available recordings, anatomical datasets, and computational analyses to explore how different species produce, perceive, and learn communication signals, with particular emphasis on auditory processing and vocal learning.</p><p class="muted">&copy; 2026 Jordan Lopez.</p></section></div>`;
 }
 
 route();
