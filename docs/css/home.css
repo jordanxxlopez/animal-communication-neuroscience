@@ -10,7 +10,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .h-chip{display:flex;align-items:center;gap:.5rem;font:inherit;font-size:.93rem;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:999px;padding:4px 14px 4px 4px;box-shadow:0 1px 2px rgba(0,0,0,.05);cursor:pointer;transition:border-color .2s,background .2s,color .2s}
 .h-chip img{width:30px;height:30px;border-radius:50%;object-fit:cover}
 .h-chip:hover{border-color:var(--accent);color:var(--accent)}
-.h-chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.h-chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
 @media (max-width:640px){.h-picker{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px 1.2rem;padding:0 16px}.h-chip{flex:0 0 auto;white-space:nowrap}}
 
 /* spectrogram bands (always dark: the magma colour scale needs a black ground) */
@@ -45,15 +45,15 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .h-step .n{color:var(--accent);font-weight:600;font-size:.92rem}
 .h-step h3{font-size:clamp(1.6rem,1.2rem + 1.5vw,2.4rem);line-height:1.1;letter-spacing:-.03em;margin:.4rem 0 .8rem}
 .h-step p{color:var(--ink-2);max-width:42ch}
-.h-play{align-self:flex-start;display:inline-flex;align-items:center;gap:.6rem;font:inherit;font-weight:600;border:0;background:var(--accent);color:#fff;padding:.62rem 1.1rem;border-radius:999px;cursor:pointer}
+.h-play{align-self:flex-start;display:inline-flex;align-items:center;gap:.6rem;font:inherit;font-weight:600;border:0;background:var(--accent);color:var(--bg);padding:.62rem 1.1rem;border-radius:999px;cursor:pointer}
 .h-play[aria-pressed=true]{background:var(--ink)}
 .h-play svg{width:12px;height:12px}
 .h-stage{position:sticky;top:calc(var(--top-h,60px) + 24px);height:calc(100vh - var(--top-h,60px) - 50px)}
 .h-panel{position:absolute;inset:0;display:grid;align-content:center;gap:.6rem;margin:0;opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s;pointer-events:none}
 .h-panel.on{opacity:1;transform:none;pointer-events:auto}
-.h-spec{position:relative;border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:#fff}
+.h-spec{position:relative;border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:#000004}
 .h-spec canvas{display:block;width:100%;height:260px}
-.h-spec .scale{color:var(--ink-3);left:8px;right:auto;text-align:left}
+.h-spec .scale{color:#b9b9b4;left:8px;right:auto;text-align:left}
 .h-photo{border-radius:8px;overflow:hidden;aspect-ratio:4/3}.h-photo img{width:100%;height:100%;object-fit:cover}
 .h-scans{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .h-scans a{display:block;background:var(--coal);border-radius:6px;overflow:hidden;color:#cfcfca;text-decoration:none;font-size:.75rem}

@@ -94,7 +94,7 @@ export function renderHome(main, {SPECIES, SP, sounds, hasAtlas, cited, refList,
   // ---------- sound: one player at a time
   const $ = s => main.querySelector(s), $$ = s => [...main.querySelectorAll(s)];
   const magma = {cmap: 'magma', bg: [0, 0, 4]};
-  const hero = new LiveSpectrogram($('#h-spec'), magma), step = new LiveSpectrogram($('#h-step-spec'), {ink: [37, 78, 160]}), wallP = new LiveSpectrogram($('#h-wall-spec'), magma);
+  const hero = new LiveSpectrogram($('#h-spec'), magma), step = new LiveSpectrogram($('#h-step-spec'), magma), wallP = new LiveSpectrogram($('#h-wall-spec'), magma);
   const players = [hero, step, wallP];
   let liveTimer = 0;
   const idle = () => {

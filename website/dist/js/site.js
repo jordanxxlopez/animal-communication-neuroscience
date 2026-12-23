@@ -3,7 +3,7 @@ import {NEWREFS, FINCH_PARTS, FINCH_GROUPS} from './chapters.js?v=20261117a';
 import {MORE_REFS, MORE_SPECIES, MORE_ATLASES, FINCH_SECTIONS, FINCH_FACTS, CHAPTER_PLAN} from './species.js?v=20261117a';
 import * as charts from './charts.js?v=20261117a';
 import * as M from './models.js?v=20261117a';
-import {renderHome, teardown as homeTeardown} from './home.js?v=20261113c';
+import {renderHome, teardown as homeTeardown} from './home.js?v=20261223a';
 import {ARTICLES, EX_REFS, articleCards, renderIndex as explainedIndex, renderArticle, teardown as exTeardown} from './explained.js?v=20261113d';
 
 const V = '20261117a';
