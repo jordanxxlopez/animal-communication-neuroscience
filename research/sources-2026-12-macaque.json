@@ -1,0 +1,58 @@
+[
+ {
+  "path": "data/raw/rhesus-macaque/tpl-NMT31Sym_res-1_desc-brain_T1w.nii.gz",
+  "url": "https://templateflow.s3.amazonaws.com/tpl-NMT31Sym/tpl-NMT31Sym_res-1_desc-brain_T1w.nii.gz",
+  "bytes": 8392909,
+  "sha256": "5c448d5674ddc17ab379cc12c6180ee3a7d55cfdbbdf76a9aff02e509df2d63f",
+  "licence": "CC0 1.0"
+ },
+ {
+  "path": "data/raw/rhesus-macaque/tpl-NMT31Sym_atlas-CHARM_scale-6_res-1_dseg.nii.gz",
+  "url": "https://templateflow.s3.amazonaws.com/tpl-NMT31Sym/tpl-NMT31Sym_atlas-CHARM_scale-6_res-1_dseg.nii.gz",
+  "bytes": 559900,
+  "sha256": "b3ddc554a3a521945410eb28a6bf3a34a19b1051ff14ec23feeff737ae5d8cb7",
+  "licence": "CC0 1.0"
+ },
+ {
+  "path": "data/raw/rhesus-macaque/tpl-NMT31Sym_atlas-SARM_scale-6_res-1_dseg.nii.gz",
+  "url": "https://templateflow.s3.amazonaws.com/tpl-NMT31Sym/tpl-NMT31Sym_atlas-SARM_scale-6_res-1_dseg.nii.gz",
+  "bytes": 312895,
+  "sha256": "ac8c11ce12303c37e37ffc05079514fe4b2994ee468171164938b61e1a0f0053",
+  "licence": "CC0 1.0"
+ },
+ {
+  "path": "data/raw/rhesus-macaque/tpl-NMT31Sym_res-1_desc-brain_mask.nii.gz",
+  "url": "https://templateflow.s3.amazonaws.com/tpl-NMT31Sym/tpl-NMT31Sym_res-1_desc-brain_mask.nii.gz",
+  "bytes": 149504,
+  "sha256": "01c5fd9b4549a7c4e25f462a51e616d01e9e305b85476d17ba21024cb6f9af32",
+  "licence": "CC0 1.0"
+ },
+ {
+  "path": "data/raw/rhesus-macaque/tpl-NMT31Sym_atlas-CHARM_dseg.tsv",
+  "url": "https://templateflow.s3.amazonaws.com/tpl-NMT31Sym/tpl-NMT31Sym_atlas-CHARM_dseg.tsv",
+  "bytes": 9151,
+  "sha256": "bbfe112ace31a1fc04c6659f3fb9fd4bd9c66e58bc6755e4998ade3b0fe4fd68",
+  "licence": "CC0 1.0"
+ },
+ {
+  "path": "data/raw/rhesus-macaque/tpl-NMT31Sym_atlas-SARM_dseg.tsv",
+  "url": "https://templateflow.s3.amazonaws.com/tpl-NMT31Sym/tpl-NMT31Sym_atlas-SARM_dseg.tsv",
+  "bytes": 11180,
+  "sha256": "dd42080bcaf1c09a5e94e63b9372d85d108c8f575417e1b7fbc6ec705ae9ba77",
+  "licence": "CC0 1.0"
+ },
+ {
+  "path": "data/raw/rhesus-macaque/Fukushima2015.zip",
+  "url": "https://zenodo.org/api/records/4945428/files/Fukushima2015.zip/content",
+  "bytes": 132146894,
+  "sha256": "a7cea538560195d3e70a41c2763ae7320ff0a3118ddb840988e4c09aa629bd15",
+  "licence": "CC0 1.0"
+ },
+ {
+  "path": "data/raw/rhesus-macaque/442814899.jpg",
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442814899/original.jpg",
+  "bytes": 2061806,
+  "sha256": "d85cee4345d80c67cdea0b5578a823b0fd4f071460d5d24c2a1572ed3368bde6",
+  "licence": "CC0 1.0"
+ }
+]

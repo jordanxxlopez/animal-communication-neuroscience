@@ -110,5 +110,19 @@
   "url": "https://doi.org/10.1073/pnas.2314017121",
   "licence": "CC BY 4.0",
   "use": "Two recordings, three videos, photograph"
+ },
+ {
+  "species": "rhesus-macaque",
+  "name": "NIMH Macaque Template v2.0 (symmetric) with CHARM and SARM, TemplateFlow NMT31Sym",
+  "url": "https://github.com/templateflow/tpl-NMT31Sym",
+  "licence": "CC0 1.0",
+  "use": "Brain atlas sections and surfaces"
+ },
+ {
+  "species": "rhesus-macaque",
+  "name": "Fukushima et al. (2015) coo call recordings",
+  "url": "https://zenodo.org/records/4945428",
+  "licence": "CC0 1.0",
+  "use": "Recordings"
  }
 ]

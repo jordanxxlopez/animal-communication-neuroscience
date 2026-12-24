@@ -1,0 +1,3486 @@
+{
+ "species": "rhesus-macaque",
+ "title": "NIMH Macaque Template v2.0 with the CHARM and SARM atlases",
+ "dims": [
+  122,
+  153,
+  112
+ ],
+ "spacing_mm": [
+  0.5,
+  0.5,
+  0.5
+ ],
+ "view": {
+  "up": "+z",
+  "names": {
+   "x": "Sagittal",
+   "y": "Coronal",
+   "z": "Horizontal"
+  },
+  "ends": {
+   "x": [
+    "L",
+    "R"
+   ],
+   "y": [
+    "P",
+    "A"
+   ],
+   "z": [
+    "V",
+    "D"
+   ]
+  }
+ },
+ "flip_display": {
+  "y": true,
+  "z": true
+ },
+ "images": [
+  {
+   "file": "image-t1.u8.gz",
+   "name": "Average T1-weighted MRI of 31 macaques (NMT v2.0, symmetric)",
+   "window_source_units": [
+    27.0,
+    922.375
+   ],
+   "kind": "measured average"
+  }
+ ],
+ "labels": {
+  "file": "labels.u16.gz",
+  "dtype": "uint16",
+  "count": 340
+ },
+ "regions": [
+  {
+   "index": 1,
+   "source_id": 4,
+   "atlas": "CHARM",
+   "acronym": "area_32",
+   "name": "Area 32",
+   "color": "#5e7fd1",
+   "voxels_source_grid": 11726,
+   "volume_mm3": 183.2188
+  },
+  {
+   "index": 2,
+   "source_id": 5,
+   "atlas": "CHARM",
+   "acronym": "area_25",
+   "name": "Subgenual cortex",
+   "color": "#a4e549",
+   "voxels_source_grid": 4210,
+   "volume_mm3": 65.7812
+  },
+  {
+   "index": 3,
+   "source_id": 8,
+   "atlas": "CHARM",
+   "acronym": "area_24a",
+   "name": "Area 24a",
+   "color": "#d179c6",
+   "voxels_source_grid": 2162,
+   "volume_mm3": 33.7812
+  },
+  {
+   "index": 4,
+   "source_id": 9,
+   "atlas": "CHARM",
+   "acronym": "area_24b",
+   "name": "Area 24b",
+   "color": "#67e5d0",
+   "voxels_source_grid": 9740,
+   "volume_mm3": 152.1875
+  },
+  {
+   "index": 5,
+   "source_id": 10,
+   "atlas": "CHARM",
+   "acronym": "area_24c",
+   "name": "Area 24c",
+   "color": "#d18f42",
+   "voxels_source_grid": 25204,
+   "volume_mm3": 393.8125
+  },
+  {
+   "index": 6,
+   "source_id": 13,
+   "atlas": "CHARM",
+   "acronym": "area_24a_prime",
+   "name": "Area 24a'",
+   "color": "#9d85e5",
+   "voxels_source_grid": 2132,
+   "volume_mm3": 33.3125
+  },
+  {
+   "index": 7,
+   "source_id": 14,
+   "atlas": "CHARM",
+   "acronym": "area_24b_prime",
+   "name": "Area 24b'",
+   "color": "#63d15e",
+   "voxels_source_grid": 7174,
+   "volume_mm3": 112.0938
+  },
+  {
+   "index": 8,
+   "source_id": 15,
+   "atlas": "CHARM",
+   "acronym": "area_24c_prime",
+   "name": "Area 24c'",
+   "color": "#e5497d",
+   "voxels_source_grid": 14806,
+   "volume_mm3": 231.3438
+  },
+  {
+   "index": 9,
+   "source_id": 19,
+   "atlas": "CHARM",
+   "acronym": "area_10mr",
+   "name": "Rostral medial frontal pole",
+   "color": "#79b0d1",
+   "voxels_source_grid": 13518,
+   "volume_mm3": 211.2188
+  },
+  {
+   "index": 10,
+   "source_id": 20,
+   "atlas": "CHARM",
+   "acronym": "area_10mc",
+   "name": "Caudal medial frontal pole",
+   "color": "#dbe567",
+   "voxels_source_grid": 10490,
+   "volume_mm3": 163.9062
+  },
+  {
+   "index": 11,
+   "source_id": 21,
+   "atlas": "CHARM",
+   "acronym": "area_10o",
+   "name": "Orbital frontal pole",
+   "color": "#b342d1",
+   "voxels_source_grid": 6110,
+   "volume_mm3": 95.4688
+  },
+  {
+   "index": 12,
+   "source_id": 23,
+   "atlas": "CHARM",
+   "acronym": "area_14r",
+   "name": "Rostral gyrus rectus",
+   "color": "#85e5b5",
+   "voxels_source_grid": 3948,
+   "volume_mm3": 61.6875
+  },
+  {
+   "index": 13,
+   "source_id": 24,
+   "atlas": "CHARM",
+   "acronym": "area_14c",
+   "name": "Caudal gyrus rectus",
+   "color": "#d1755e",
+   "voxels_source_grid": 5052,
+   "volume_mm3": 78.9375
+  },
+  {
+   "index": 14,
+   "source_id": 28,
+   "atlas": "CHARM",
+   "acronym": "area_11m",
+   "name": "Medial area 11",
+   "color": "#4956e5",
+   "voxels_source_grid": 8448,
+   "volume_mm3": 132.0
+  },
+  {
+   "index": 15,
+   "source_id": 29,
+   "atlas": "CHARM",
+   "acronym": "area_11l",
+   "name": "Lateral area 11",
+   "color": "#9ad179",
+   "voxels_source_grid": 9246,
+   "volume_mm3": 144.4688
+  },
+  {
+   "index": 16,
+   "source_id": 31,
+   "atlas": "CHARM",
+   "acronym": "area_13a/b",
+   "name": "Areas 13a and 13b",
+   "color": "#e567bb",
+   "voxels_source_grid": 15886,
+   "volume_mm3": 248.2188
+  },
+  {
+   "index": 17,
+   "source_id": 32,
+   "atlas": "CHARM",
+   "acronym": "area_13m",
+   "name": "Medial area 13",
+   "color": "#42cbd1",
+   "voxels_source_grid": 22330,
+   "volume_mm3": 348.9062
+  },
+  {
+   "index": 18,
+   "source_id": 33,
+   "atlas": "CHARM",
+   "acronym": "area_13l",
+   "name": "Lateral area 13",
+   "color": "#e5cd85",
+   "voxels_source_grid": 15438,
+   "volume_mm3": 241.2188
+  },
+  {
+   "index": 19,
+   "source_id": 35,
+   "atlas": "CHARM",
+   "acronym": "area_12m",
+   "name": "Medial area 12",
+   "color": "#925ed1",
+   "voxels_source_grid": 10506,
+   "volume_mm3": 164.1562
+  },
+  {
+   "index": 20,
+   "source_id": 36,
+   "atlas": "CHARM",
+   "acronym": "area_12o",
+   "name": "Orbital area 12",
+   "color": "#49e562",
+   "voxels_source_grid": 8788,
+   "volume_mm3": 137.3125
+  },
+  {
+   "index": 21,
+   "source_id": 39,
+   "atlas": "CHARM",
+   "acronym": "Iam/Iapm",
+   "name": "Medial agranular insular region",
+   "color": "#d17984",
+   "voxels_source_grid": 3094,
+   "volume_mm3": 48.3438
+  },
+  {
+   "index": 22,
+   "source_id": 41,
+   "atlas": "CHARM",
+   "acronym": "Iai",
+   "name": "Intermediate agranular insula area",
+   "color": "#679ce5",
+   "voxels_source_grid": 10430,
+   "volume_mm3": 162.9688
+  },
+  {
+   "index": 23,
+   "source_id": 42,
+   "atlas": "CHARM",
+   "acronym": "Ial",
+   "name": "Lateral agranular insula area",
+   "color": "#a8d142",
+   "voxels_source_grid": 6142,
+   "volume_mm3": 95.9688
+  },
+  {
+   "index": 24,
+   "source_id": 43,
+   "atlas": "CHARM",
+   "acronym": "Iapl",
+   "name": "Posterior lateral agranular insula area",
+   "color": "#e585e5",
+   "voxels_source_grid": 2024,
+   "volume_mm3": 31.625
+  },
+  {
+   "index": 25,
+   "source_id": 45,
+   "atlas": "CHARM",
+   "acronym": "AON/TTv",
+   "name": "Anterior olfactory cortex",
+   "color": "#5ed1af",
+   "voxels_source_grid": 3282,
+   "volume_mm3": 51.2812
+  },
+  {
+   "index": 26,
+   "source_id": 46,
+   "atlas": "CHARM",
+   "acronym": "OT/Pir",
+   "name": "Posterior olfactory cortex",
+   "color": "#e58949",
+   "voxels_source_grid": 326,
+   "volume_mm3": 5.0938
+  },
+  {
+   "index": 27,
+   "source_id": 48,
+   "atlas": "CHARM",
+   "acronym": "G",
+   "name": "Gustatory cortex",
+   "color": "#8379d1",
+   "voxels_source_grid": 5136,
+   "volume_mm3": 80.25
+  },
+  {
+   "index": 28,
+   "source_id": 49,
+   "atlas": "CHARM",
+   "acronym": "PrCO",
+   "name": "Precentral operular area",
+   "color": "#7ce567",
+   "voxels_source_grid": 12282,
+   "volume_mm3": 191.9062
+  },
+  {
+   "index": 29,
+   "source_id": 52,
+   "atlas": "CHARM",
+   "acronym": "area_8Ad",
+   "name": "Dorsal periarcuate area 8A",
+   "color": "#d14284",
+   "voxels_source_grid": 9634,
+   "volume_mm3": 150.5312
+  },
+  {
+   "index": 30,
+   "source_id": 53,
+   "atlas": "CHARM",
+   "acronym": "area_8Av",
+   "name": "Ventral periarcuate area 8A",
+   "color": "#85cde5",
+   "voxels_source_grid": 3886,
+   "volume_mm3": 60.7188
+  },
+  {
+   "index": 31,
+   "source_id": 56,
+   "atlas": "CHARM",
+   "acronym": "area_8Bd",
+   "name": "Dorsal area 8B",
+   "color": "#d1cb5e",
+   "voxels_source_grid": 13826,
+   "volume_mm3": 216.0312
+  },
+  {
+   "index": 32,
+   "source_id": 57,
+   "atlas": "CHARM",
+   "acronym": "area_8Bm",
+   "name": "Medial area 8B",
+   "color": "#b049e5",
+   "voxels_source_grid": 8814,
+   "volume_mm3": 137.7188
+  },
+  {
+   "index": 33,
+   "source_id": 58,
+   "atlas": "CHARM",
+   "acronym": "area_8Bs",
+   "name": "Arcuate sulcus area 8B",
+   "color": "#79d199",
+   "voxels_source_grid": 13732,
+   "volume_mm3": 214.5625
+  },
+  {
+   "index": 34,
+   "source_id": 61,
+   "atlas": "CHARM",
+   "acronym": "area_9d",
+   "name": "Dorsal area 9",
+   "color": "#e57167",
+   "voxels_source_grid": 31804,
+   "volume_mm3": 496.9375
+  },
+  {
+   "index": 35,
+   "source_id": 62,
+   "atlas": "CHARM",
+   "acronym": "area_9m",
+   "name": "Medial area 9",
+   "color": "#4261d1",
+   "voxels_source_grid": 8140,
+   "volume_mm3": 127.1875
+  },
+  {
+   "index": 36,
+   "source_id": 63,
+   "atlas": "CHARM",
+   "acronym": "area_46d",
+   "name": "Dorsal area 46",
+   "color": "#b5e585",
+   "voxels_source_grid": 36160,
+   "volume_mm3": 565.0
+  },
+  {
+   "index": 37,
+   "source_id": 67,
+   "atlas": "CHARM",
+   "acronym": "area_46f",
+   "name": "Area 46 in fundus of the principal sulcus",
+   "color": "#d15eb9",
+   "voxels_source_grid": 9190,
+   "volume_mm3": 143.5938
+  },
+  {
+   "index": 38,
+   "source_id": 68,
+   "atlas": "CHARM",
+   "acronym": "area_46v",
+   "name": "Ventral area 46",
+   "color": "#49e5d7",
+   "voxels_source_grid": 31350,
+   "volume_mm3": 489.8438
+  },
+  {
+   "index": 39,
+   "source_id": 70,
+   "atlas": "CHARM",
+   "acronym": "area_12l",
+   "name": "Lateral area 12",
+   "color": "#d1af79",
+   "voxels_source_grid": 7834,
+   "volume_mm3": 122.4062
+  },
+  {
+   "index": 40,
+   "source_id": 71,
+   "atlas": "CHARM",
+   "acronym": "area_12r",
+   "name": "Rostral area 12",
+   "color": "#9067e5",
+   "voxels_source_grid": 11268,
+   "volume_mm3": 176.0625
+  },
+  {
+   "index": 41,
+   "source_id": 74,
+   "atlas": "CHARM",
+   "acronym": "area_45a",
+   "name": "Area 45a",
+   "color": "#42d147",
+   "voxels_source_grid": 11578,
+   "volume_mm3": 180.9062
+  },
+  {
+   "index": 42,
+   "source_id": 75,
+   "atlas": "CHARM",
+   "acronym": "area_45b",
+   "name": "Area 45b",
+   "color": "#e5859d",
+   "voxels_source_grid": 9612,
+   "volume_mm3": 150.1875
+  },
+  {
+   "index": 43,
+   "source_id": 76,
+   "atlas": "CHARM",
+   "acronym": "area_44",
+   "name": "Area 44",
+   "color": "#5e9dd1",
+   "voxels_source_grid": 6318,
+   "volume_mm3": 98.7188
+  },
+  {
+   "index": 44,
+   "source_id": 79,
+   "atlas": "CHARM",
+   "acronym": "M1",
+   "name": "Primary motor cortex",
+   "color": "#cce549",
+   "voxels_source_grid": 97552,
+   "volume_mm3": 1524.25
+  },
+  {
+   "index": 45,
+   "source_id": 82,
+   "atlas": "CHARM",
+   "acronym": "PMdc",
+   "name": "Caudal dorsal premotor cortex",
+   "color": "#c579d1",
+   "voxels_source_grid": 87960,
+   "volume_mm3": 1374.375
+  },
+  {
+   "index": 46,
+   "source_id": 83,
+   "atlas": "CHARM",
+   "acronym": "PMdr",
+   "name": "Rostral dorsal premotor cortex",
+   "color": "#67e5b0",
+   "voxels_source_grid": 10312,
+   "volume_mm3": 161.125
+  },
+  {
+   "index": 47,
+   "source_id": 85,
+   "atlas": "CHARM",
+   "acronym": "F4",
+   "name": "Area F4 of ventral premotor cortex",
+   "color": "#d16b42",
+   "voxels_source_grid": 34124,
+   "volume_mm3": 533.1875
+  },
+  {
+   "index": 48,
+   "source_id": 86,
+   "atlas": "CHARM",
+   "acronym": "F5",
+   "name": "Area F5 of ventral premotor cortex",
+   "color": "#8585e5",
+   "voxels_source_grid": 55554,
+   "volume_mm3": 868.0312
+  },
+  {
+   "index": 49,
+   "source_id": 88,
+   "atlas": "CHARM",
+   "acronym": "preSMA",
+   "name": "Presupplementary motor area",
+   "color": "#80d15e",
+   "voxels_source_grid": 14728,
+   "volume_mm3": 230.125
+  },
+  {
+   "index": 50,
+   "source_id": 89,
+   "atlas": "CHARM",
+   "acronym": "SMA",
+   "name": "Supplementary motor area",
+   "color": "#e549a5",
+   "voxels_source_grid": 25146,
+   "volume_mm3": 392.9062
+  },
+  {
+   "index": 51,
+   "source_id": 93,
+   "atlas": "CHARM",
+   "acronym": "area_3a/b",
+   "name": "Areas 3a and 3b",
+   "color": "#79c6d1",
+   "voxels_source_grid": 31410,
+   "volume_mm3": 490.7812
+  },
+  {
+   "index": 52,
+   "source_id": 94,
+   "atlas": "CHARM",
+   "acronym": "areas_1-2",
+   "name": "Areas 1-2",
+   "color": "#e5cf67",
+   "voxels_source_grid": 83878,
+   "volume_mm3": 1310.5938
+  },
+  {
+   "index": 53,
+   "source_id": 95,
+   "atlas": "CHARM",
+   "acronym": "SII",
+   "name": "Secondary somatosensory cortex",
+   "color": "#8e42d1",
+   "voxels_source_grid": 36520,
+   "volume_mm3": 570.625
+  },
+  {
+   "index": 54,
+   "source_id": 98,
+   "atlas": "CHARM",
+   "acronym": "V6",
+   "name": "Visual area V6",
+   "color": "#85e59c",
+   "voxels_source_grid": 4792,
+   "volume_mm3": 74.875
+  },
+  {
+   "index": 55,
+   "source_id": 100,
+   "atlas": "CHARM",
+   "acronym": "V6Av",
+   "name": "Ventral visual area 6A",
+   "color": "#d15e63",
+   "voxels_source_grid": 4352,
+   "volume_mm3": 68.0
+  },
+  {
+   "index": 56,
+   "source_id": 101,
+   "atlas": "CHARM",
+   "acronym": "V6Ad",
+   "name": "Dorsal visual area 6A",
+   "color": "#497ee5",
+   "voxels_source_grid": 3086,
+   "volume_mm3": 48.2188
+  },
+  {
+   "index": 57,
+   "source_id": 104,
+   "atlas": "CHARM",
+   "acronym": "PEc/PEci",
+   "name": "Areas PEc and PEci",
+   "color": "#b0d179",
+   "voxels_source_grid": 19162,
+   "volume_mm3": 299.4062
+  },
+  {
+   "index": 58,
+   "source_id": 105,
+   "atlas": "CHARM",
+   "acronym": "PE",
+   "name": "Area PE",
+   "color": "#e567dc",
+   "voxels_source_grid": 13156,
+   "volume_mm3": 205.5625
+  },
+  {
+   "index": 59,
+   "source_id": 106,
+   "atlas": "CHARM",
+   "acronym": "PEa",
+   "name": "Area PEa",
+   "color": "#42d1b2",
+   "voxels_source_grid": 24890,
+   "volume_mm3": 388.9062
+  },
+  {
+   "index": 60,
+   "source_id": 108,
+   "atlas": "CHARM",
+   "acronym": "MIP",
+   "name": "Medial intraparietal area",
+   "color": "#e5b485",
+   "voxels_source_grid": 20420,
+   "volume_mm3": 319.0625
+  },
+  {
+   "index": 61,
+   "source_id": 110,
+   "atlas": "CHARM",
+   "acronym": "VIP",
+   "name": "Ventral intraparietal area",
+   "color": "#745ed1",
+   "voxels_source_grid": 15312,
+   "volume_mm3": 239.25
+  },
+  {
+   "index": 62,
+   "source_id": 111,
+   "atlas": "CHARM",
+   "acronym": "PIP",
+   "name": "Posterior intraparietal area",
+   "color": "#57e549",
+   "voxels_source_grid": 3920,
+   "volume_mm3": 61.25
+  },
+  {
+   "index": 63,
+   "source_id": 114,
+   "atlas": "CHARM",
+   "acronym": "AIP",
+   "name": "Anterior intraparietal area",
+   "color": "#d1799b",
+   "voxels_source_grid": 5402,
+   "volume_mm3": 84.4062
+  },
+  {
+   "index": 64,
+   "source_id": 116,
+   "atlas": "CHARM",
+   "acronym": "LIPd",
+   "name": "Dorsal lateral intraparietal area",
+   "color": "#67bce5",
+   "voxels_source_grid": 20294,
+   "volume_mm3": 317.0938
+  },
+  {
+   "index": 65,
+   "source_id": 117,
+   "atlas": "CHARM",
+   "acronym": "LIPv",
+   "name": "Ventral lateral intraparietal area",
+   "color": "#ccd142",
+   "voxels_source_grid": 14046,
+   "volume_mm3": 219.4688
+  },
+  {
+   "index": 66,
+   "source_id": 118,
+   "atlas": "CHARM",
+   "acronym": "LOP",
+   "name": "Lateral occipital parietal area",
+   "color": "#cc85e5",
+   "voxels_source_grid": 2882,
+   "volume_mm3": 45.0312
+  },
+  {
+   "index": 67,
+   "source_id": 119,
+   "atlas": "CHARM",
+   "acronym": "MST",
+   "name": "Medial superior temporal area",
+   "color": "#5ed191",
+   "voxels_source_grid": 19226,
+   "volume_mm3": 300.4062
+  },
+  {
+   "index": 68,
+   "source_id": 122,
+   "atlas": "CHARM",
+   "acronym": "area_7a",
+   "name": "Caudal inferior parietal lobule area 7a (Opt/PG)",
+   "color": "#e56149",
+   "voxels_source_grid": 37834,
+   "volume_mm3": 591.1562
+  },
+  {
+   "index": 69,
+   "source_id": 123,
+   "atlas": "CHARM",
+   "acronym": "area_7b",
+   "name": "Rostral inferior parietal lobule area 7b (PFG/PF)",
+   "color": "#7985d1",
+   "voxels_source_grid": 12492,
+   "volume_mm3": 195.1875
+  },
+  {
+   "index": 70,
+   "source_id": 124,
+   "atlas": "CHARM",
+   "acronym": "area_7op",
+   "name": "Parietal operculum",
+   "color": "#9de567",
+   "voxels_source_grid": 21458,
+   "volume_mm3": 335.2812
+  },
+  {
+   "index": 71,
+   "source_id": 126,
+   "atlas": "CHARM",
+   "acronym": "area_7m",
+   "name": "Area 7 (PGm) on the medial wall",
+   "color": "#d142a9",
+   "voxels_source_grid": 23430,
+   "volume_mm3": 366.0938
+  },
+  {
+   "index": 72,
+   "source_id": 129,
+   "atlas": "CHARM",
+   "acronym": "area_31",
+   "name": "Area 31",
+   "color": "#85e5e4",
+   "voxels_source_grid": 8144,
+   "volume_mm3": 127.25
+  },
+  {
+   "index": 73,
+   "source_id": 131,
+   "atlas": "CHARM",
+   "acronym": "area_23a",
+   "name": "Area 23a",
+   "color": "#d1ae5e",
+   "voxels_source_grid": 4666,
+   "volume_mm3": 72.9062
+  },
+  {
+   "index": 74,
+   "source_id": 132,
+   "atlas": "CHARM",
+   "acronym": "area_23b",
+   "name": "Area 23b",
+   "color": "#8849e5",
+   "voxels_source_grid": 14758,
+   "volume_mm3": 230.5938
+  },
+  {
+   "index": 75,
+   "source_id": 133,
+   "atlas": "CHARM",
+   "acronym": "area_23c",
+   "name": "Area 23c",
+   "color": "#79d183",
+   "voxels_source_grid": 18568,
+   "volume_mm3": 290.125
+  },
+  {
+   "index": 76,
+   "source_id": 134,
+   "atlas": "CHARM",
+   "acronym": "area_v23",
+   "name": "Area v23",
+   "color": "#e5677d",
+   "voxels_source_grid": 13298,
+   "volume_mm3": 207.7812
+  },
+  {
+   "index": 77,
+   "source_id": 136,
+   "atlas": "CHARM",
+   "acronym": "area_29",
+   "name": "Area 29",
+   "color": "#4285d1",
+   "voxels_source_grid": 2772,
+   "volume_mm3": 43.3125
+  },
+  {
+   "index": 78,
+   "source_id": 137,
+   "atlas": "CHARM",
+   "acronym": "area_30",
+   "name": "Area 30",
+   "color": "#cee585",
+   "voxels_source_grid": 2962,
+   "volume_mm3": 46.2812
+  },
+  {
+   "index": 79,
+   "source_id": 150,
+   "atlas": "CHARM",
+   "acronym": "TFO",
+   "name": "Area TFO",
+   "color": "#ca5ed1",
+   "voxels_source_grid": 8344,
+   "volume_mm3": 130.375
+  },
+  {
+   "index": 80,
+   "source_id": 151,
+   "atlas": "CHARM",
+   "acronym": "TF",
+   "name": "Area TF",
+   "color": "#49e5af",
+   "voxels_source_grid": 9416,
+   "volume_mm3": 147.125
+  },
+  {
+   "index": 81,
+   "source_id": 152,
+   "atlas": "CHARM",
+   "acronym": "TH",
+   "name": "Area TH",
+   "color": "#d19979",
+   "voxels_source_grid": 568,
+   "volume_mm3": 8.875
+  },
+  {
+   "index": 82,
+   "source_id": 156,
+   "atlas": "CHARM",
+   "acronym": "EC",
+   "name": "Caudal division of entorhinal cortex",
+   "color": "#7067e5",
+   "voxels_source_grid": 5374,
+   "volume_mm3": 83.9688
+  },
+  {
+   "index": 83,
+   "source_id": 157,
+   "atlas": "CHARM",
+   "acronym": "ECL",
+   "name": "Caudal limiting division of entorhinal cortex",
+   "color": "#62d142",
+   "voxels_source_grid": 1112,
+   "volume_mm3": 17.375
+  },
+  {
+   "index": 84,
+   "source_id": 158,
+   "atlas": "CHARM",
+   "acronym": "mid_ERh",
+   "name": "Middle entorhinal cortex",
+   "color": "#e585b6",
+   "voxels_source_grid": 4094,
+   "volume_mm3": 63.9688
+  },
+  {
+   "index": 85,
+   "source_id": 159,
+   "atlas": "CHARM",
+   "acronym": "rostral_ERh",
+   "name": "Rostral entorhinal cortex",
+   "color": "#5ebad1",
+   "voxels_source_grid": 6122,
+   "volume_mm3": 95.6562
+  },
+  {
+   "index": 86,
+   "source_id": 161,
+   "atlas": "CHARM",
+   "acronym": "area_35",
+   "name": "Area 35",
+   "color": "#e5d649",
+   "voxels_source_grid": 4428,
+   "volume_mm3": 69.1875
+  },
+  {
+   "index": 87,
+   "source_id": 163,
+   "atlas": "CHARM",
+   "acronym": "area_36c",
+   "name": "Caudal area 36",
+   "color": "#ae79d1",
+   "voxels_source_grid": 6908,
+   "volume_mm3": 107.9375
+  },
+  {
+   "index": 88,
+   "source_id": 164,
+   "atlas": "CHARM",
+   "acronym": "area_36r/p",
+   "name": "Rostral and polar area 36",
+   "color": "#67e58f",
+   "voxels_source_grid": 7832,
+   "volume_mm3": 122.375
+  },
+  {
+   "index": 89,
+   "source_id": 166,
+   "atlas": "CHARM",
+   "acronym": "TGa",
+   "name": "Agranular temporal pole",
+   "color": "#d14642",
+   "voxels_source_grid": 9766,
+   "volume_mm3": 152.5938
+  },
+  {
+   "index": 90,
+   "source_id": 169,
+   "atlas": "CHARM",
+   "acronym": "TGdd",
+   "name": "Dorsal dysgranular temporal pole",
+   "color": "#859ee5",
+   "voxels_source_grid": 9054,
+   "volume_mm3": 141.4688
+  },
+  {
+   "index": 91,
+   "source_id": 170,
+   "atlas": "CHARM",
+   "acronym": "TGvd",
+   "name": "Ventral dysgranular temporal pole",
+   "color": "#9dd15e",
+   "voxels_source_grid": 2704,
+   "volume_mm3": 42.25
+  },
+  {
+   "index": 92,
+   "source_id": 172,
+   "atlas": "CHARM",
+   "acronym": "TGdg",
+   "name": "Dorsal granular temporal pole",
+   "color": "#e549cd",
+   "voxels_source_grid": 6684,
+   "volume_mm3": 104.4375
+  },
+  {
+   "index": 93,
+   "source_id": 173,
+   "atlas": "CHARM",
+   "acronym": "TGvg",
+   "name": "Ventral granular temporal pole",
+   "color": "#79d1c4",
+   "voxels_source_grid": 2158,
+   "volume_mm3": 33.7188
+  },
+  {
+   "index": 94,
+   "source_id": 174,
+   "atlas": "CHARM",
+   "acronym": "TGsts",
+   "name": "Sts part of temporal pole",
+   "color": "#e5af67",
+   "voxels_source_grid": 10020,
+   "volume_mm3": 156.5625
+  },
+  {
+   "index": 95,
+   "source_id": 176,
+   "atlas": "CHARM",
+   "acronym": "TEO",
+   "name": "Area TEO",
+   "color": "#6a42d1",
+   "voxels_source_grid": 36396,
+   "volume_mm3": 568.6875
+  },
+  {
+   "index": 96,
+   "source_id": 180,
+   "atlas": "CHARM",
+   "acronym": "TEpv",
+   "name": "Posterior ventral area TE",
+   "color": "#86e585",
+   "voxels_source_grid": 26478,
+   "volume_mm3": 413.7188
+  },
+  {
+   "index": 97,
+   "source_id": 181,
+   "atlas": "CHARM",
+   "acronym": "TEpd",
+   "name": "Posterior dorsal area TE",
+   "color": "#d15e81",
+   "voxels_source_grid": 31748,
+   "volume_mm3": 496.0625
+  },
+  {
+   "index": 98,
+   "source_id": 183,
+   "atlas": "CHARM",
+   "acronym": "TEav",
+   "name": "Anterior ventral area TE",
+   "color": "#49a6e5",
+   "voxels_source_grid": 32650,
+   "volume_mm3": 510.1562
+  },
+  {
+   "index": 99,
+   "source_id": 184,
+   "atlas": "CHARM",
+   "acronym": "TEad",
+   "name": "Anterior dorsal area TE",
+   "color": "#c7d179",
+   "voxels_source_grid": 21036,
+   "volume_mm3": 328.6875
+  },
+  {
+   "index": 100,
+   "source_id": 186,
+   "atlas": "CHARM",
+   "acronym": "TEm",
+   "name": "Area TEm",
+   "color": "#ce67e5",
+   "voxels_source_grid": 27250,
+   "volume_mm3": 425.7812
+  },
+  {
+   "index": 101,
+   "source_id": 187,
+   "atlas": "CHARM",
+   "acronym": "TEa",
+   "name": "Area TEa",
+   "color": "#42d18d",
+   "voxels_source_grid": 11288,
+   "volume_mm3": 176.375
+  },
+  {
+   "index": 102,
+   "source_id": 190,
+   "atlas": "CHARM",
+   "acronym": "IPa",
+   "name": "Area IPa",
+   "color": "#e59b85",
+   "voxels_source_grid": 25640,
+   "volume_mm3": 400.625
+  },
+  {
+   "index": 103,
+   "source_id": 191,
+   "atlas": "CHARM",
+   "acronym": "PGa",
+   "name": "Area PGa",
+   "color": "#5e64d1",
+   "voxels_source_grid": 16960,
+   "volume_mm3": 265.0
+  },
+  {
+   "index": 104,
+   "source_id": 192,
+   "atlas": "CHARM",
+   "acronym": "FST",
+   "name": "Floor of the superior temporal area",
+   "color": "#7fe549",
+   "voxels_source_grid": 11820,
+   "volume_mm3": 184.6875
+  },
+  {
+   "index": 105,
+   "source_id": 196,
+   "atlas": "CHARM",
+   "acronym": "TPO",
+   "name": "Temporal parietooccipital associated area",
+   "color": "#d179b1",
+   "voxels_source_grid": 35922,
+   "volume_mm3": 561.2812
+  },
+  {
+   "index": 106,
+   "source_id": 197,
+   "atlas": "CHARM",
+   "acronym": "TAa",
+   "name": "Area TAa",
+   "color": "#67dde5",
+   "voxels_source_grid": 21918,
+   "volume_mm3": 342.4688
+  },
+  {
+   "index": 107,
+   "source_id": 198,
+   "atlas": "CHARM",
+   "acronym": "STGr",
+   "name": "Rostral superior temporal gyrus",
+   "color": "#d1b142",
+   "voxels_source_grid": 18168,
+   "volume_mm3": 283.875
+  },
+  {
+   "index": 108,
+   "source_id": 200,
+   "atlas": "CHARM",
+   "acronym": "Tpt",
+   "name": "Temporo-parietal area",
+   "color": "#b385e5",
+   "voxels_source_grid": 12474,
+   "volume_mm3": 194.9062
+  },
+  {
+   "index": 109,
+   "source_id": 202,
+   "atlas": "CHARM",
+   "acronym": "CPB",
+   "name": "Caudal parabelt region",
+   "color": "#5ed174",
+   "voxels_source_grid": 11690,
+   "volume_mm3": 182.6562
+  },
+  {
+   "index": 110,
+   "source_id": 203,
+   "atlas": "CHARM",
+   "acronym": "RPB",
+   "name": "Rostral parabelt region",
+   "color": "#e54959",
+   "voxels_source_grid": 9156,
+   "volume_mm3": 143.0625
+  },
+  {
+   "index": 111,
+   "source_id": 208,
+   "atlas": "CHARM",
+   "acronym": "CL",
+   "name": "Caudal lateral belt region",
+   "color": "#799bd1",
+   "voxels_source_grid": 3560,
+   "volume_mm3": 55.625
+  },
+  {
+   "index": 112,
+   "source_id": 209,
+   "atlas": "CHARM",
+   "acronym": "ML",
+   "name": "Middle lateral belt region",
+   "color": "#bde567",
+   "voxels_source_grid": 4522,
+   "volume_mm3": 70.6562
+  },
+  {
+   "index": 113,
+   "source_id": 211,
+   "atlas": "CHARM",
+   "acronym": "AL",
+   "name": "Anterior lateral belt region",
+   "color": "#d142cd",
+   "voxels_source_grid": 11932,
+   "volume_mm3": 186.4375
+  },
+  {
+   "index": 114,
+   "source_id": 212,
+   "atlas": "CHARM",
+   "acronym": "RTL",
+   "name": "Lateral rostrotemporal belt region",
+   "color": "#85e5cb",
+   "voxels_source_grid": 4164,
+   "volume_mm3": 65.0625
+  },
+  {
+   "index": 115,
+   "source_id": 214,
+   "atlas": "CHARM",
+   "acronym": "CM",
+   "name": "Caudomedial belt region",
+   "color": "#d1905e",
+   "voxels_source_grid": 7680,
+   "volume_mm3": 120.0
+  },
+  {
+   "index": 116,
+   "source_id": 216,
+   "atlas": "CHARM",
+   "acronym": "RM",
+   "name": "Rostromedial belt region",
+   "color": "#6049e5",
+   "voxels_source_grid": 6128,
+   "volume_mm3": 95.75
+  },
+  {
+   "index": 117,
+   "source_id": 217,
+   "atlas": "CHARM",
+   "acronym": "RTM",
+   "name": "Medial rostrotemporal belt region",
+   "color": "#85d179",
+   "voxels_source_grid": 2574,
+   "volume_mm3": 40.2188
+  },
+  {
+   "index": 118,
+   "source_id": 218,
+   "atlas": "CHARM",
+   "acronym": "RTp",
+   "name": "Polar rostrotemporal cortex",
+   "color": "#e5679e",
+   "voxels_source_grid": 3588,
+   "volume_mm3": 56.0625
+  },
+  {
+   "index": 119,
+   "source_id": 221,
+   "atlas": "CHARM",
+   "acronym": "R",
+   "name": "Rostral core region",
+   "color": "#42aad1",
+   "voxels_source_grid": 6870,
+   "volume_mm3": 107.3438
+  },
+  {
+   "index": 120,
+   "source_id": 222,
+   "atlas": "CHARM",
+   "acronym": "RT",
+   "name": "Rostrotemporal core region",
+   "color": "#e5e385",
+   "voxels_source_grid": 2056,
+   "volume_mm3": 32.125
+  },
+  {
+   "index": 121,
+   "source_id": 223,
+   "atlas": "CHARM",
+   "acronym": "AI",
+   "name": "Primary auditory cortex",
+   "color": "#ad5ed1",
+   "voxels_source_grid": 11456,
+   "volume_mm3": 179.0
+  },
+  {
+   "index": 122,
+   "source_id": 226,
+   "atlas": "CHARM",
+   "acronym": "Pi",
+   "name": "Parainsula",
+   "color": "#49e587",
+   "voxels_source_grid": 3492,
+   "volume_mm3": 54.5625
+  },
+  {
+   "index": 123,
+   "source_id": 228,
+   "atlas": "CHARM",
+   "acronym": "Ia/Id",
+   "name": "Agranular and dysgranular insula",
+   "color": "#d18279",
+   "voxels_source_grid": 21064,
+   "volume_mm3": 329.125
+  },
+  {
+   "index": 124,
+   "source_id": 229,
+   "atlas": "CHARM",
+   "acronym": "Ig",
+   "name": "Granular insula",
+   "color": "#677ee5",
+   "voxels_source_grid": 12332,
+   "volume_mm3": 192.6875
+  },
+  {
+   "index": 125,
+   "source_id": 230,
+   "atlas": "CHARM",
+   "acronym": "Ri",
+   "name": "Retroinsula",
+   "color": "#86d142",
+   "voxels_source_grid": 1934,
+   "volume_mm3": 30.2188
+  },
+  {
+   "index": 126,
+   "source_id": 232,
+   "atlas": "CHARM",
+   "acronym": "MT",
+   "name": "Middle temporal area",
+   "color": "#e585cf",
+   "voxels_source_grid": 12118,
+   "volume_mm3": 189.3438
+  },
+  {
+   "index": 127,
+   "source_id": 235,
+   "atlas": "CHARM",
+   "acronym": "V4d",
+   "name": "Dorsal visual area 4",
+   "color": "#5ed1ca",
+   "voxels_source_grid": 59704,
+   "volume_mm3": 932.875
+  },
+  {
+   "index": 128,
+   "source_id": 236,
+   "atlas": "CHARM",
+   "acronym": "V4v",
+   "name": "Ventral visual area 4",
+   "color": "#e5ae49",
+   "voxels_source_grid": 38216,
+   "volume_mm3": 597.125
+  },
+  {
+   "index": 129,
+   "source_id": 240,
+   "atlas": "CHARM",
+   "acronym": "V3A",
+   "name": "Visual area V3A",
+   "color": "#9879d1",
+   "voxels_source_grid": 17820,
+   "volume_mm3": 278.4375
+  },
+  {
+   "index": 130,
+   "source_id": 241,
+   "atlas": "CHARM",
+   "acronym": "V3d",
+   "name": "Dorsal visual area 3",
+   "color": "#67e56f",
+   "voxels_source_grid": 19454,
+   "volume_mm3": 303.9688
+  },
+  {
+   "index": 131,
+   "source_id": 242,
+   "atlas": "CHARM",
+   "acronym": "V3v",
+   "name": "Ventral visual area 3",
+   "color": "#d14263",
+   "voxels_source_grid": 28774,
+   "volume_mm3": 449.5938
+  },
+  {
+   "index": 132,
+   "source_id": 244,
+   "atlas": "CHARM",
+   "acronym": "possibly_V2",
+   "name": "Possibly part of visual area 2",
+   "color": "#85b7e5",
+   "voxels_source_grid": 3876,
+   "volume_mm3": 60.5625
+  },
+  {
+   "index": 133,
+   "source_id": 245,
+   "atlas": "CHARM",
+   "acronym": "clearly_V2",
+   "name": "Clearly part of visual area 2",
+   "color": "#bbd15e",
+   "voxels_source_grid": 197772,
+   "volume_mm3": 3090.1875
+  },
+  {
+   "index": 134,
+   "source_id": 246,
+   "atlas": "CHARM",
+   "acronym": "V1",
+   "name": "Primary visual cortex",
+   "color": "#d549e5",
+   "voxels_source_grid": 251590,
+   "volume_mm3": 3931.0938
+  },
+  {
+   "index": 135,
+   "source_id": 4,
+   "atlas": "SARM",
+   "acronym": "Cl",
+   "name": "Claustrum",
+   "color": "#79d1ae",
+   "voxels_source_grid": 32660,
+   "volume_mm3": 510.3125
+  },
+  {
+   "index": 136,
+   "source_id": 7,
+   "atlas": "SARM",
+   "acronym": "DEn",
+   "name": "Dorsal endopiriform claustrum",
+   "color": "#e58e67",
+   "voxels_source_grid": 1818,
+   "volume_mm3": 28.4062
+  },
+  {
+   "index": 137,
+   "source_id": 8,
+   "atlas": "SARM",
+   "acronym": "VEn",
+   "name": "Ventral endopiriform claustrum",
+   "color": "#4542d1",
+   "voxels_source_grid": 1218,
+   "volume_mm3": 19.0312
+  },
+  {
+   "index": 138,
+   "source_id": 9,
+   "atlas": "SARM",
+   "acronym": "Pir",
+   "name": "Piriform cortex",
+   "color": "#9fe585",
+   "voxels_source_grid": 3942,
+   "volume_mm3": 61.5938
+  },
+  {
+   "index": 139,
+   "source_id": 12,
+   "atlas": "SARM",
+   "acronym": "Hi",
+   "name": "Hippocampus",
+   "color": "#d15e9e",
+   "voxels_source_grid": 51002,
+   "volume_mm3": 796.9062
+  },
+  {
+   "index": 140,
+   "source_id": 13,
+   "atlas": "SARM",
+   "acronym": "S",
+   "name": "Subicular complex",
+   "color": "#49cee5",
+   "voxels_source_grid": 15492,
+   "volume_mm3": 242.0625
+  },
+  {
+   "index": 141,
+   "source_id": 14,
+   "atlas": "SARM",
+   "acronym": "fi",
+   "name": "Fimbria",
+   "color": "#d1c479",
+   "voxels_source_grid": 1612,
+   "volume_mm3": 25.1875
+  },
+  {
+   "index": 142,
+   "source_id": 15,
+   "atlas": "SARM",
+   "acronym": "f",
+   "name": "Fornix",
+   "color": "#ae67e5",
+   "voxels_source_grid": 5556,
+   "volume_mm3": 86.8125
+  },
+  {
+   "index": 143,
+   "source_id": 19,
+   "atlas": "SARM",
+   "acronym": "BM",
+   "name": "Basomedial amygdaloid nucleus",
+   "color": "#42d169",
+   "voxels_source_grid": 6124,
+   "volume_mm3": 95.6875
+  },
+  {
+   "index": 144,
+   "source_id": 20,
+   "atlas": "SARM",
+   "acronym": "VCo",
+   "name": "Ventral cortical amygdaloid nucleus",
+   "color": "#e58587",
+   "voxels_source_grid": 2914,
+   "volume_mm3": 45.5312
+  },
+  {
+   "index": 145,
+   "source_id": 21,
+   "atlas": "SARM",
+   "acronym": "AHi",
+   "name": "Amygdalohippocampal area",
+   "color": "#5e82d1",
+   "voxels_source_grid": 2202,
+   "volume_mm3": 34.4062
+  },
+  {
+   "index": 146,
+   "source_id": 24,
+   "atlas": "SARM",
+   "acronym": "LaD",
+   "name": "Lateral dorsal amygdaloid nucleus",
+   "color": "#a7e549",
+   "voxels_source_grid": 2854,
+   "volume_mm3": 44.5938
+  },
+  {
+   "index": 147,
+   "source_id": 25,
+   "atlas": "SARM",
+   "acronym": "LaV",
+   "name": "Lateral ventral amygdaloid nucleus",
+   "color": "#d179c8",
+   "voxels_source_grid": 2372,
+   "volume_mm3": 37.0625
+  },
+  {
+   "index": 148,
+   "source_id": 26,
+   "atlas": "SARM",
+   "acronym": "APir",
+   "name": "Amygdalopiriform transition area",
+   "color": "#67e5cd",
+   "voxels_source_grid": 3566,
+   "volume_mm3": 55.7188
+  },
+  {
+   "index": 149,
+   "source_id": 28,
+   "atlas": "SARM",
+   "acronym": "BLD",
+   "name": "Basolateral dorsal amygdaloid nucleus",
+   "color": "#d18c42",
+   "voxels_source_grid": 1862,
+   "volume_mm3": 29.0938
+  },
+  {
+   "index": 150,
+   "source_id": 29,
+   "atlas": "SARM",
+   "acronym": "BLI",
+   "name": "Basolateral intermediate amygdaloid nucleus",
+   "color": "#9a85e5",
+   "voxels_source_grid": 1708,
+   "volume_mm3": 26.6875
+  },
+  {
+   "index": 151,
+   "source_id": 30,
+   "atlas": "SARM",
+   "acronym": "BLV",
+   "name": "Basolateral ventral amygdaloid nucleus",
+   "color": "#65d15e",
+   "voxels_source_grid": 2516,
+   "volume_mm3": 39.3125
+  },
+  {
+   "index": 152,
+   "source_id": 31,
+   "atlas": "SARM",
+   "acronym": "PaL",
+   "name": "Paralaminar amygdaloid nucleus",
+   "color": "#e54981",
+   "voxels_source_grid": 1760,
+   "volume_mm3": 27.5
+  },
+  {
+   "index": 153,
+   "source_id": 34,
+   "atlas": "SARM",
+   "acronym": "Ce",
+   "name": "Central amygdaloid nucleus",
+   "color": "#79b2d1",
+   "voxels_source_grid": 1772,
+   "volume_mm3": 27.6875
+  },
+  {
+   "index": 154,
+   "source_id": 36,
+   "atlas": "SARM",
+   "acronym": "Me",
+   "name": "Medial amygdaloid nucleus",
+   "color": "#dde567",
+   "voxels_source_grid": 2174,
+   "volume_mm3": 33.9688
+  },
+  {
+   "index": 155,
+   "source_id": 37,
+   "atlas": "SARM",
+   "acronym": "AA",
+   "name": "Anterior amygdaloid area",
+   "color": "#b042d1",
+   "voxels_source_grid": 3038,
+   "volume_mm3": 47.4688
+  },
+  {
+   "index": 156,
+   "source_id": 39,
+   "atlas": "SARM",
+   "acronym": "EA",
+   "name": "Extended amygdala",
+   "color": "#85e5b2",
+   "voxels_source_grid": 1170,
+   "volume_mm3": 18.2812
+  },
+  {
+   "index": 157,
+   "source_id": 40,
+   "atlas": "SARM",
+   "acronym": "IPAC",
+   "name": "Posterior interstitial nucleus",
+   "color": "#d1735e",
+   "voxels_source_grid": 628,
+   "volume_mm3": 9.8125
+  },
+  {
+   "index": 158,
+   "source_id": 41,
+   "atlas": "SARM",
+   "acronym": "STIA",
+   "name": "Intraamygdaloid stria terminalis",
+   "color": "#495ae5",
+   "voxels_source_grid": 1996,
+   "volume_mm3": 31.1875
+  },
+  {
+   "index": 159,
+   "source_id": 46,
+   "atlas": "SARM",
+   "acronym": "CdH",
+   "name": "Caudate head",
+   "color": "#9cd179",
+   "voxels_source_grid": 72514,
+   "volume_mm3": 1133.0312
+  },
+  {
+   "index": 160,
+   "source_id": 47,
+   "atlas": "SARM",
+   "acronym": "CdT",
+   "name": "Caudate tail",
+   "color": "#e567be",
+   "voxels_source_grid": 10630,
+   "volume_mm3": 166.0938
+  },
+  {
+   "index": 161,
+   "source_id": 48,
+   "atlas": "SARM",
+   "acronym": "Pu",
+   "name": "Putamen",
+   "color": "#42ced1",
+   "voxels_source_grid": 114574,
+   "volume_mm3": 1790.2188
+  },
+  {
+   "index": 162,
+   "source_id": 49,
+   "atlas": "SARM",
+   "acronym": "ASt",
+   "name": "Amygdalostriatal transition",
+   "color": "#e5cb85",
+   "voxels_source_grid": 4328,
+   "volume_mm3": 67.625
+  },
+  {
+   "index": 163,
+   "source_id": 50,
+   "atlas": "SARM",
+   "acronym": "ic",
+   "name": "Internal capsule",
+   "color": "#8f5ed1",
+   "voxels_source_grid": 29534,
+   "volume_mm3": 461.4688
+  },
+  {
+   "index": 164,
+   "source_id": 52,
+   "atlas": "SARM",
+   "acronym": "Acb",
+   "name": "Accumbens",
+   "color": "#49e55f",
+   "voxels_source_grid": 12156,
+   "volume_mm3": 189.9375
+  },
+  {
+   "index": 165,
+   "source_id": 53,
+   "atlas": "SARM",
+   "acronym": "Tu",
+   "name": "Olfactory tubercule",
+   "color": "#d17986",
+   "voxels_source_grid": 2334,
+   "volume_mm3": 36.4688
+  },
+  {
+   "index": 166,
+   "source_id": 56,
+   "atlas": "SARM",
+   "acronym": "EGP",
+   "name": "External globus pallidus",
+   "color": "#679fe5",
+   "voxels_source_grid": 19292,
+   "volume_mm3": 301.4375
+  },
+  {
+   "index": 167,
+   "source_id": 57,
+   "atlas": "SARM",
+   "acronym": "IGP",
+   "name": "Internal globus pallidus",
+   "color": "#abd142",
+   "voxels_source_grid": 10582,
+   "volume_mm3": 165.3438
+  },
+  {
+   "index": 168,
+   "source_id": 58,
+   "atlas": "SARM",
+   "acronym": "al",
+   "name": "Ansa lenticularis",
+   "color": "#e385e5",
+   "voxels_source_grid": 816,
+   "volume_mm3": 12.75
+  },
+  {
+   "index": 169,
+   "source_id": 59,
+   "atlas": "SARM",
+   "acronym": "ac",
+   "name": "Anterior commissure",
+   "color": "#5ed1ac",
+   "voxels_source_grid": 9962,
+   "volume_mm3": 155.6562
+  },
+  {
+   "index": 170,
+   "source_id": 60,
+   "atlas": "SARM",
+   "acronym": "VP",
+   "name": "Ventral pallidum",
+   "color": "#e58649",
+   "voxels_source_grid": 2688,
+   "volume_mm3": 42.0
+  },
+  {
+   "index": 171,
+   "source_id": 63,
+   "atlas": "SARM",
+   "acronym": "PeB",
+   "name": "Peri-basal region",
+   "color": "#8179d1",
+   "voxels_source_grid": 1594,
+   "volume_mm3": 24.9062
+  },
+  {
+   "index": 172,
+   "source_id": 64,
+   "atlas": "SARM",
+   "acronym": "B",
+   "name": "Basal nucleus",
+   "color": "#7fe567",
+   "voxels_source_grid": 3270,
+   "volume_mm3": 51.0938
+  },
+  {
+   "index": 173,
+   "source_id": 65,
+   "atlas": "SARM",
+   "acronym": "ST",
+   "name": "Bed nucleus of the stria terminalis",
+   "color": "#d14287",
+   "voxels_source_grid": 5376,
+   "volume_mm3": 84.0
+  },
+  {
+   "index": 174,
+   "source_id": 67,
+   "atlas": "SARM",
+   "acronym": "SFi",
+   "name": "Septimbrial nucleus",
+   "color": "#85cfe5",
+   "voxels_source_grid": 1454,
+   "volume_mm3": 22.7188
+  },
+  {
+   "index": 175,
+   "source_id": 68,
+   "atlas": "SARM",
+   "acronym": "SDB",
+   "name": "Septum diagonal band",
+   "color": "#d1c95e",
+   "voxels_source_grid": 11692,
+   "volume_mm3": 182.6875
+  },
+  {
+   "index": 176,
+   "source_id": 70,
+   "atlas": "SARM",
+   "acronym": "opt",
+   "name": "Optic tract",
+   "color": "#ad49e5",
+   "voxels_source_grid": 19434,
+   "volume_mm3": 303.6562
+  },
+  {
+   "index": 177,
+   "source_id": 72,
+   "atlas": "SARM",
+   "acronym": "PO",
+   "name": "Preoptic area",
+   "color": "#79d197",
+   "voxels_source_grid": 2804,
+   "volume_mm3": 43.8125
+  },
+  {
+   "index": 178,
+   "source_id": 73,
+   "atlas": "SARM",
+   "acronym": "LTer-VOLT",
+   "name": "Lamina terminalis",
+   "color": "#e56e67",
+   "voxels_source_grid": 120,
+   "volume_mm3": 1.875
+  },
+  {
+   "index": 179,
+   "source_id": 78,
+   "atlas": "SARM",
+   "acronym": "Pa",
+   "name": "Paraventricular hypothalamus",
+   "color": "#4264d1",
+   "voxels_source_grid": 1384,
+   "volume_mm3": 21.625
+  },
+  {
+   "index": 180,
+   "source_id": 80,
+   "atlas": "SARM",
+   "acronym": "VMH",
+   "name": "Ventromedial hypothalamic nucleus",
+   "color": "#b7e585",
+   "voxels_source_grid": 2048,
+   "volume_mm3": 32.0
+  },
+  {
+   "index": 181,
+   "source_id": 81,
+   "atlas": "SARM",
+   "acronym": "MEm",
+   "name": "Medial emminence",
+   "color": "#d15ebc",
+   "voxels_source_grid": 476,
+   "volume_mm3": 7.4375
+  },
+  {
+   "index": 182,
+   "source_id": 82,
+   "atlas": "SARM",
+   "acronym": "Arc",
+   "name": "Arcuate nucleus",
+   "color": "#49e5d4",
+   "voxels_source_grid": 1240,
+   "volume_mm3": 19.375
+  },
+  {
+   "index": 183,
+   "source_id": 84,
+   "atlas": "SARM",
+   "acronym": "SOpt",
+   "name": "Supraoptic hypothalamus",
+   "color": "#d1ad79",
+   "voxels_source_grid": 166,
+   "volume_mm3": 2.5938
+  },
+  {
+   "index": 184,
+   "source_id": 85,
+   "atlas": "SARM",
+   "acronym": "AH",
+   "name": "Anterior hypothalamic area",
+   "color": "#8d67e5",
+   "voxels_source_grid": 1102,
+   "volume_mm3": 17.2188
+  },
+  {
+   "index": 185,
+   "source_id": 86,
+   "atlas": "SARM",
+   "acronym": "DM",
+   "name": "Dorsal medial hypothalamic nucleus",
+   "color": "#42d144",
+   "voxels_source_grid": 624,
+   "volume_mm3": 9.75
+  },
+  {
+   "index": 186,
+   "source_id": 88,
+   "atlas": "SARM",
+   "acronym": "LH",
+   "name": "Lateral hypothalamic area",
+   "color": "#e5859f",
+   "voxels_source_grid": 2196,
+   "volume_mm3": 34.3125
+  },
+  {
+   "index": 187,
+   "source_id": 89,
+   "atlas": "SARM",
+   "acronym": "JPLH",
+   "name": "Justaparaventricular lateral hypothalamus",
+   "color": "#5e9fd1",
+   "voxels_source_grid": 440,
+   "volume_mm3": 6.875
+  },
+  {
+   "index": 188,
+   "source_id": 90,
+   "atlas": "SARM",
+   "acronym": "PLH",
+   "name": "Peduncular lateral hypothalamus",
+   "color": "#cfe549",
+   "voxels_source_grid": 7276,
+   "volume_mm3": 113.6875
+  },
+  {
+   "index": 189,
+   "source_id": 91,
+   "atlas": "SARM",
+   "acronym": "STh",
+   "name": "Subthalamic nucleus",
+   "color": "#c379d1",
+   "voxels_source_grid": 2842,
+   "volume_mm3": 44.4062
+  },
+  {
+   "index": 190,
+   "source_id": 94,
+   "atlas": "SARM",
+   "acronym": "PH",
+   "name": "Posterior hypothalamic nucleus",
+   "color": "#67e5ad",
+   "voxels_source_grid": 2800,
+   "volume_mm3": 43.75
+  },
+  {
+   "index": 191,
+   "source_id": 96,
+   "atlas": "SARM",
+   "acronym": "PeF",
+   "name": "Prefornical hypothalamus",
+   "color": "#d16842",
+   "voxels_source_grid": 178,
+   "volume_mm3": 2.7812
+  },
+  {
+   "index": 192,
+   "source_id": 98,
+   "atlas": "SARM",
+   "acronym": "RM",
+   "name": "Retromammillary hypothalamus",
+   "color": "#8587e5",
+   "voxels_source_grid": 448,
+   "volume_mm3": 7.0
+  },
+  {
+   "index": 193,
+   "source_id": 99,
+   "atlas": "SARM",
+   "acronym": "MM",
+   "name": "Mammillary hypothalamus",
+   "color": "#83d15e",
+   "voxels_source_grid": 1290,
+   "volume_mm3": 20.1562
+  },
+  {
+   "index": 194,
+   "source_id": 101,
+   "atlas": "SARM",
+   "acronym": "APit",
+   "name": "Anterior pituitary",
+   "color": "#e549a9",
+   "voxels_source_grid": 3828,
+   "volume_mm3": 59.8125
+  },
+  {
+   "index": 195,
+   "source_id": 102,
+   "atlas": "SARM",
+   "acronym": "PPit",
+   "name": "Posterior pituitary",
+   "color": "#79c8d1",
+   "voxels_source_grid": 1842,
+   "volume_mm3": 28.7812
+  },
+  {
+   "index": 196,
+   "source_id": 104,
+   "atlas": "SARM",
+   "acronym": "ZI-H",
+   "name": "Zona incerta and lenticular fascicles",
+   "color": "#e5cc67",
+   "voxels_source_grid": 4784,
+   "volume_mm3": 74.75
+  },
+  {
+   "index": 197,
+   "source_id": 106,
+   "atlas": "SARM",
+   "acronym": "Rt",
+   "name": "Reticular thalamus",
+   "color": "#8b42d1",
+   "voxels_source_grid": 8820,
+   "volume_mm3": 137.8125
+  },
+  {
+   "index": 198,
+   "source_id": 110,
+   "atlas": "SARM",
+   "acronym": "A",
+   "name": "Anterior thalamus",
+   "color": "#85e59a",
+   "voxels_source_grid": 2278,
+   "volume_mm3": 35.5938
+  },
+  {
+   "index": 199,
+   "source_id": 111,
+   "atlas": "SARM",
+   "acronym": "cap",
+   "name": "Capsule of the antherior thalamus",
+   "color": "#d15e66",
+   "voxels_source_grid": 650,
+   "volume_mm3": 10.1562
+  },
+  {
+   "index": 200,
+   "source_id": 113,
+   "atlas": "SARM",
+   "acronym": "CL-PC",
+   "name": "Centrolateral and paracentral thalamus",
+   "color": "#4982e5",
+   "voxels_source_grid": 4668,
+   "volume_mm3": 72.9375
+  },
+  {
+   "index": 201,
+   "source_id": 114,
+   "atlas": "SARM",
+   "acronym": "CMn-PF",
+   "name": "Centromedial-parafascicular thalamus",
+   "color": "#b2d179",
+   "voxels_source_grid": 6472,
+   "volume_mm3": 101.125
+  },
+  {
+   "index": 202,
+   "source_id": 116,
+   "atlas": "SARM",
+   "acronym": "SPFPC",
+   "name": "Subparafascicular nucleus",
+   "color": "#e567de",
+   "voxels_source_grid": 1048,
+   "volume_mm3": 16.375
+  },
+  {
+   "index": 203,
+   "source_id": 117,
+   "atlas": "SARM",
+   "acronym": "SG",
+   "name": "Supra geniculate",
+   "color": "#42d1af",
+   "voxels_source_grid": 222,
+   "volume_mm3": 3.4688
+  },
+  {
+   "index": 204,
+   "source_id": 118,
+   "atlas": "SARM",
+   "acronym": "Lim",
+   "name": "Limitans thalamus",
+   "color": "#e5b285",
+   "voxels_source_grid": 1228,
+   "volume_mm3": 19.1875
+  },
+  {
+   "index": 205,
+   "source_id": 119,
+   "atlas": "SARM",
+   "acronym": "MD",
+   "name": "Mediodorsal thalamus",
+   "color": "#725ed1",
+   "voxels_source_grid": 10088,
+   "volume_mm3": 157.625
+  },
+  {
+   "index": 206,
+   "source_id": 121,
+   "atlas": "SARM",
+   "acronym": "IMD",
+   "name": "Intermediodorsal thalamus",
+   "color": "#5be549",
+   "voxels_source_grid": 1508,
+   "volume_mm3": 23.5625
+  },
+  {
+   "index": 207,
+   "source_id": 122,
+   "atlas": "SARM",
+   "acronym": "PT-PV-sm",
+   "name": "Paratenial-paraventral-thalamus",
+   "color": "#d1799c",
+   "voxels_source_grid": 2404,
+   "volume_mm3": 37.5625
+  },
+  {
+   "index": 208,
+   "source_id": 123,
+   "atlas": "SARM",
+   "acronym": "PVP",
+   "name": "Paraventricular posterior thalamus",
+   "color": "#67bfe5",
+   "voxels_source_grid": 246,
+   "volume_mm3": 3.8438
+  },
+  {
+   "index": 209,
+   "source_id": 124,
+   "atlas": "SARM",
+   "acronym": "PVA",
+   "name": "Paraventricular anterior thalamus",
+   "color": "#cfd142",
+   "voxels_source_grid": 340,
+   "volume_mm3": 5.3125
+  },
+  {
+   "index": 210,
+   "source_id": 125,
+   "atlas": "SARM",
+   "acronym": "IAM",
+   "name": "Interanteromedial thalamus",
+   "color": "#ca85e5",
+   "voxels_source_grid": 600,
+   "volume_mm3": 9.375
+  },
+  {
+   "index": 211,
+   "source_id": 126,
+   "atlas": "SARM",
+   "acronym": "CM",
+   "name": "Central medial thalamus",
+   "color": "#5ed18f",
+   "voxels_source_grid": 1594,
+   "volume_mm3": 24.9062
+  },
+  {
+   "index": 212,
+   "source_id": 127,
+   "atlas": "SARM",
+   "acronym": "Re-Rh-Xi",
+   "name": "Reuniens-rhomboid-xiphoid thalamus",
+   "color": "#e55e49",
+   "voxels_source_grid": 2424,
+   "volume_mm3": 37.875
+  },
+  {
+   "index": 213,
+   "source_id": 130,
+   "atlas": "SARM",
+   "acronym": "VA",
+   "name": "Ventral anterior thalamus",
+   "color": "#7987d1",
+   "voxels_source_grid": 6256,
+   "volume_mm3": 97.75
+  },
+  {
+   "index": 214,
+   "source_id": 131,
+   "atlas": "SARM",
+   "acronym": "VLA",
+   "name": "Ventral lateral anterior thalamus",
+   "color": "#a0e567",
+   "voxels_source_grid": 5998,
+   "volume_mm3": 93.7188
+  },
+  {
+   "index": 215,
+   "source_id": 133,
+   "atlas": "SARM",
+   "acronym": "VLX",
+   "name": "Ventral lateral x thalamus",
+   "color": "#d142ac",
+   "voxels_source_grid": 1472,
+   "volume_mm3": 23.0
+  },
+  {
+   "index": 216,
+   "source_id": 134,
+   "atlas": "SARM",
+   "acronym": "VLPV",
+   "name": "Ventral lateral posteroventral thalamus",
+   "color": "#85e5e2",
+   "voxels_source_grid": 8392,
+   "volume_mm3": 131.125
+  },
+  {
+   "index": 217,
+   "source_id": 135,
+   "atlas": "SARM",
+   "acronym": "VLPD",
+   "name": "Ventral lateral posterodorsal thalamus",
+   "color": "#d1ab5e",
+   "voxels_source_grid": 3894,
+   "volume_mm3": 60.8438
+  },
+  {
+   "index": 218,
+   "source_id": 137,
+   "atlas": "SARM",
+   "acronym": "VPM-VPL",
+   "name": "Ventroposterior medial and lateral thalamus",
+   "color": "#8549e5",
+   "voxels_source_grid": 5650,
+   "volume_mm3": 88.2812
+  },
+  {
+   "index": 219,
+   "source_id": 138,
+   "atlas": "SARM",
+   "acronym": "VMPo-VMB",
+   "name": "Ventromedial posterior+basal thalamus",
+   "color": "#79d181",
+   "voxels_source_grid": 1518,
+   "volume_mm3": 23.7188
+  },
+  {
+   "index": 220,
+   "source_id": 139,
+   "atlas": "SARM",
+   "acronym": "VPI",
+   "name": "Ventroposterior inferior thalamus",
+   "color": "#e56780",
+   "voxels_source_grid": 1440,
+   "volume_mm3": 22.5
+  },
+  {
+   "index": 221,
+   "source_id": 140,
+   "atlas": "SARM",
+   "acronym": "VM",
+   "name": "Ventral medial thalamus",
+   "color": "#4288d1",
+   "voxels_source_grid": 2682,
+   "volume_mm3": 41.9062
+  },
+  {
+   "index": 222,
+   "source_id": 142,
+   "atlas": "SARM",
+   "acronym": "LP",
+   "name": "Lateral posterior thalamus",
+   "color": "#d0e585",
+   "voxels_source_grid": 2766,
+   "volume_mm3": 43.2188
+  },
+  {
+   "index": 223,
+   "source_id": 143,
+   "atlas": "SARM",
+   "acronym": "LD",
+   "name": "Lateral dorsal thalamus",
+   "color": "#c85ed1",
+   "voxels_source_grid": 554,
+   "volume_mm3": 8.6562
+  },
+  {
+   "index": 224,
+   "source_id": 145,
+   "atlas": "SARM",
+   "acronym": "APul",
+   "name": "Anterior pulvinar",
+   "color": "#49e5ac",
+   "voxels_source_grid": 6320,
+   "volume_mm3": 98.75
+  },
+  {
+   "index": 225,
+   "source_id": 146,
+   "atlas": "SARM",
+   "acronym": "MPul",
+   "name": "Medial pulvinar",
+   "color": "#d19779",
+   "voxels_source_grid": 5720,
+   "volume_mm3": 89.375
+  },
+  {
+   "index": 226,
+   "source_id": 147,
+   "atlas": "SARM",
+   "acronym": "LPul",
+   "name": "Lateral pulvinar",
+   "color": "#6d67e5",
+   "voxels_source_grid": 4078,
+   "volume_mm3": 63.7188
+  },
+  {
+   "index": 227,
+   "source_id": 148,
+   "atlas": "SARM",
+   "acronym": "IPul",
+   "name": "Inferior pulvinar",
+   "color": "#65d142",
+   "voxels_source_grid": 5742,
+   "volume_mm3": 89.7188
+  },
+  {
+   "index": 228,
+   "source_id": 149,
+   "atlas": "SARM",
+   "acronym": "bsc",
+   "name": "Brachium superior colliculus",
+   "color": "#e585b8",
+   "voxels_source_grid": 1508,
+   "volume_mm3": 23.5625
+  },
+  {
+   "index": 229,
+   "source_id": 151,
+   "atlas": "SARM",
+   "acronym": "DLG",
+   "name": "Dorsal lateral geniculate",
+   "color": "#5ebdd1",
+   "voxels_source_grid": 11950,
+   "volume_mm3": 186.7188
+  },
+  {
+   "index": 230,
+   "source_id": 152,
+   "atlas": "SARM",
+   "acronym": "MG",
+   "name": "Medial geniculate",
+   "color": "#e5d249",
+   "voxels_source_grid": 3636,
+   "volume_mm3": 56.8125
+  },
+  {
+   "index": 231,
+   "source_id": 154,
+   "atlas": "SARM",
+   "acronym": "Pi",
+   "name": "Pineal gland",
+   "color": "#ad79d1",
+   "voxels_source_grid": 524,
+   "volume_mm3": 8.1875
+  },
+  {
+   "index": 232,
+   "source_id": 155,
+   "atlas": "SARM",
+   "acronym": "Hb",
+   "name": "Habenula",
+   "color": "#67e58c",
+   "voxels_source_grid": 1442,
+   "volume_mm3": 22.5312
+  },
+  {
+   "index": 233,
+   "source_id": 158,
+   "atlas": "SARM",
+   "acronym": "pc",
+   "name": "Posterior commissure",
+   "color": "#d14342",
+   "voxels_source_grid": 316,
+   "volume_mm3": 4.9375
+  },
+  {
+   "index": 234,
+   "source_id": 159,
+   "atlas": "SARM",
+   "acronym": "PrC",
+   "name": "Precommissural nucleus",
+   "color": "#85a0e5",
+   "voxels_source_grid": 252,
+   "volume_mm3": 3.9375
+  },
+  {
+   "index": 235,
+   "source_id": 160,
+   "atlas": "SARM",
+   "acronym": "PCom_MCPC",
+   "name": "Posterior commissural nuclei",
+   "color": "#a0d15e",
+   "voxels_source_grid": 724,
+   "volume_mm3": 11.3125
+  },
+  {
+   "index": 236,
+   "source_id": 161,
+   "atlas": "SARM",
+   "acronym": "p1Rt",
+   "name": "P1 mesencephalic reticulum",
+   "color": "#e549d1",
+   "voxels_source_grid": 2106,
+   "volume_mm3": 32.9062
+  },
+  {
+   "index": 237,
+   "source_id": 166,
+   "atlas": "SARM",
+   "acronym": "SC",
+   "name": "Superior colliculus",
+   "color": "#79d1c2",
+   "voxels_source_grid": 10060,
+   "volume_mm3": 157.1875
+  },
+  {
+   "index": 238,
+   "source_id": 168,
+   "atlas": "SARM",
+   "acronym": "ICo",
+   "name": "Inferior colliculus",
+   "color": "#e5ac67",
+   "voxels_source_grid": 7504,
+   "volume_mm3": 117.25
+  },
+  {
+   "index": 239,
+   "source_id": 169,
+   "atlas": "SARM",
+   "acronym": "Sag-RL",
+   "name": "Saginum nucleus",
+   "color": "#6742d1",
+   "voxels_source_grid": 92,
+   "volume_mm3": 1.4375
+  },
+  {
+   "index": 240,
+   "source_id": 171,
+   "atlas": "SARM",
+   "acronym": "n4",
+   "name": "Fourth nerve",
+   "color": "#88e585",
+   "voxels_source_grid": 208,
+   "volume_mm3": 3.25
+  },
+  {
+   "index": 241,
+   "source_id": 172,
+   "atlas": "SARM",
+   "acronym": "PAG",
+   "name": "Periaqueductal gray",
+   "color": "#d15e83",
+   "voxels_source_grid": 6334,
+   "volume_mm3": 98.9688
+  },
+  {
+   "index": 242,
+   "source_id": 175,
+   "atlas": "SARM",
+   "acronym": "PBG",
+   "name": "Parabigeminal nucleus",
+   "color": "#49aae5",
+   "voxels_source_grid": 344,
+   "volume_mm3": 5.375
+  },
+  {
+   "index": 243,
+   "source_id": 176,
+   "atlas": "SARM",
+   "acronym": "MiTg",
+   "name": "Mircrocellular tegmentum",
+   "color": "#c9d179",
+   "voxels_source_grid": 656,
+   "volume_mm3": 10.25
+  },
+  {
+   "index": 244,
+   "source_id": 177,
+   "atlas": "SARM",
+   "acronym": "PrCnF",
+   "name": "Precuneiform nucleus",
+   "color": "#cb67e5",
+   "voxels_source_grid": 196,
+   "volume_mm3": 3.0625
+  },
+  {
+   "index": 245,
+   "source_id": 178,
+   "atlas": "SARM",
+   "acronym": "CnF",
+   "name": "Cuneiform nucleus",
+   "color": "#42d18a",
+   "voxels_source_grid": 1052,
+   "volume_mm3": 16.4375
+  },
+  {
+   "index": 246,
+   "source_id": 179,
+   "atlas": "SARM",
+   "acronym": "VLTg",
+   "name": "Ventrolateral tegmentum",
+   "color": "#e59985",
+   "voxels_source_grid": 172,
+   "volume_mm3": 2.6875
+  },
+  {
+   "index": 247,
+   "source_id": 180,
+   "atlas": "SARM",
+   "acronym": "PTg",
+   "name": "Pedunculopontine nucleus",
+   "color": "#5e67d1",
+   "voxels_source_grid": 2118,
+   "volume_mm3": 33.0938
+  },
+  {
+   "index": 248,
+   "source_id": 181,
+   "atlas": "SARM",
+   "acronym": "ATg",
+   "name": "Anterior tegmental nucleus",
+   "color": "#83e549",
+   "voxels_source_grid": 190,
+   "volume_mm3": 2.9688
+  },
+  {
+   "index": 249,
+   "source_id": 183,
+   "atlas": "SARM",
+   "acronym": "mRt",
+   "name": "Mesencephalic reticular formation",
+   "color": "#d179b3",
+   "voxels_source_grid": 10020,
+   "volume_mm3": 156.5625
+  },
+  {
+   "index": 250,
+   "source_id": 184,
+   "atlas": "SARM",
+   "acronym": "RIs",
+   "name": "Retroisthmic nucleus",
+   "color": "#67dfe5",
+   "voxels_source_grid": 410,
+   "volume_mm3": 6.4062
+  },
+  {
+   "index": 251,
+   "source_id": 187,
+   "atlas": "SARM",
+   "acronym": "OM",
+   "name": "Occulomotor nuclei",
+   "color": "#d1ae42",
+   "voxels_source_grid": 2022,
+   "volume_mm3": 31.5938
+  },
+  {
+   "index": 252,
+   "source_id": 188,
+   "atlas": "SARM",
+   "acronym": "mlf",
+   "name": "Mediolateral fascicle",
+   "color": "#b185e5",
+   "voxels_source_grid": 2312,
+   "volume_mm3": 36.125
+  },
+  {
+   "index": 253,
+   "source_id": 190,
+   "atlas": "SARM",
+   "acronym": "MR",
+   "name": "Medial Raphe",
+   "color": "#5ed171",
+   "voxels_source_grid": 1664,
+   "volume_mm3": 26.0
+  },
+  {
+   "index": 254,
+   "source_id": 191,
+   "atlas": "SARM",
+   "acronym": "DR",
+   "name": "Dorsal Raphe",
+   "color": "#e5495c",
+   "voxels_source_grid": 1050,
+   "volume_mm3": 16.4062
+  },
+  {
+   "index": 255,
+   "source_id": 192,
+   "atlas": "SARM",
+   "acronym": "LiR",
+   "name": "Linear Raphe",
+   "color": "#799dd1",
+   "voxels_source_grid": 1530,
+   "volume_mm3": 23.9062
+  },
+  {
+   "index": 256,
+   "source_id": 195,
+   "atlas": "SARM",
+   "acronym": "R",
+   "name": "Red nucleus",
+   "color": "#c0e567",
+   "voxels_source_grid": 4534,
+   "volume_mm3": 70.8438
+  },
+  {
+   "index": 257,
+   "source_id": 196,
+   "atlas": "SARM",
+   "acronym": "PR-RI",
+   "name": "Prerubral field",
+   "color": "#d142d0",
+   "voxels_source_grid": 390,
+   "volume_mm3": 6.0938
+  },
+  {
+   "index": 258,
+   "source_id": 198,
+   "atlas": "SARM",
+   "acronym": "RF",
+   "name": "Retrorubral field",
+   "color": "#85e5c9",
+   "voxels_source_grid": 734,
+   "volume_mm3": 11.4688
+  },
+  {
+   "index": 259,
+   "source_id": 199,
+   "atlas": "SARM",
+   "acronym": "SN",
+   "name": "Substantia nigra",
+   "color": "#d18e5e",
+   "voxels_source_grid": 14236,
+   "volume_mm3": 222.4375
+  },
+  {
+   "index": 260,
+   "source_id": 200,
+   "atlas": "SARM",
+   "acronym": "VTA",
+   "name": "Ventral tegmental area",
+   "color": "#5d49e5",
+   "voxels_source_grid": 3126,
+   "volume_mm3": 48.8438
+  },
+  {
+   "index": 261,
+   "source_id": 201,
+   "atlas": "SARM",
+   "acronym": "IP",
+   "name": "Interpeduncular nucleus",
+   "color": "#87d179",
+   "voxels_source_grid": 560,
+   "volume_mm3": 8.75
+  },
+  {
+   "index": 262,
+   "source_id": 202,
+   "atlas": "SARM",
+   "acronym": "n3",
+   "name": "Occulomotor nerve",
+   "color": "#e567a0",
+   "voxels_source_grid": 864,
+   "volume_mm3": 13.5
+  },
+  {
+   "index": 263,
+   "source_id": 203,
+   "atlas": "SARM",
+   "acronym": "cp",
+   "name": "Cerebral peduncle",
+   "color": "#42add1",
+   "voxels_source_grid": 9010,
+   "volume_mm3": 140.7812
+  },
+  {
+   "index": 264,
+   "source_id": 208,
+   "atlas": "SARM",
+   "acronym": "LPB",
+   "name": "Lateral parabrachial nucleus",
+   "color": "#e5e185",
+   "voxels_source_grid": 1444,
+   "volume_mm3": 22.5625
+  },
+  {
+   "index": 265,
+   "source_id": 209,
+   "atlas": "SARM",
+   "acronym": "MPB",
+   "name": "Medial parabrachial nucleus",
+   "color": "#aa5ed1",
+   "voxels_source_grid": 1006,
+   "volume_mm3": 15.7188
+  },
+  {
+   "index": 266,
+   "source_id": 210,
+   "atlas": "SARM",
+   "acronym": "scp",
+   "name": "Superior cerebellar peduncle",
+   "color": "#49e584",
+   "voxels_source_grid": 3134,
+   "volume_mm3": 48.9688
+  },
+  {
+   "index": 267,
+   "source_id": 211,
+   "atlas": "SARM",
+   "acronym": "KF",
+   "name": "Kolliker-Fuse nucleus",
+   "color": "#d18079",
+   "voxels_source_grid": 284,
+   "volume_mm3": 4.4375
+  },
+  {
+   "index": 268,
+   "source_id": 213,
+   "atlas": "SARM",
+   "acronym": "LC-Me5",
+   "name": "Locus-coeruleus region",
+   "color": "#6781e5",
+   "voxels_source_grid": 472,
+   "volume_mm3": 7.375
+  },
+  {
+   "index": 269,
+   "source_id": 214,
+   "atlas": "SARM",
+   "acronym": "me5",
+   "name": "Mesencephalic trigeminal nerve",
+   "color": "#89d142",
+   "voxels_source_grid": 40,
+   "volume_mm3": 0.625
+  },
+  {
+   "index": 270,
+   "source_id": 215,
+   "atlas": "SARM",
+   "acronym": "CG",
+   "name": "Central gray nucleus",
+   "color": "#e585d1",
+   "voxels_source_grid": 536,
+   "volume_mm3": 8.375
+  },
+  {
+   "index": 271,
+   "source_id": 217,
+   "atlas": "SARM",
+   "acronym": "LDTg",
+   "name": "Lateral dorsal tegmentum",
+   "color": "#5ed1c7",
+   "voxels_source_grid": 994,
+   "volume_mm3": 15.5312
+  },
+  {
+   "index": 272,
+   "source_id": 218,
+   "atlas": "SARM",
+   "acronym": "MDTg",
+   "name": "Medial dorsal tegmentum",
+   "color": "#e5aa49",
+   "voxels_source_grid": 980,
+   "volume_mm3": 15.3125
+  },
+  {
+   "index": 273,
+   "source_id": 221,
+   "atlas": "SARM",
+   "acronym": "ll",
+   "name": "Lateral lemniscus",
+   "color": "#9679d1",
+   "voxels_source_grid": 3030,
+   "volume_mm3": 47.3438
+  },
+  {
+   "index": 274,
+   "source_id": 222,
+   "atlas": "SARM",
+   "acronym": "DLL",
+   "name": "Dorsal lateral leminscus nucleus",
+   "color": "#67e56c",
+   "voxels_source_grid": 156,
+   "volume_mm3": 2.4375
+  },
+  {
+   "index": 275,
+   "source_id": 223,
+   "atlas": "SARM",
+   "acronym": "ILL-VLL",
+   "name": "Intermediate+ventral lateral lemniscus nuclei",
+   "color": "#d14266",
+   "voxels_source_grid": 364,
+   "volume_mm3": 5.6875
+  },
+  {
+   "index": 276,
+   "source_id": 226,
+   "atlas": "SARM",
+   "acronym": "SubC",
+   "name": "Subceruleus",
+   "color": "#85b9e5",
+   "voxels_source_grid": 1790,
+   "volume_mm3": 27.9688
+  },
+  {
+   "index": 277,
+   "source_id": 227,
+   "atlas": "SARM",
+   "acronym": "RtTg",
+   "name": "Reticulotegmentum",
+   "color": "#bed15e",
+   "voxels_source_grid": 2240,
+   "volume_mm3": 35.0
+  },
+  {
+   "index": 278,
+   "source_id": 228,
+   "atlas": "SARM",
+   "acronym": "xscp",
+   "name": "Superior cerebellar peduncle decussation",
+   "color": "#d149e5",
+   "voxels_source_grid": 2068,
+   "volume_mm3": 32.3125
+  },
+  {
+   "index": 279,
+   "source_id": 229,
+   "atlas": "SARM",
+   "acronym": "PnO",
+   "name": "Pontine reticulum oral",
+   "color": "#79d1ac",
+   "voxels_source_grid": 5770,
+   "volume_mm3": 90.1562
+  },
+  {
+   "index": 280,
+   "source_id": 230,
+   "atlas": "SARM",
+   "acronym": "PnC",
+   "name": "Pontine reticulum caudal",
+   "color": "#e58b67",
+   "voxels_source_grid": 5476,
+   "volume_mm3": 85.5625
+  },
+  {
+   "index": 281,
+   "source_id": 232,
+   "atlas": "SARM",
+   "acronym": "SO",
+   "name": "Superior olive",
+   "color": "#4243d1",
+   "voxels_source_grid": 1472,
+   "volume_mm3": 23.0
+  },
+  {
+   "index": 282,
+   "source_id": 233,
+   "atlas": "SARM",
+   "acronym": "ml",
+   "name": "Medial lemniscus",
+   "color": "#a1e585",
+   "voxels_source_grid": 4576,
+   "volume_mm3": 71.5
+  },
+  {
+   "index": 283,
+   "source_id": 234,
+   "atlas": "SARM",
+   "acronym": "tz",
+   "name": "Trapezoid bundle region",
+   "color": "#d15ea1",
+   "voxels_source_grid": 1198,
+   "volume_mm3": 18.7188
+  },
+  {
+   "index": 284,
+   "source_id": 236,
+   "atlas": "SARM",
+   "acronym": "Pn",
+   "name": "Pontine nucleus",
+   "color": "#49d2e5",
+   "voxels_source_grid": 32600,
+   "volume_mm3": 509.375
+  },
+  {
+   "index": 285,
+   "source_id": 238,
+   "atlas": "SARM",
+   "acronym": "s5",
+   "name": "Sensory root of the trigeminal nerve",
+   "color": "#d1c279",
+   "voxels_source_grid": 1876,
+   "volume_mm3": 29.3125
+  },
+  {
+   "index": 286,
+   "source_id": 239,
+   "atlas": "SARM",
+   "acronym": "tfp",
+   "name": "Transverse fibers",
+   "color": "#ab67e5",
+   "voxels_source_grid": 1174,
+   "volume_mm3": 18.3438
+  },
+  {
+   "index": 287,
+   "source_id": 240,
+   "atlas": "SARM",
+   "acronym": "mcp",
+   "name": "Medial cerebellar peduncle",
+   "color": "#42d166",
+   "voxels_source_grid": 27444,
+   "volume_mm3": 428.8125
+  },
+  {
+   "index": 288,
+   "source_id": 243,
+   "atlas": "SARM",
+   "acronym": "icp",
+   "name": "Inferior cerebellar peduncle",
+   "color": "#e58589",
+   "voxels_source_grid": 3558,
+   "volume_mm3": 55.5938
+  },
+  {
+   "index": 289,
+   "source_id": 244,
+   "atlas": "SARM",
+   "acronym": "oc",
+   "name": "Olivocerebellar tract",
+   "color": "#5e84d1",
+   "voxels_source_grid": 2714,
+   "volume_mm3": 42.4062
+  },
+  {
+   "index": 290,
+   "source_id": 246,
+   "atlas": "SARM",
+   "acronym": "Lat",
+   "name": "Lateral cerebellar nucleus",
+   "color": "#abe549",
+   "voxels_source_grid": 6992,
+   "volume_mm3": 109.25
+  },
+  {
+   "index": 291,
+   "source_id": 248,
+   "atlas": "SARM",
+   "acronym": "IntA",
+   "name": "Anterior interposed cerebellar nucleus",
+   "color": "#d179ca",
+   "voxels_source_grid": 1928,
+   "volume_mm3": 30.125
+  },
+  {
+   "index": 292,
+   "source_id": 249,
+   "atlas": "SARM",
+   "acronym": "IntP",
+   "name": "Posterior interposed cerebellar nucleus",
+   "color": "#67e5ca",
+   "voxels_source_grid": 5254,
+   "volume_mm3": 82.0938
+  },
+  {
+   "index": 293,
+   "source_id": 250,
+   "atlas": "SARM",
+   "acronym": "Fas",
+   "name": "Fastigial cerebellar nucleus",
+   "color": "#d18942",
+   "voxels_source_grid": 2490,
+   "volume_mm3": 38.9062
+  },
+  {
+   "index": 294,
+   "source_id": 253,
+   "atlas": "SARM",
+   "acronym": "Fl",
+   "name": "Flocculus",
+   "color": "#9885e5",
+   "voxels_source_grid": 14188,
+   "volume_mm3": 221.6875
+  },
+  {
+   "index": 295,
+   "source_id": 254,
+   "atlas": "SARM",
+   "acronym": "PFl",
+   "name": "Paraflocculus",
+   "color": "#68d15e",
+   "voxels_source_grid": 35556,
+   "volume_mm3": 555.5625
+  },
+  {
+   "index": 296,
+   "source_id": 257,
+   "atlas": "SARM",
+   "acronym": "Cb1V",
+   "name": "Cerebellar lobule 1 vermis",
+   "color": "#e54984",
+   "voxels_source_grid": 1784,
+   "volume_mm3": 27.875
+  },
+  {
+   "index": 297,
+   "source_id": 258,
+   "atlas": "SARM",
+   "acronym": "Cb2V",
+   "name": "Cerebellar lobule 2 vermis",
+   "color": "#79b4d1",
+   "voxels_source_grid": 2954,
+   "volume_mm3": 46.1562
+  },
+  {
+   "index": 298,
+   "source_id": 259,
+   "atlas": "SARM",
+   "acronym": "Cb3V",
+   "name": "Cerebellar lobule 3 vermis",
+   "color": "#e0e567",
+   "voxels_source_grid": 5404,
+   "volume_mm3": 84.4375
+  },
+  {
+   "index": 299,
+   "source_id": 260,
+   "atlas": "SARM",
+   "acronym": "Cb4V",
+   "name": "Cerebellar lobule 4 vermis",
+   "color": "#ac42d1",
+   "voxels_source_grid": 16798,
+   "volume_mm3": 262.4688
+  },
+  {
+   "index": 300,
+   "source_id": 261,
+   "atlas": "SARM",
+   "acronym": "Cb5V",
+   "name": "Cerebellar lobule 5 vermis",
+   "color": "#85e5b0",
+   "voxels_source_grid": 34570,
+   "volume_mm3": 540.1562
+  },
+  {
+   "index": 301,
+   "source_id": 263,
+   "atlas": "SARM",
+   "acronym": "Cb6V",
+   "name": "Cerebellar lobule 6 vermis",
+   "color": "#d1705e",
+   "voxels_source_grid": 26610,
+   "volume_mm3": 415.7812
+  },
+  {
+   "index": 302,
+   "source_id": 264,
+   "atlas": "SARM",
+   "acronym": "Cb7V",
+   "name": "Cerebellar lobule 7 vermis",
+   "color": "#495de5",
+   "voxels_source_grid": 13176,
+   "volume_mm3": 205.875
+  },
+  {
+   "index": 303,
+   "source_id": 265,
+   "atlas": "SARM",
+   "acronym": "Cb8V",
+   "name": "Cerebellar lobule 8 vermis",
+   "color": "#9ed179",
+   "voxels_source_grid": 4456,
+   "volume_mm3": 69.625
+  },
+  {
+   "index": 304,
+   "source_id": 266,
+   "atlas": "SARM",
+   "acronym": "Cb9V",
+   "name": "Cerebellar lobule 9 vermis",
+   "color": "#e567c1",
+   "voxels_source_grid": 8822,
+   "volume_mm3": 137.8438
+  },
+  {
+   "index": 305,
+   "source_id": 267,
+   "atlas": "SARM",
+   "acronym": "Cb10V",
+   "name": "Cerebellar lobule 10 vermis",
+   "color": "#42d1d0",
+   "voxels_source_grid": 10972,
+   "volume_mm3": 171.4375
+  },
+  {
+   "index": 306,
+   "source_id": 269,
+   "atlas": "SARM",
+   "acronym": "Cb3I",
+   "name": "Cerebellar lobule 3 intermediate",
+   "color": "#e5c885",
+   "voxels_source_grid": 4088,
+   "volume_mm3": 63.875
+  },
+  {
+   "index": 307,
+   "source_id": 270,
+   "atlas": "SARM",
+   "acronym": "Cb4I",
+   "name": "Cerebellar lobule 4 intermediate",
+   "color": "#8d5ed1",
+   "voxels_source_grid": 8528,
+   "volume_mm3": 133.25
+  },
+  {
+   "index": 308,
+   "source_id": 271,
+   "atlas": "SARM",
+   "acronym": "Cb5I",
+   "name": "Cerebellar lobule 5 intermediate",
+   "color": "#49e55c",
+   "voxels_source_grid": 20536,
+   "volume_mm3": 320.875
+  },
+  {
+   "index": 309,
+   "source_id": 272,
+   "atlas": "SARM",
+   "acronym": "Cb6I",
+   "name": "Cerebellar lobule 6 intermediate",
+   "color": "#d17988",
+   "voxels_source_grid": 17554,
+   "volume_mm3": 274.2812
+  },
+  {
+   "index": 310,
+   "source_id": 273,
+   "atlas": "SARM",
+   "acronym": "Cop",
+   "name": "Copula of the pyramis",
+   "color": "#67a1e5",
+   "voxels_source_grid": 14500,
+   "volume_mm3": 226.5625
+  },
+  {
+   "index": 311,
+   "source_id": 274,
+   "atlas": "SARM",
+   "acronym": "Sim",
+   "name": "Simple lobule",
+   "color": "#aed142",
+   "voxels_source_grid": 35472,
+   "volume_mm3": 554.25
+  },
+  {
+   "index": 312,
+   "source_id": 275,
+   "atlas": "SARM",
+   "acronym": "PM",
+   "name": "Paramedian lobule",
+   "color": "#e085e5",
+   "voxels_source_grid": 49176,
+   "volume_mm3": 768.375
+  },
+  {
+   "index": 313,
+   "source_id": 277,
+   "atlas": "SARM",
+   "acronym": "Crus1",
+   "name": "Ansiform lobule crus1",
+   "color": "#5ed1aa",
+   "voxels_source_grid": 50668,
+   "volume_mm3": 791.6875
+  },
+  {
+   "index": 314,
+   "source_id": 278,
+   "atlas": "SARM",
+   "acronym": "Crus2",
+   "name": "Ansiform lobule crus2",
+   "color": "#e58249",
+   "voxels_source_grid": 41220,
+   "volume_mm3": 644.0625
+  },
+  {
+   "index": 315,
+   "source_id": 283,
+   "atlas": "SARM",
+   "acronym": "Ve",
+   "name": "Vestibular nucleus",
+   "color": "#8079d1",
+   "voxels_source_grid": 7960,
+   "volume_mm3": 124.375
+  },
+  {
+   "index": 316,
+   "source_id": 284,
+   "atlas": "SARM",
+   "acronym": "DVC",
+   "name": "Cochlear nucleus",
+   "color": "#82e567",
+   "voxels_source_grid": 1490,
+   "volume_mm3": 23.2812
+  },
+  {
+   "index": 317,
+   "source_id": 285,
+   "atlas": "SARM",
+   "acronym": "n8",
+   "name": "Vestibulochoclear nerve",
+   "color": "#d1428a",
+   "voxels_source_grid": 1300,
+   "volume_mm3": 20.3125
+  },
+  {
+   "index": 318,
+   "source_id": 286,
+   "atlas": "SARM",
+   "acronym": "Pr",
+   "name": "Prepositus nucleus",
+   "color": "#85d2e5",
+   "voxels_source_grid": 660,
+   "volume_mm3": 10.3125
+  },
+  {
+   "index": 319,
+   "source_id": 288,
+   "atlas": "SARM",
+   "acronym": "Nu5",
+   "name": "Motor trigeminal nucleus",
+   "color": "#d1c65e",
+   "voxels_source_grid": 966,
+   "volume_mm3": 15.0938
+  },
+  {
+   "index": 320,
+   "source_id": 289,
+   "atlas": "SARM",
+   "acronym": "Pr5",
+   "name": "Principal trigeminal nucleus",
+   "color": "#a949e5",
+   "voxels_source_grid": 1488,
+   "volume_mm3": 23.25
+  },
+  {
+   "index": 321,
+   "source_id": 291,
+   "atlas": "SARM",
+   "acronym": "Sp5O",
+   "name": "Spinal trigeminal nucleus oral",
+   "color": "#79d195",
+   "voxels_source_grid": 610,
+   "volume_mm3": 9.5312
+  },
+  {
+   "index": 322,
+   "source_id": 292,
+   "atlas": "SARM",
+   "acronym": "Sp5I",
+   "name": "Spinal trigeminal nucleus intermediate",
+   "color": "#e56b67",
+   "voxels_source_grid": 3022,
+   "volume_mm3": 47.2188
+  },
+  {
+   "index": 323,
+   "source_id": 293,
+   "atlas": "SARM",
+   "acronym": "Sp5C",
+   "name": "Spinal trigeminal nucleus caudal",
+   "color": "#4267d1",
+   "voxels_source_grid": 2422,
+   "volume_mm3": 37.8438
+  },
+  {
+   "index": 324,
+   "source_id": 295,
+   "atlas": "SARM",
+   "acronym": "CuGr",
+   "name": "Cuneate gracile nuclei",
+   "color": "#bae585",
+   "voxels_source_grid": 8342,
+   "volume_mm3": 130.3438
+  },
+  {
+   "index": 325,
+   "source_id": 296,
+   "atlas": "SARM",
+   "acronym": "obex",
+   "name": "Obex",
+   "color": "#d15ebe",
+   "voxels_source_grid": 8,
+   "volume_mm3": 0.125
+  },
+  {
+   "index": 326,
+   "source_id": 297,
+   "atlas": "SARM",
+   "acronym": "Sol",
+   "name": "Solitary tract nucleus",
+   "color": "#49e5d0",
+   "voxels_source_grid": 2414,
+   "volume_mm3": 37.7188
+  },
+  {
+   "index": 327,
+   "source_id": 298,
+   "atlas": "SARM",
+   "acronym": "Nu10-12",
+   "name": "Visceral motor nuclei",
+   "color": "#d1ab79",
+   "voxels_source_grid": 1060,
+   "volume_mm3": 16.5625
+  },
+  {
+   "index": 328,
+   "source_id": 301,
+   "atlas": "SARM",
+   "acronym": "Nu6",
+   "name": "Abducens motor nucleus",
+   "color": "#8b67e5",
+   "voxels_source_grid": 752,
+   "volume_mm3": 11.75
+  },
+  {
+   "index": 329,
+   "source_id": 302,
+   "atlas": "SARM",
+   "acronym": "Nu7",
+   "name": "Facial motor nucleus",
+   "color": "#44d142",
+   "voxels_source_grid": 628,
+   "volume_mm3": 9.8125
+  },
+  {
+   "index": 330,
+   "source_id": 304,
+   "atlas": "SARM",
+   "acronym": "PCIRt",
+   "name": "Parvicellular and intermediate reticular nuclei",
+   "color": "#e585a2",
+   "voxels_source_grid": 4020,
+   "volume_mm3": 62.8125
+  },
+  {
+   "index": 331,
+   "source_id": 305,
+   "atlas": "SARM",
+   "acronym": "DPGi",
+   "name": "Dorsal paragigantocellular reticular nucleus",
+   "color": "#5ea2d1",
+   "voxels_source_grid": 784,
+   "volume_mm3": 12.25
+  },
+  {
+   "index": 332,
+   "source_id": 306,
+   "atlas": "SARM",
+   "acronym": "Gi",
+   "name": "Gigantocellular reticular nucleus",
+   "color": "#d3e549",
+   "voxels_source_grid": 9024,
+   "volume_mm3": 141.0
+  },
+  {
+   "index": 333,
+   "source_id": 307,
+   "atlas": "SARM",
+   "acronym": "MdRt",
+   "name": "Medullar reticular nucleus",
+   "color": "#c179d1",
+   "voxels_source_grid": 6014,
+   "volume_mm3": 93.9688
+  },
+  {
+   "index": 334,
+   "source_id": 309,
+   "atlas": "SARM",
+   "acronym": "RMg",
+   "name": "Raphe magnus nucleus",
+   "color": "#67e5aa",
+   "voxels_source_grid": 214,
+   "volume_mm3": 3.3438
+  },
+  {
+   "index": 335,
+   "source_id": 310,
+   "atlas": "SARM",
+   "acronym": "ROb",
+   "name": "Raphe obscurus nucleus",
+   "color": "#d16542",
+   "voxels_source_grid": 162,
+   "volume_mm3": 2.5312
+  },
+  {
+   "index": 336,
+   "source_id": 313,
+   "atlas": "SARM",
+   "acronym": "IO",
+   "name": "Inferior olive",
+   "color": "#858ae5",
+   "voxels_source_grid": 7724,
+   "volume_mm3": 120.6875
+  },
+  {
+   "index": 337,
+   "source_id": 314,
+   "atlas": "SARM",
+   "acronym": "LRt",
+   "name": "Lateral reticular nucleus",
+   "color": "#85d15e",
+   "voxels_source_grid": 1596,
+   "volume_mm3": 24.9375
+  },
+  {
+   "index": 338,
+   "source_id": 316,
+   "atlas": "SARM",
+   "acronym": "py",
+   "name": "Pyramidal tract",
+   "color": "#e549ac",
+   "voxels_source_grid": 11984,
+   "volume_mm3": 187.25
+  },
+  {
+   "index": 339,
+   "source_id": 317,
+   "atlas": "SARM",
+   "acronym": "pyx",
+   "name": "Pyramidal tract decussation",
+   "color": "#79cad1",
+   "voxels_source_grid": 1946,
+   "volume_mm3": 30.4062
+  },
+  {
+   "index": 340,
+   "source_id": 318,
+   "atlas": "SARM",
+   "acronym": "cst",
+   "name": "Corticospinal tract",
+   "color": "#e5c967",
+   "voxels_source_grid": 1606,
+   "volume_mm3": 25.0938
+  }
+ ],
+ "meshes": "meshes.json",
+ "mesh_units": "mm",
+ "mesh_note": "Marching-cubes surfaces of the atlas labels on the 0.25 mm source grid, decimated for display.",
+ "provenance": {
+  "dataset": "https://github.com/templateflow/tpl-NMT31Sym",
+  "licence": "CC0 1.0",
+  "citation": "Jung B, Taylor PA, Seidlitz J, et al. (2021). A comprehensive macaque fMRI pipeline and hierarchical atlas. NeuroImage 235:117997. doi:10.1016/j.neuroimage.2021.117997",
+  "additional_citation": "Hartig R, Glen D, Jung B, et al. (2021). The Subcortical Atlas of the Rhesus Macaque (SARM) for neuroimaging. NeuroImage 235:117996. doi:10.1016/j.neuroimage.2021.117996",
+  "sha256": {
+   "tpl-NMT31Sym_res-1_desc-brain_T1w.nii.gz": "5c448d5674ddc17ab379cc12c6180ee3a7d55cfdbbdf76a9aff02e509df2d63f",
+   "tpl-NMT31Sym_atlas-CHARM_scale-6_res-1_dseg.nii.gz": "b3ddc554a3a521945410eb28a6bf3a34a19b1051ff14ec23feeff737ae5d8cb7",
+   "tpl-NMT31Sym_atlas-SARM_scale-6_res-1_dseg.nii.gz": "ac8c11ce12303c37e37ffc05079514fe4b2994ee468171164938b61e1a0f0053",
+   "tpl-NMT31Sym_res-1_desc-brain_mask.nii.gz": "01c5fd9b4549a7c4e25f462a51e616d01e9e305b85476d17ba21024cb6f9af32",
+   "tpl-NMT31Sym_atlas-CHARM_dseg.tsv": "bbfe112ace31a1fc04c6659f3fb9fd4bd9c66e58bc6755e4998ade3b0fe4fd68",
+   "tpl-NMT31Sym_atlas-SARM_dseg.tsv": "dd42080bcaf1c09a5e94e63b9372d85d108c8f575417e1b7fbc6ec705ae9ba77"
+  }
+ },
+ "processing": [
+  "Source grid 400 × 400 × 300 at 0.25 mm, cropped to the brain. Template block-averaged and labels subsampled by nearest neighbour to 0.5 mm for the browser. Region volumes are counted on the source grid and cover both hemispheres.",
+  "134 cortical regions from CHARM level 6 and 206 subcortical regions from SARM level 6, the finest level of each atlas. In 1,634 source voxels both atlases carry a label; the SARM label is shown there. Too small to appear at 0.5 mm: obex.",
+  "Axis directions are those of the file header (right, anterior, superior) and agree with the labelled anatomy.",
+  "Region names are those of the atlas tables, with underscores replaced by spaces. Region colours were assigned for this site and carry no meaning.",
+  "The template is symmetric: each scan entered the average twice, once mirrored, so it cannot show differences between left and right."
+ ],
+ "sizes_bytes": {
+  "image-t1.u8.gz": 723135,
+  "labels.u16.gz": 151122
+ }
+}

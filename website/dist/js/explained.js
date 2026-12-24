@@ -2,7 +2,7 @@
 // Each summary was written from the open-access full text of the paper it describes (read via PubMed Central,
 // November 2026) and states only what that paper reports. A fact from any other paper carries its own [[reference]].
 // DOIs were checked with Crossref/Scite; none of these papers carries a retraction or editorial notice.
-// The Danionella summary was added in December 2026; its DOI was checked with Crossref.
+// The Danionella and macaque summaries were added in December 2026; their DOIs were checked with Crossref.
 import {LiveSpectrogram} from './livespec.js?v=20261113a';
 
 export const ARTICLES = [
@@ -234,6 +234,27 @@ export const ARTICLES = [
     terms: [['Swim bladder', 'A gas-filled chamber that fish use mainly to control buoyancy.'], ['Pulse', 'One very short sound, here lasting about 2.5 thousandths of a second.'], ['Burst', 'A series of pulses repeated at a steady rate.'], ['Micro-CT', 'X-ray imaging that shows the inside of a small object in three dimensions.']],
     links: [['#atlas/danionella', 'Danionella brain atlas'], ['#recordings/video', 'High-speed video from the study']],
   },
+  {
+    id: 'macaque-voices', species: 'rhesus-macaque', ref: 'fukushima2015', year: 2015, journal: 'Royal Society Open Science', sound: 'macaque-eight-voices', soundNote: 'One call from each of the eight monkeys in the study, joined by this site with silences between them.',
+    title: 'A monkey’s voice is in its coo',
+    dek: 'A computer could name the caller of a single macaque coo about nine times in ten, but only when it combined several features of the sound.',
+    question: [
+      'People recognise each other by voice. Macaques can also tell individuals apart by their “coo”, one of their most common calls.',
+      'Every coo is slightly different, even when the same monkey makes it. The question was where in the sound the caller’s identity lies: in one feature such as pitch, or spread across many.'],
+    method: [
+      'The researchers recorded eight adult rhesus macaques, four females and four males. The monkeys had been trained to coo often in a sound-insulated booth, with a sip of water or juice after each call. This gave 7,285 coos.',
+      'For each call the team measured six features, including pitch, length and how tonal or noisy the sound was. They also made a detailed map of how the energy in each call varied across pitch and time.',
+      'A computer program then learned to match calls to monkeys and was tested on calls it had not been trained on. With eight monkeys, guessing would be right 12.5% of the time.'],
+    found: [
+      'With one feature at a time, the program was right for 32 to 53% of calls. Combining pitch, length and tonal quality raised this to 80%. With the detailed sound map it reached 92%.',
+      'The informative parts of the map were linked to pitch and to whether a call slid downward or upward. One broad component, which reflects the shape of the throat and mouth above the voice box, was closely related to body weight across the eight animals.'],
+    matters: [
+      'The results show a clear physical basis for recognising a macaque by its voice, and that the cues come both from the voice box and from the vocal tract above it. The authors suggest that the forward part of the auditory cortex could combine such cues into a representation of the caller.'],
+    limits: [
+      'The study tested a computer program, not the monkeys’ own hearing. It cannot say which of the cues macaques use. The calls were made for a reward in a laboratory booth, and coos given in other situations could carry a different amount of information. The link to body size rests on eight animals.'],
+    terms: [['Coo', 'A tonal call that is one of the most common sounds macaques make.'], ['Pitch', 'How high or low a sound is; here, the fundamental frequency of the call.'], ['Classifier', 'A computer program that learns to sort examples into groups.'], ['Vocal tract', 'The throat, mouth and nose, which shape the sound made by the voice box.']],
+    links: [['#atlas/rhesus-macaque', 'Rhesus macaque brain atlas, including auditory cortex'], ['#recordings/macaque-eight-voices', 'Recordings from the study']],
+  },
 ];
 
 // References used only by these summaries (DOIs checked with Scite, November 2026).
@@ -279,7 +300,7 @@ export function renderArticle(main, id, ctx) {
       <p class="ex-dek">${esc(a.dek)}</p>
       <p class="ex-meta"><span>${minutes(a)} min read</span><span>${esc(a.journal)}, ${a.year}</span><a href="https://doi.org/${esc(ref.doi)}">Read the original paper</a></p>
     </header>
-    <figure class="wrap ex-fig">${s.photo ? `<img src="${esc(s.photo.src)}" alt="${esc(s.common)}">` : ''}<figcaption class="credit">${esc(s.common)} (<i>${esc(s.latin)}</i>). Photograph: ${esc(s.photo?.credit || '')}, ${esc(s.photo?.licence || '')}. ${esc(a.photoNote || 'Not an animal from the study.')}</figcaption></figure>
+    <figure class="wrap ex-fig">${s.photo ? `<img src="${esc(s.photo.src)}" alt="${esc(s.common)}"${s.photo.focus ? ` style="object-position:${s.photo.focus}"` : ''}>` : ''}<figcaption class="credit">${esc(s.common)} (<i>${esc(s.latin)}</i>). Photograph: ${esc(s.photo?.credit || '')}, ${esc(s.photo?.licence || '')}. ${esc(a.photoNote || 'Not an animal from the study.')}</figcaption></figure>
     <div class="wrap ex-body">
       <aside class="ex-side">
         <nav aria-label="In this summary"><ol>${sec.map(([k, t]) => `<li><a href="#explained/${a.id}" data-to="ex-${k}">${t}</a></li>`).join('')}<li><a href="#explained/${a.id}" data-to="ex-terms">Words to know</a></li></ol></nav>

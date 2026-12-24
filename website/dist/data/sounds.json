@@ -1938,5 +1938,125 @@
    "citation": "Cook VANO, Groneberg AH, Hoffmann M, Kadobianskyi M, Veith J, Schulze L, Henninger J, Britz R, Judkewitz B (2024) Ultrafast sound production mechanism in one of the smallest vertebrates. PNAS 121:e2314017121. doi:10.1073/pnas.2314017121"
   },
   "playback": "First 30 s of Audio S1 of the paper. Hydrophone recording, scaled to a common peak level; no filtering. Playback loudness does not represent the loudness in water."
+ },
+ {
+  "id": "macaque-eight-voices",
+  "species": "rhesus-macaque",
+  "title": "Eight different voices",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/eight-voices.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/eight-voices.png",
+   "t1": 5.7555,
+   "f0": 0.0,
+   "f1": 3981.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 24414,
+   "duration_s": 5.756,
+   "file": "Fukushima2015.zip: AL913.wav, BE443.wav, MU359.wav, QU640.wav, IO946.wav, SN433.wav, TH998.wav, TW215.wav",
+   "sha256": "a7cea538560195d3e70a41c2763ae7320ff0a3118ddb840988e4c09aa629bd15",
+   "doi": "10.5061/dryad.7f4p9",
+   "url": "https://zenodo.org/records/4945428",
+   "licence": "CC0 1.0",
+   "citation": "Fukushima M, Doyle AM, Mullarkey MP, Mishkin M, Averbeck BB (2015) Distributed acoustic cues for caller identity in macaque vocalization. Royal Society Open Science 2:150432. doi:10.1098/rsos.150432"
+  },
+  "playback": "One separately recorded call from each of eight monkeys (in order: Al, Be, Mu, Qu, Io, Sn, Th, Tw), joined by this site with 0.35 s of silence between them. The monkeys were not answering each other. Each call scaled to a common peak level; no filtering."
+ },
+ {
+  "id": "macaque-coo-be",
+  "species": "rhesus-macaque",
+  "title": "Coo, monkey Be (male)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-be.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-be.png",
+   "t1": 0.1948,
+   "f0": 0.0,
+   "f1": 3957.7,
+   "db_range": 60,
+   "nperseg": 512,
+   "hop": 128,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 24414,
+   "duration_s": 0.195,
+   "file": "Fukushima2015.zip: BE443.wav",
+   "sha256": "a7cea538560195d3e70a41c2763ae7320ff0a3118ddb840988e4c09aa629bd15",
+   "doi": "10.5061/dryad.7f4p9",
+   "url": "https://zenodo.org/records/4945428",
+   "licence": "CC0 1.0",
+   "citation": "Fukushima M, Doyle AM, Mullarkey MP, Mishkin M, Averbeck BB (2015) Distributed acoustic cues for caller identity in macaque vocalization. Royal Society Open Science 2:150432. doi:10.1098/rsos.150432"
+  },
+  "playback": "One call as segmented by the authors. 0.05 s of silence added before and after. Each call scaled to a common peak level; no filtering."
+ },
+ {
+  "id": "macaque-coo-sn",
+  "species": "rhesus-macaque",
+  "title": "Coo, monkey Sn (female)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-sn.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-sn.png",
+   "t1": 0.2702,
+   "f0": 0.0,
+   "f1": 3957.7,
+   "db_range": 60,
+   "nperseg": 512,
+   "hop": 128,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 24414,
+   "duration_s": 0.27,
+   "file": "Fukushima2015.zip: SN433.wav",
+   "sha256": "a7cea538560195d3e70a41c2763ae7320ff0a3118ddb840988e4c09aa629bd15",
+   "doi": "10.5061/dryad.7f4p9",
+   "url": "https://zenodo.org/records/4945428",
+   "licence": "CC0 1.0",
+   "citation": "Fukushima M, Doyle AM, Mullarkey MP, Mishkin M, Averbeck BB (2015) Distributed acoustic cues for caller identity in macaque vocalization. Royal Society Open Science 2:150432. doi:10.1098/rsos.150432"
+  },
+  "playback": "One call as segmented by the authors. 0.05 s of silence added before and after. Each call scaled to a common peak level; no filtering."
+ },
+ {
+  "id": "macaque-coo-th",
+  "species": "rhesus-macaque",
+  "title": "Coo, monkey Th (female)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-th.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-th.png",
+   "t1": 0.691,
+   "f0": 0.0,
+   "f1": 3957.7,
+   "db_range": 60,
+   "nperseg": 512,
+   "hop": 128,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 24414,
+   "duration_s": 0.691,
+   "file": "Fukushima2015.zip: TH998.wav",
+   "sha256": "a7cea538560195d3e70a41c2763ae7320ff0a3118ddb840988e4c09aa629bd15",
+   "doi": "10.5061/dryad.7f4p9",
+   "url": "https://zenodo.org/records/4945428",
+   "licence": "CC0 1.0",
+   "citation": "Fukushima M, Doyle AM, Mullarkey MP, Mishkin M, Averbeck BB (2015) Distributed acoustic cues for caller identity in macaque vocalization. Royal Society Open Science 2:150432. doi:10.1098/rsos.150432"
+  },
+  "playback": "One call as segmented by the authors. 0.05 s of silence added before and after. Each call scaled to a common peak level; no filtering."
  }
 ]
