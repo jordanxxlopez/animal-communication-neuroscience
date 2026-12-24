@@ -5,13 +5,15 @@ import {LiveSpectrogram} from './livespec.js?v=20261113a';
 const PLAY = '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 0l9 5-9 5z" fill="currentColor"/></svg>';
 const STOP = '<svg viewBox="0 0 10 10" aria-hidden="true"><rect width="10" height="10" fill="currentColor"/></svg>';
 // The recording that represents each species on this page; species not listed use their first recording.
-const FEATURE = {'zebra-finch': 'finch-song-B189', 'common-marmoset': 'marmoset-phee_223119', 'egyptian-fruit-bat': 'bat-social6', 'european-starling': 'starling-b1125-1'};
-const ORDER = ['zebra-finch', 'common-marmoset', 'house-mouse', 'egyptian-fruit-bat', 'european-starling', 'norway-rat', 'eurasian-blackcap', 'grey-mouse-lemur', 'domestic-cat', 'micklems-mole-rat', 'honeybee'];
+const FEATURE = {'zebra-finch': 'finch-song-B189', 'common-marmoset': 'marmoset-phee_223119', 'egyptian-fruit-bat': 'bat-social6', 'european-starling': 'starling-b1125-1', 'danionella': 'danionella-fig1'};
+const ORDER = ['zebra-finch', 'common-marmoset', 'house-mouse', 'egyptian-fruit-bat', 'danionella', 'european-starling', 'norway-rat', 'eurasian-blackcap', 'grey-mouse-lemur', 'domestic-cat', 'micklems-mole-rat', 'honeybee'];
 
-const lc = n => /^(Egyptian|Norway|European|Eurasian|Micklem|Ansell)/.test(n) ? n : n[0].toLowerCase() + n.slice(1);
+const lc = n => /^(Egyptian|Norway|European|Eurasian|Micklem|Ansell|Danionella)/.test(n) ? n : n[0].toLowerCase() + n.slice(1);
 let cleanup = [];
 export function teardown() { cleanup.forEach(f => { try { f(); } catch {} }); cleanup = []; }
 
+// Wide photographs name the part to keep in view when they are cropped to a tile.
+const focus = sp => sp.photo.focus ? ` style="object-position:${sp.photo.focus}"` : '';
 const short = c => { const m = (c || '').match(/^(.*?\(\d{4}\))/); return m ? m[1] : (c || '').split(' (')[0]; };
 
 export function renderHome(main, {SPECIES, SP, sounds, hasAtlas, cited, refList, esc, fmt, reduced, V, explainedCards, explainedCount}) {
@@ -33,8 +35,8 @@ export function renderHome(main, {SPECIES, SP, sounds, hasAtlas, cited, refList,
   main.innerHTML = `
   <section class="h-hero"><div class="wrap">
     <h1>How animals talk, and how their brains listen</h1>
-    <p class="h-lede">Birds, bats, rodents and primates communicate with sound. Their calls can be heard here, drawn as they play, beside real scans of the brains that produce and decode them.</p>
-    <div class="h-picker" role="group" aria-label="Play an animal">${feat.map(a => `<button type="button" class="h-chip" data-id="${a.sp.id}" aria-pressed="false"><img src="${esc(a.sp.photo.src)}" alt="">${esc(a.sp.common)}</button>`).join('')}</div>
+    <p class="h-lede">Birds, bats, rodents, primates and fish communicate with sound. Their calls can be heard here, drawn as they play, beside real scans of the brains that produce and decode them.</p>
+    <div class="h-picker" role="group" aria-label="Play an animal">${feat.map(a => `<button type="button" class="h-chip" data-id="${a.sp.id}" aria-pressed="false"><img src="${esc(a.sp.photo.tile || a.sp.photo.src)}" alt=""${focus(a.sp)}>${esc(a.sp.common)}</button>`).join('')}</div>
   </div>
   <div class="h-band" id="h-band"><div class="h-marquee" id="h-marquee" aria-hidden="true"></div><canvas id="h-spec" aria-hidden="true"></canvas>
     <p class="now" id="h-now" aria-live="polite">Choose an animal above. Its call is drawn here as it plays: time runs left to right, pitch from low to high.</p>${scale}</div>
@@ -74,7 +76,7 @@ export function renderHome(main, {SPECIES, SP, sounds, hasAtlas, cited, refList,
     <div class="h-wall-head"><h2>Meet the animals</h2><a href="#species">All species</a></div>
     <div class="h-band h-wall-band" id="h-wall-band"><canvas id="h-wall-spec" aria-hidden="true"></canvas><p class="now" id="h-wall-now" aria-live="polite">Press a picture to hear that animal. Press again to stop.</p>${scale}</div>
     <div class="h-wall">${feat.map(a => `<div class="h-tile" data-id="${a.sp.id}">
-      <img src="${esc(a.sp.photo.src)}" alt="" loading="lazy">
+      <img src="${esc(a.sp.photo.tile || a.sp.photo.src)}" alt="" loading="lazy"${focus(a.sp)}>
       <button type="button" class="hit" aria-label="Play: ${esc(a.sp.common)}, ${esc(a.s.kind.toLowerCase())}" aria-pressed="false"></button>
       ${a.speed > 1 ? `<span class="badge">${a.speed}× slower</span>` : ''}<span class="ring" aria-hidden="true">${PLAY}</span>
       <span class="meta"><b>${esc(a.sp.common)}</b><small>${esc(a.s.kind)}</small><span class="hook">${esc(a.sp.plain)}</span><a href="#species/${a.sp.id}">About the ${esc(lc(a.sp.common))}</a></span><span class="bar"></span></div>`).join('')}</div>

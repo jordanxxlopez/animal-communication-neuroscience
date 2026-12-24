@@ -2,6 +2,7 @@
 // Each summary was written from the open-access full text of the paper it describes (read via PubMed Central,
 // November 2026) and states only what that paper reports. A fact from any other paper carries its own [[reference]].
 // DOIs were checked with Crossref/Scite; none of these papers carries a retraction or editorial notice.
+// The Danionella summary was added in December 2026; its DOI was checked with Crossref.
 import {LiveSpectrogram} from './livespec.js?v=20261113a';
 
 export const ARTICLES = [
@@ -212,6 +213,27 @@ export const ARTICLES = [
     terms: [['Receptive field', 'The set of sound features that changes a neuron’s firing.'], ['NCM', 'Caudomedial nidopallium, a secondary auditory area of the songbird forebrain.'], ['Motif', 'A short, recognisable segment of starling song.'], ['Sparseness', 'Each neuron responding to only a few of all possible sounds.']],
     links: [['#atlas/european-starling', 'Starling brain atlas, including NCM'], ['#research/finch-strf', 'This site’s receptive-field models of zebra finch neurons']],
   },
+  {
+    id: 'danionella-drum', species: 'danionella', ref: 'cook2024', year: 2024, journal: 'PNAS', sound: 'danionella-fig1', soundNote: 'The clip shown in Fig. 1 of the paper.', photoNote: 'From Fig. 1A of the paper; the scale bar is 1 mm.',
+    title: 'How a 12-millimetre fish makes such a loud sound',
+    dek: 'Male Danionella cerebrum snap a piece of cartilage against the swim bladder, producing a pulse of sound faster than a muscle could make directly.',
+    question: [
+      'Many fish make sound by vibrating the swim bladder, a gas-filled chamber, with rhythmic muscle contractions. This usually gives a low hum. Others rub hard parts together, which gives irregular rasps.',
+      'Danionella cerebrum fits neither pattern. Males produce very short, loud pulses containing a wide range of pitches, yet repeat them at very regular intervals. The question was how so small an animal does this.'],
+    method: [
+      'The researchers placed three or four fish at a time, including at least one male, in a small aquarium with an underwater microphone. Each pulse triggered a high-speed camera running at 2,000 to 8,000 frames per second.',
+      'They also examined the sound organ in micro-CT scans, stained its muscle fibres, and compared gene activity in the drumming muscle with that in ordinary body muscle. Loudness was measured separately in a larger tank with five underwater microphones.'],
+    found: [
+      'Each pulse coincided with a sudden compression of one side of the front swim bladder. It was complete within a single frame at 8,000 frames per second, or less than 125 millionths of a second. That is more than ten times faster than any known muscle can contract.',
+      'Beside the swim bladder lie a specialised muscle, a rib and a small cartilage with a groove that fits the rib. The authors propose a catch-and-release mechanism: the muscle pulls the rib, the rib pulls the cartilage until it snaps free, and the cartilage strikes the swim bladder.',
+      'Calls came at two rates. At about 120 pulses per second the left and right sides took turns. At about 60 per second one side worked alone, which the authors say had not been reported in any other fish. A pulse corresponded to approximately 147 decibels, measured on the scale used in water, at one body length.'],
+    matters: [
+      'Animal movement is usually considered to be limited by how fast muscle can contract. Storing tension and releasing it suddenly gets around that limit. The authors suggest that competition between males in shallow, murky water contributed to the evolution of this mechanism.'],
+    limits: [
+      'The catch-and-release sequence is a model that combines the videos with the anatomy; the authors describe it as a hypothesis. Decibels in water and in air use different reference levels, so the figure cannot be set directly against sounds heard in air. The study explains how the sound is made and does not test what particular calls mean to other fish.'],
+    terms: [['Swim bladder', 'A gas-filled chamber that fish use mainly to control buoyancy.'], ['Pulse', 'One very short sound, here lasting about 2.5 thousandths of a second.'], ['Burst', 'A series of pulses repeated at a steady rate.'], ['Micro-CT', 'X-ray imaging that shows the inside of a small object in three dimensions.']],
+    links: [['#atlas/danionella', 'Danionella brain atlas'], ['#recordings/video', 'High-speed video from the study']],
+  },
 ];
 
 // References used only by these summaries (DOIs checked with Scite, November 2026).
@@ -222,13 +244,13 @@ export const EX_REFS = {
 
 const words = a => [a.dek, ...a.question, ...a.method, ...a.found, ...a.matters, ...a.limits].join(' ').split(/\s+/).length;
 const minutes = a => Math.max(2, Math.round(words(a) / 220));
-const lc = n => /^(Egyptian|Norway|European|Eurasian|Micklem|Ansell)/.test(n) ? n : n[0].toLowerCase() + n.slice(1);
+const lc = n => /^(Egyptian|Norway|European|Eurasian|Micklem|Ansell|Danionella)/.test(n) ? n : n[0].toLowerCase() + n.slice(1);
 let cleanup = [];
 export function teardown() { cleanup.forEach(f => { try { f(); } catch {} }); cleanup = []; }
 
 export function articleCards(list, {SP, esc}) {
   return `<div class="ex-cards">${list.map(a => { const s = SP[a.species]; return `<a class="ex-card" href="#explained/${a.id}">
-    <div class="img">${s.photo ? `<img src="${esc(s.photo.src)}" alt="" loading="lazy">` : ''}</div>
+    <div class="img">${s.photo ? `<img src="${esc(s.photo.tile || s.photo.src)}" alt="" loading="lazy"${s.photo.focus ? ` style="object-position:${s.photo.focus}"` : ''}>` : ''}</div>
     <span class="k">${esc(s.common)} · ${a.year}</span><b>${esc(a.title)}</b><p>${esc(a.dek)}</p><span class="m">${minutes(a)} min read</span></a>`; }).join('')}</div>`;
 }
 
@@ -257,7 +279,7 @@ export function renderArticle(main, id, ctx) {
       <p class="ex-dek">${esc(a.dek)}</p>
       <p class="ex-meta"><span>${minutes(a)} min read</span><span>${esc(a.journal)}, ${a.year}</span><a href="https://doi.org/${esc(ref.doi)}">Read the original paper</a></p>
     </header>
-    <figure class="wrap ex-fig">${s.photo ? `<img src="${esc(s.photo.src)}" alt="${esc(s.common)}">` : ''}<figcaption class="credit">${esc(s.common)} (<i>${esc(s.latin)}</i>). Photograph: ${esc(s.photo?.credit || '')}, ${esc(s.photo?.licence || '')}. Not an animal from the study.</figcaption></figure>
+    <figure class="wrap ex-fig">${s.photo ? `<img src="${esc(s.photo.src)}" alt="${esc(s.common)}">` : ''}<figcaption class="credit">${esc(s.common)} (<i>${esc(s.latin)}</i>). Photograph: ${esc(s.photo?.credit || '')}, ${esc(s.photo?.licence || '')}. ${esc(a.photoNote || 'Not an animal from the study.')}</figcaption></figure>
     <div class="wrap ex-body">
       <aside class="ex-side">
         <nav aria-label="In this summary"><ol>${sec.map(([k, t]) => `<li><a href="#explained/${a.id}" data-to="ex-${k}">${t}</a></li>`).join('')}<li><a href="#explained/${a.id}" data-to="ex-terms">Words to know</a></li></ol></nav>

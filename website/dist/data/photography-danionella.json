@@ -1,0 +1,12 @@
+[
+ {
+  "species": "danionella",
+  "asset": "assets/photos/danionella.jpg",
+  "title": "Fig. 1A",
+  "page": "https://doi.org/10.1073/pnas.2314017121",
+  "artist": "Cook et al. (2024)",
+  "licence": "CC BY 4.0",
+  "source_sha256": "962f94ab8333424762dcfa7d3bcc67fffce3da46a17d972bae08ad7a127bcb85",
+  "transformation": "Panel A cropped from the published figure and resized; no other edits. A tighter crop of the same panel (danionella-tile.jpg) is used on small tiles"
+ }
+]

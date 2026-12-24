@@ -1878,5 +1878,65 @@
    "citation": "Arneodo Z, Sainburg T, Jeanne J, Gentner T (2019) An acoustically isolated European starling song library. Zenodo. doi:10.5281/zenodo.3237218"
   },
   "playback": "First channel, at most the first 30 s, scaled to a common peak level. Recorded from a single bird in an acoustically isolated chamber."
+ },
+ {
+  "id": "danionella-fig1",
+  "species": "danionella",
+  "title": "Long burst of pulses",
+  "kind": "Pulse bursts",
+  "files": {
+   "original": "assets/sound/danionella/fig1.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/danionella/fig1.png",
+   "t1": 3.7,
+   "f0": 0.0,
+   "f1": 25000.0,
+   "db_range": 70,
+   "nperseg": 512,
+   "hop": 128,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 51200,
+   "duration_s": 3.7,
+   "file": "pnas.2314017121.sm11.wav",
+   "sha256": "54b1f2bc99299451d86acba6a8485a6ccb7475a67357a01945a58332150cc6bf",
+   "doi": "10.1073/pnas.2314017121",
+   "url": "https://doi.org/10.1073/pnas.2314017121",
+   "licence": "CC BY 4.0",
+   "citation": "Cook VANO, Groneberg AH, Hoffmann M, Kadobianskyi M, Veith J, Schulze L, Henninger J, Britz R, Judkewitz B (2024) Ultrafast sound production mechanism in one of the smallest vertebrates. PNAS 121:e2314017121. doi:10.1073/pnas.2314017121"
+  },
+  "playback": "Audio S2 of the paper, the clip shown in its Fig. 1. Hydrophone recording, scaled to a common peak level; no filtering. Playback loudness does not represent the loudness in water."
+ },
+ {
+  "id": "danionella-sequence",
+  "species": "danionella",
+  "title": "Typical sequence",
+  "kind": "Pulse bursts",
+  "files": {
+   "original": "assets/sound/danionella/sequence.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/danionella/sequence.png",
+   "t1": 30.0,
+   "f0": 0.0,
+   "f1": 25000.0,
+   "db_range": 70,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 51200,
+   "duration_s": 30.0,
+   "file": "pnas.2314017121.sm10.wav",
+   "sha256": "310c5034412555900f17a0d3b4f7067b5067718da75433e84177b322c8dd81b2",
+   "doi": "10.1073/pnas.2314017121",
+   "url": "https://doi.org/10.1073/pnas.2314017121",
+   "licence": "CC BY 4.0",
+   "citation": "Cook VANO, Groneberg AH, Hoffmann M, Kadobianskyi M, Veith J, Schulze L, Henninger J, Britz R, Judkewitz B (2024) Ultrafast sound production mechanism in one of the smallest vertebrates. PNAS 121:e2314017121. doi:10.1073/pnas.2314017121"
+  },
+  "playback": "First 30 s of Audio S1 of the paper. Hydrophone recording, scaled to a common peak level; no filtering. Playback loudness does not represent the loudness in water."
  }
 ]

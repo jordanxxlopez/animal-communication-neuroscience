@@ -1,12 +1,12 @@
 import {SPECIES as BASE_SPECIES, REFS as BASE_REFS, ATLASES as BASE_ATLASES, REVIEWS, VERDICTS} from './content.js?v=20261117a';
 import {NEWREFS, FINCH_PARTS, FINCH_GROUPS} from './chapters.js?v=20261117a';
-import {MORE_REFS, MORE_SPECIES, MORE_ATLASES, FINCH_SECTIONS, FINCH_FACTS, CHAPTER_PLAN} from './species.js?v=20261117a';
+import {MORE_REFS, MORE_SPECIES, MORE_ATLASES, FINCH_SECTIONS, FINCH_FACTS, CHAPTER_PLAN} from './species.js?v=20261224a';
 import * as charts from './charts.js?v=20261117a';
 import * as M from './models.js?v=20261117a';
-import {renderHome, teardown as homeTeardown} from './home.js?v=20261223a';
-import {ARTICLES, EX_REFS, articleCards, renderIndex as explainedIndex, renderArticle, teardown as exTeardown} from './explained.js?v=20261113d';
+import {renderHome, teardown as homeTeardown} from './home.js?v=20261224a';
+import {ARTICLES, EX_REFS, articleCards, renderIndex as explainedIndex, renderArticle, teardown as exTeardown} from './explained.js?v=20261224a';
 
-const V = '20261117a';
+const V = '20261224a';
 const SPECIES = [...BASE_SPECIES, ...MORE_SPECIES];
 const ATLASES = {...BASE_ATLASES, ...MORE_ATLASES};
 const REFS = {...BASE_REFS, ...NEWREFS, ...MORE_REFS, ...EX_REFS};
@@ -213,10 +213,10 @@ async function speciesPage(id, secId) {
   else {
     const plan = CHAPTER_PLAN[id] || {titles: [], inst: [], facts: []};
     const bird = s.group === 'Songbird', seen = new Set();
-    const AUD = /auditory|cochlear|inferior collicul|medial geniculate|superior oliv|lateral lemnisc|trapezoid body|field l\b|ovoidalis|nidopallium caudomedial|caudomedial nidopallium|caudal mesopallium|caudomedial mesopallium|high vocal|robust nucleus of the arcopallium|area x\b|cluster n\b/i, AUDA = new Set(['HVC', 'RA', 'LMAN', 'MAN', 'MLd', 'Ov', 'NCM', 'CMM', 'CM']);
+    const AUD = /auditory|cochlear|inferior collicul|medial geniculate|superior oliv|lateral lemnisc|trapezoid body|octaval (nucleus|population)|torus semicircularis|field l\b|ovoidalis|nidopallium caudomedial|caudomedial nidopallium|caudal mesopallium|caudomedial mesopallium|high vocal|robust nucleus of the arcopallium|area x\b|cluster n\b/i, AUDA = new Set(['HVC', 'RA', 'LMAN', 'MAN', 'MLd', 'Ov', 'NCM', 'CMM', 'CM']);
     const aud = (meta?.regions || []).filter(r => (AUD.test(r.name) || (bird && AUDA.has(r.acronym))) && !/, layer /i.test(r.name) && !seen.has(r.name) && seen.add(r.name));
     const brain = () => `<dl class="meta" style="margin-top:.9rem"><dt>Atlas</dt><dd>${esc(meta.title)}</dd><dt>Regions</dt><dd>${meta.regions?.length ? fmt(meta.regions.length) : 'Not delineated'}</dd>${meta.dims ? `<dt>Grid</dt><dd>${meta.dims.join(' × ')}${meta.unit === 'voxel' ? ' voxels' : ` at ${meta.spacing_mm[0]} mm`}</dd>` : ''}<dt>Source</dt><dd>${esc((meta.provenance.citation || '').split('. doi')[0])}</dd><dt>Licence</dt><dd>${esc(meta.provenance.licence)}</dd></dl>
-      ${aud.length ? `<h3 class="sub">${bird ? 'Auditory and song-system' : 'Auditory'} regions named in this atlas</h3><ul class="reg-links">${aud.slice(0, 16).map(r => `<li><a href="#atlas/${id}?r=${r.index}">${esc(r.name)}</a></li>`).join('')}</ul>${aud.length > 16 ? `<p class="small faint">${aud.length - 16} more in the atlas viewer.</p>` : ''}` : ''}
+      ${aud.length ? `<h3 class="sub">${bird ? 'Auditory and song-system' : s.group === 'Fish' ? 'Octaval (hearing and balance) and auditory' : 'Auditory'} regions named in this atlas</h3><ul class="reg-links">${aud.slice(0, 16).map(r => `<li><a href="#atlas/${id}?r=${r.index}">${esc(r.name)}</a></li>`).join('')}</ul>${aud.length > 16 ? `<p class="small faint">${aud.length - 16} more in the atlas viewer.</p>` : ''}` : ''}
       <p style="margin-top:.9rem"><a href="#atlas/${id}">Open the atlas viewer</a></p>`;
     let brainDone = false;
     s.body.forEach((b, i) => { let inst = plan.inst[i] || ''; if (inst === 'sounds' && !sounds.length) inst = ''; if (inst === 'atlas3d' && !meta) inst = ''; const isBrain = inst === 'atlas3d'; brainDone ||= isBrain;
@@ -232,7 +232,7 @@ async function speciesPage(id, secId) {
   const atlasFig = meta && !secs.some(x => x.inst === 'atlas3d' || x.inst === 'pathway');
   main.innerHTML = `<div class="wrap"><div class="sp-head"><div><p class="crumb"><a href="#species">Species</a> / ${esc(s.group)}</p><h1>${esc(s.common)}</h1><p class="latin">${esc(s.latin)}</p><p class="lede">${esc(s.plain)}</p>${(() => { const F = id === 'zebra-finch' ? FINCH_FACTS : [...(CHAPTER_PLAN[id]?.facts || []), ...(meta?.regions?.length ? [[fmt(meta.regions.length), 'regions in the brain atlas']] : []), ...(sounds.length ? [[fmt(sounds.length), sounds.length > 1 ? 'recordings' : 'recording']] : [])]; return F.length ? `<ul class="facts-row">${F.map(f => `<li><b>${esc(f[0])}</b> ${cited(f[1], used)}</li>`).join('')}</ul>` : ''; })()}
       <dl class="meta" style="margin-top:1.2rem"><dt>Signals</dt><dd>${esc(s.signal)}</dd><dt>Brain atlas</dt><dd>${meta ? `<a href="#atlas/${id}">${esc(meta.title)}</a>` : 'None available'}</dd><dt>Recordings</dt><dd>${sounds.length ? fmt(sounds.length) : 'None'}</dd></dl></div>
-    ${s.photo ? `<figure><img src="${esc(s.photo.src)}" alt="${esc(s.common)}"><p class="credit">Photograph: <a href="${esc(s.photo.url)}">${esc(s.photo.credit)}</a>, ${esc(s.photo.licence)}.${s.photo.note ? ' ' + esc(s.photo.note) : ''}</p></figure>` : '<div></div>'}</div></div>
+    ${s.photo ? `<figure><img src="${esc(s.photo.src)}" alt="${esc(s.common)}"${s.photo.focus ? ' style="height:auto;aspect-ratio:auto;object-fit:contain"' : ''}><p class="credit">Photograph: <a href="${esc(s.photo.url)}">${esc(s.photo.credit)}</a>, ${esc(s.photo.licence)}.${s.photo.note ? ' ' + esc(s.photo.note) : ''}</p></figure>` : '<div></div>'}</div></div>
   <nav class="subnav" aria-label="Sections"><ol>${secs.map(x => `<li><a href="#species/${id}/${x.id}" data-sec="${x.id}"><span class="sec-n">${secs.indexOf(x) + 1}</span>${esc(x.title)}</a></li>`).join('')}<li><a href="#species/${id}/refs" data-sec="refs">References</a></li></ol></nav>
   <div class="wrap">${secs.map(x => `<section class="sec" id="sec-${x.id}"><h2><span class="sec-n">${secs.indexOf(x) + 1}</span>${esc(x.title)}</h2>${x.full || (x.textOnly ? `<div class="prose text">${x.html}</div>` : `<div class="sec-grid${x.wide ? ' wide' : ''}"><div class="prose">${x.html}</div><div data-inst="${x.inst || ''}"></div></div>`)}</section>`).join('')}
     <section class="sec" id="sec-refs"><h2>References</h2><ol class="refs">${used.map(k => `<li>${refItem(k)}</li>`).join('') || '<li class="muted">See the atlas source above.</li>'}</ol></section></div>`;
@@ -240,6 +240,7 @@ async function speciesPage(id, secId) {
     song: async el => { const d = await getJSON('data/models/zebra-finch/strf.json'); return player(el, Object.entries(d.songs).map(([k, v], i) => ({title: `Song ${i + 1}`, short: String(i + 1), kind: `Song of male ${k}`, files: {original: v.audio}, spectrogram: {file: v.spec, t1: v.dur, f0: 500, f1: 8000, scale: 'log', db_range: 70}, source: {duration_s: v.dur, citation: 'Le, Bjoring & Meliza (2025), figshare 10.6084/m9.figshare.29203457', licence: 'CC BY 4.0'}})), {title: 'Songs of eight males'}); },
     pathway: async el => { el.innerHTML = '<figure><div class="plate-view" style="height:440px"></div></figure>'; const v = await specimen($('.plate-view', el), 'zebra-finch', nm => $$('[data-part]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.part === nm)))); $$('[data-part]').forEach(b => b.onclick = () => { const on = b.getAttribute('aria-pressed') !== 'true'; v.select(on ? b.dataset.part : null); }); },
     atlas3d: async el => { if (!meta.meshes) { el.innerHTML = `<figure><a href="#atlas/${id}"><img src="assets/atlas-thumbs/${id}.jpg?v=${V}" alt="Section through the ${esc(s.common)} brain scan" style="max-width:420px;width:100%"></a><figcaption>Section from the scan. No surfaces or region labels exist for this specimen.</figcaption></figure>`; return; } el.innerHTML = '<figure><div class="plate-view" style="height:420px"></div></figure>'; await specimen($('.plate-view', el), id); },
+    videos: async el => { const v = (await getJSON(`data/videos-${id}.json`)).at(-1); el.innerHTML = `<figure><video controls preload="metadata" src="${esc(v.web_file)}" style="width:100%;border-radius:8px"></video><figcaption>${esc(v.title)}. ${esc(v.description)} ${esc(v.credit)}, ${esc(v.id)}, ${esc(v.licence)}. <a href="#recordings/video">More video</a></figcaption></figure>`; },
     ear: el => M.mountEar(el, {initial: 'finch'}), strf: el => M.mountSTRF(el), ra: el => M.mountRA(el), neurons: el => M.mountNeurons(el, {species: id === 'house-mouse' ? 'house-mouse' : 'zebra-finch'}),
     sounds: el => player(el, sounds.slice(0, 8).map(x => ({...x, short: x.title.replace(/ — example /, ' ').replace(/Ultrasonic vocalizations, /, '').replace(/ of the source file/, '').slice(0, 26)})), {all: `#recordings/${sounds[0].id}`}),
   };
@@ -304,11 +305,12 @@ function libLoad(s) {
 }
 async function video() {
   setTitle('Research video');
-  const [old, bat] = await Promise.all([getJSON('data/videos.json'), getJSON('data/videos-bat.json')]);
+  const [old, bat, fish] = await Promise.all([getJSON('data/videos.json'), getJSON('data/videos-bat.json'), getJSON('data/videos-danionella.json')]);
   const items = [...old.map(v => ({sp: 'zebra-finch', title: /01833/.test(v.path) ? 'Intracellular recording from an HVC neuron during singing' : 'Group-housed zebra finches with individual microphones', src: 'assets/' + v.path.split('/').pop(), credit: `${v.credit}. ${v.license}`, link: v.source_url})),
-    ...bat.map(v => ({sp: 'egyptian-fruit-bat', title: v.title.replace(/^Example video of /, '').replace(/^./, c => c.toUpperCase()), text: v.description, src: v.web_file, credit: `Prat, Taub, Pratt & Yovel (2017). ${v.licence}`, link: v.url}))];
+    ...bat.map(v => ({sp: 'egyptian-fruit-bat', title: v.title.replace(/^Example video of /, '').replace(/^./, c => c.toUpperCase()), text: v.description, src: v.web_file, credit: `Prat, Taub, Pratt & Yovel (2017). ${v.licence}`, link: v.url})),
+    ...fish.map(v => ({sp: v.species, title: v.title, text: v.description, src: v.web_file, credit: `${v.credit}, ${v.id}. ${v.licence}.`, link: v.url}))];
   main.innerHTML = `<div class="wrap"><header class="page-head"><p class="crumb"><a href="#recordings">Recordings</a></p><h1>Research video</h1><p class="lede">Supplementary video from published studies and open datasets.</p></header>
-    ${['zebra-finch', 'egyptian-fruit-bat'].map(sp => `<h2 style="margin-top:1.4rem">${esc(SP[sp].common)}</h2><div class="film-grid">${items.filter(i => i.sp === sp).map(v => `<article class="film"><video controls preload="metadata" src="${esc(v.src)}"></video><h3>${esc(v.title)}</h3>${v.text ? `<p>${esc(v.text)}</p>` : ''}<p class="small faint">${esc(v.credit)} <a href="${esc(v.link)}">Source</a></p></article>`).join('')}</div>`).join('')}<div style="height:3rem"></div></div>`;
+    ${['zebra-finch', 'egyptian-fruit-bat', 'danionella'].map(sp => `<h2 style="margin-top:1.4rem">${esc(SP[sp].common)}</h2><div class="film-grid">${items.filter(i => i.sp === sp).map(v => `<article class="film"><video controls preload="metadata" src="${esc(v.src)}"></video><h3>${esc(v.title)}</h3>${v.text ? `<p>${esc(v.text)}</p>` : ''}<p class="small faint">${esc(v.credit)} <a href="${esc(v.link)}">Source</a></p></article>`).join('')}</div>`).join('')}<div style="height:3rem"></div></div>`;
 }
 
 // ---------------------------------------------------------------- research
@@ -396,6 +398,7 @@ async function dataPage() {
       <h2 style="margin-top:1.6rem">Reproducibility</h2><p>Derived files are generated from the original downloads by scripts in the <a href="${GH}">repository</a>. Source URLs and SHA-256 checksums are listed in <a href="${GH}/blob/main/research/sources-2026-11.json">sources-2026-11.json</a>.</p></div></div></div>`;
 }
 const RELEASES = [
+  ['3.2', '24 December 2026', 'Danionella, a transparent fish, added: brain atlas (207 labels), two recordings, three high-speed and behaviour videos, a species page and an explained study.'],
   ['3.1', '13 November 2026', 'Studies explained: plain-language summaries of ten published studies covering ten species, each written from the full text of the paper, with its limits and a glossary.'],
   ['3.0', '13 November 2026', 'New overview page: recordings drawn as live spectrograms while they play, a scroll-linked introduction and a wall of the animals. New typeface (Geist) and a neutral charcoal palette. The sperm whale was removed because no openly licensed brain imaging of the species exists.'],
   ['2.4', '12 November 2026', 'Mouse lemur brain atlas (120 structures). Recordings added: rat 22-kHz ultrasonic calls, three starling song recordings, eighteen call recordings of Micklem’s mole-rat, two mouse lemur calls.'],
@@ -407,7 +410,7 @@ const RELEASES = [
 function about() {
   setTitle('About');
   main.innerHTML = `<div class="wrap"><header class="page-head"><h1>About</h1><p class="lede">An independent, non-commercial collection of open data on animal communication and its neural basis, with an emphasis on three-dimensional brain atlases and the auditory and vocal systems.</p></header>
-  <div class="split" style="margin-bottom:3rem"><div class="text"><h2>Scope and sources</h2><p>All recordings, images, atlases, neuron reconstructions and videos come from published studies or public repositories and retain their original licences. Derived figures and models are generated from those data by published scripts. The collection is not affiliated with the institutions whose data it presents. Some resources, including the Allen mouse atlas and InsectBrainDB surfaces, permit non-commercial use only.</p>
+  <div class="split" style="margin-bottom:3rem"><div class="text"><h2>Scope and sources</h2><p>All recordings, images, atlases, neuron reconstructions and videos come from published studies or public repositories and retain their original licences. Derived figures and models are generated from those data by published scripts. The collection is not affiliated with the institutions whose data it presents. Some resources, including the Allen mouse atlas, the Danionella atlas and InsectBrainDB surfaces, permit non-commercial use only.</p>
     <h2>Citing</h2><p>Animal Communication &amp; Neuroscience (2026). https://jordanxxlopez.github.io/animal-communication-neuroscience/. Original data sources should be cited as listed on each page.</p></div>
   <div><h2>Accessibility</h2><p>Text size, contrast, colour theme and motion can be set under Display. Section views and the three-dimensional specimen views respond to the arrow keys, and every region shown in three dimensions is also listed as text. Charts are accompanied by data tables, and spectrograms carry text descriptions.</p><h2>Source code</h2><p><a href="${GH}">${GH.replace('https://', '')}</a></p>
     <h2>Corrections and contact</h2><p>Corrections, missing attributions and suggestions for datasets are received through the <a href="${GH}/issues">issue tracker</a> of the repository.</p></div></div>

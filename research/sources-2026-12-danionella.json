@@ -1,0 +1,65 @@
+[
+ {
+  "path": "data/raw/danionella/reference.nii.gz",
+  "url": "https://gin.g-node.org/danionella/dc_atlas/raw/master/atlases/dc_mixed_hhg6/1.0/template/reference.nii.gz",
+  "bytes": 685506297,
+  "sha256": "2ad0d5fdb603a44fbc729d491dbf66463898973e717122ae8e187d388b0dc87a",
+  "licence": "CC BY-NC-SA 4.0"
+ },
+ {
+  "path": "data/raw/danionella/segmentation.nii.gz",
+  "url": "https://gin.g-node.org/danionella/dc_atlas/raw/master/atlases/dc_mixed_hhg6/1.0/segmentation/MECE/1.0/segmentation.nii.gz",
+  "bytes": 3774975,
+  "sha256": "8e8bcf338db8e0e77de987a605c56886fe89cf34c89c2d142e7894b58e1464f9",
+  "licence": "CC BY-NC-SA 4.0"
+ },
+ {
+  "path": "data/raw/danionella/dc_label_descriptions.txt",
+  "url": "https://gin.g-node.org/danionella/dc_atlas/raw/master/atlases/dc_mixed_hhg6/1.0/segmentation/MECE/1.0/dc_label_descriptions.txt",
+  "bytes": 16925,
+  "sha256": "67aa1113313c0ef4de9cb52ffa3e9fea4014936d7f462365b6bcc3f375570c15",
+  "licence": "CC BY-NC-SA 4.0"
+ },
+ {
+  "path": "data/raw/danionella/pnas.2314017121.sm01.mp4",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10927587.1/pnas.2314017121.sm01.mp4",
+  "bytes": 23987656,
+  "sha256": "78533a58537055451417318b126d52ef4fd9a7e10f5125727b7c3e87d98804d0",
+  "licence": "CC BY 4.0"
+ },
+ {
+  "path": "data/raw/danionella/pnas.2314017121.sm02.mp4",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10927587.1/pnas.2314017121.sm02.mp4",
+  "bytes": 6005038,
+  "sha256": "6f9013d8910ebf5bf6fc1dbb5b451af3a84730d55560269bfeb2865231555396",
+  "licence": "CC BY 4.0"
+ },
+ {
+  "path": "data/raw/danionella/pnas.2314017121.sm05.mp4",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10927587.1/pnas.2314017121.sm05.mp4",
+  "bytes": 14412321,
+  "sha256": "c8f53492175fbcc0e5de3626d4b0c8396df939d3c8f20be507b15bc959bcf74f",
+  "licence": "CC BY 4.0"
+ },
+ {
+  "path": "data/raw/danionella/pnas.2314017121.sm10.wav",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10927587.1/pnas.2314017121.sm10.wav",
+  "bytes": 6144044,
+  "sha256": "310c5034412555900f17a0d3b4f7067b5067718da75433e84177b322c8dd81b2",
+  "licence": "CC BY 4.0"
+ },
+ {
+  "path": "data/raw/danionella/pnas.2314017121.sm11.wav",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10927587.1/pnas.2314017121.sm11.wav",
+  "bytes": 378924,
+  "sha256": "54b1f2bc99299451d86acba6a8485a6ccb7475a67357a01945a58332150cc6bf",
+  "licence": "CC BY 4.0"
+ },
+ {
+  "path": "data/raw/danionella/pnas.2314017121fig01.jpg",
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10927587.1/pnas.2314017121fig01.jpg",
+  "bytes": 992100,
+  "sha256": "962f94ab8333424762dcfa7d3bcc67fffce3da46a17d972bae08ad7a127bcb85",
+  "licence": "CC BY 4.0"
+ }
+]

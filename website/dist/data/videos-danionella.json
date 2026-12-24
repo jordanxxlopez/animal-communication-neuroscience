@@ -1,0 +1,44 @@
+[
+ {
+  "species": "danionella",
+  "id": "Movie S1",
+  "title": "Males vocalize in social contexts",
+  "description": "Danionella swimming in their home tank, with the spectrogram of the audio below.",
+  "credit": "Cook et al. (2024)",
+  "doi": "10.1073/pnas.2314017121",
+  "url": "https://doi.org/10.1073/pnas.2314017121",
+  "licence": "CC BY 4.0",
+  "source_file": "pnas.2314017121.sm01.mp4",
+  "source_sha256": "78533a58537055451417318b126d52ef4fd9a7e10f5125727b7c3e87d98804d0",
+  "web_file": "assets/video/danionella/movie-s1.mp4",
+  "transformation": "Re-encoded to H.264/AAC MP4 for browser playback (ffmpeg, CRF 23); frames, timing and audio content otherwise unchanged."
+ },
+ {
+  "species": "danionella",
+  "id": "Movie S2",
+  "title": "One-sided compression of the swim bladder produces a pulse",
+  "description": "A male filmed from below at 8,000 frames per second, played 100 times slower.",
+  "credit": "Cook et al. (2024)",
+  "doi": "10.1073/pnas.2314017121",
+  "url": "https://doi.org/10.1073/pnas.2314017121",
+  "licence": "CC BY 4.0",
+  "source_file": "pnas.2314017121.sm02.mp4",
+  "source_sha256": "6f9013d8910ebf5bf6fc1dbb5b451af3a84730d55560269bfeb2865231555396",
+  "web_file": "assets/video/danionella/movie-s2.mp4",
+  "transformation": "Re-encoded to H.264/AAC MP4 for browser playback (ffmpeg, CRF 23); frames, timing and audio content otherwise unchanged."
+ },
+ {
+  "species": "danionella",
+  "id": "Movie S5",
+  "title": "Calls of 120 pulses per second alternate between left and right",
+  "description": "Filmed at 5,000 frames per second, played 100 times slower. The strip below shows the pixels along the white line across the swim bladder.",
+  "credit": "Cook et al. (2024)",
+  "doi": "10.1073/pnas.2314017121",
+  "url": "https://doi.org/10.1073/pnas.2314017121",
+  "licence": "CC BY 4.0",
+  "source_file": "pnas.2314017121.sm05.mp4",
+  "source_sha256": "c8f53492175fbcc0e5de3626d4b0c8396df939d3c8f20be507b15bc959bcf74f",
+  "web_file": "assets/video/danionella/movie-s5.mp4",
+  "transformation": "Re-encoded to H.264/AAC MP4 for browser playback (ffmpeg, CRF 23); frames, timing and audio content otherwise unchanged."
+ }
+]

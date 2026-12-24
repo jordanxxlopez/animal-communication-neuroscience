@@ -96,5 +96,19 @@
   "url": "https://commons.wikimedia.org/",
   "licence": "CC0 / CC BY-SA (per image; see media/photography-manifest-2026-11.json)",
   "use": "Species pages"
+ },
+ {
+  "species": "danionella",
+  "name": "Danionella cerebrum brain atlas repository, dc_mixed_hhg6 v1.0",
+  "url": "https://gin.g-node.org/danionella/dc_atlas",
+  "licence": "CC BY-NC-SA 4.0",
+  "use": "Brain atlas sections and surfaces"
+ },
+ {
+  "species": "danionella",
+  "name": "Cook et al. (2024) supplementary audio, video and Fig. 1A",
+  "url": "https://doi.org/10.1073/pnas.2314017121",
+  "licence": "CC BY 4.0",
+  "use": "Two recordings, three videos, photograph"
  }
 ]

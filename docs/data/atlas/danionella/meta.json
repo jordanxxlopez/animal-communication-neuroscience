@@ -1,0 +1,1945 @@
+{
+ "species": "danionella",
+ "title": "Danionella cerebrum reference brain atlas (dc_mixed_hhg6, v1.0)",
+ "dims": [
+  166,
+  334,
+  108
+ ],
+ "spacing_mm": [
+  0.0075,
+  0.0075,
+  0.0075
+ ],
+ "view": {
+  "up": "-z",
+  "names": {
+   "x": "Sagittal",
+   "y": "Coronal",
+   "z": "Horizontal"
+  },
+  "ends": {
+   "x": [
+    "L",
+    "R"
+   ],
+   "y": [
+    "A",
+    "P"
+   ],
+   "z": [
+    "D",
+    "V"
+   ]
+  }
+ },
+ "flip_display": {
+  "y": false,
+  "z": false
+ },
+ "images": [
+  {
+   "file": "image-reference.u8.gz",
+   "name": "Average reference template of 21 adult fish",
+   "window_source_units": [
+    7986.317041015625,
+    57705.55898437505
+   ],
+   "kind": "measured average"
+  }
+ ],
+ "labels": {
+  "file": "labels.u16.gz",
+  "dtype": "uint16",
+  "count": 207
+ },
+ "regions": [
+  {
+   "index": 1,
+   "source_id": 1,
+   "acronym": "A",
+   "name": "Anterior thalamic nucleus",
+   "color": "#ff0033",
+   "voxels_source_grid": 41256,
+   "volume_mm3": 0.000645
+  },
+  {
+   "index": 2,
+   "source_id": 2,
+   "acronym": "AC",
+   "name": "Anterior cerebellar tract",
+   "color": "#00ff00",
+   "voxels_source_grid": 7601,
+   "volume_mm3": 0.000119
+  },
+  {
+   "index": 3,
+   "source_id": 3,
+   "acronym": "ALLN",
+   "name": "Anterior lateral line nerves",
+   "color": "#0000ff",
+   "voxels_source_grid": 62634,
+   "volume_mm3": 0.000979
+  },
+  {
+   "index": 4,
+   "source_id": 4,
+   "acronym": "AON",
+   "name": "Anterior octaval nucleus",
+   "color": "#ffff00",
+   "voxels_source_grid": 62255,
+   "volume_mm3": 0.000973
+  },
+  {
+   "index": 5,
+   "source_id": 5,
+   "acronym": "APN",
+   "name": "Accessory pretectal nucleus",
+   "color": "#00ff99",
+   "voxels_source_grid": 60351,
+   "volume_mm3": 0.000943
+  },
+  {
+   "index": 6,
+   "source_id": 6,
+   "acronym": "ATN",
+   "name": "Anterior tuberal nucleus",
+   "color": "#ff8c00",
+   "voxels_source_grid": 65723,
+   "volume_mm3": 0.001027
+  },
+  {
+   "index": 7,
+   "source_id": 7,
+   "acronym": "BSTa",
+   "name": "Bed nucleus of the stria terminalis, anterior division",
+   "color": "#ffefd5",
+   "voxels_source_grid": 12112,
+   "volume_mm3": 0.000189
+  },
+  {
+   "index": 8,
+   "source_id": 8,
+   "acronym": "BSTm",
+   "name": "Bed nucleus of the stria terminalis, medial division",
+   "color": "#0000cd",
+   "voxels_source_grid": 12668,
+   "volume_mm3": 0.000198
+  },
+  {
+   "index": 9,
+   "source_id": 9,
+   "acronym": "BSTpd",
+   "name": "Bed nucleus of the stria terminalis, posterior division",
+   "color": "#cd853f",
+   "voxels_source_grid": 25411,
+   "volume_mm3": 0.000397
+  },
+  {
+   "index": 10,
+   "source_id": 10,
+   "acronym": "C",
+   "name": "Central canal",
+   "color": "#d2b48c",
+   "voxels_source_grid": 3267,
+   "volume_mm3": 5.1e-05
+  },
+  {
+   "index": 11,
+   "source_id": 11,
+   "acronym": "Cans",
+   "name": "Ansulate commissure",
+   "color": "#66cdaa",
+   "voxels_source_grid": 34338,
+   "volume_mm3": 0.000537
+  },
+  {
+   "index": 12,
+   "source_id": 12,
+   "acronym": "Cantd",
+   "name": "Anterior commissure, dorsal part",
+   "color": "#dda0dd",
+   "voxels_source_grid": 3223,
+   "volume_mm3": 5e-05
+  },
+  {
+   "index": 13,
+   "source_id": 13,
+   "acronym": "Cantv",
+   "name": "Anterior commissure, ventral part",
+   "color": "#008b8b",
+   "voxels_source_grid": 14338,
+   "volume_mm3": 0.000224
+  },
+  {
+   "index": 14,
+   "source_id": 14,
+   "acronym": "CC",
+   "name": "Cerebellar crest",
+   "color": "#dea0dd",
+   "voxels_source_grid": 982867,
+   "volume_mm3": 0.015357
+  },
+  {
+   "index": 15,
+   "source_id": 15,
+   "acronym": "CCe-g",
+   "name": "Cerebellar corpus, granular layer",
+   "color": "#feefd5",
+   "voxels_source_grid": 1339037,
+   "volume_mm3": 0.020922
+  },
+  {
+   "index": 16,
+   "source_id": 16,
+   "acronym": "CCe-m",
+   "name": "Cerebellar corpus, molecular layer",
+   "color": "#6a5acd",
+   "voxels_source_grid": 1786531,
+   "volume_mm3": 0.027915
+  },
+  {
+   "index": 17,
+   "source_id": 17,
+   "acronym": "Ccer",
+   "name": "Cerebellar commissure",
+   "color": "#dca0dd",
+   "voxels_source_grid": 5642,
+   "volume_mm3": 8.8e-05
+  },
+  {
+   "index": 18,
+   "source_id": 18,
+   "acronym": "Cgus",
+   "name": "Commissure of the secondary gustatory nuclei",
+   "color": "#dda1dd",
+   "voxels_source_grid": 7399,
+   "volume_mm3": 0.000116
+  },
+  {
+   "index": 19,
+   "source_id": 19,
+   "acronym": "Chab",
+   "name": "Habenular commissure",
+   "color": "#a52a2a",
+   "voxels_source_grid": 1124,
+   "volume_mm3": 1.8e-05
+  },
+  {
+   "index": 20,
+   "source_id": 20,
+   "acronym": "Chor",
+   "name": "Horizontal commissure",
+   "color": "#fffafa",
+   "voxels_source_grid": 5976,
+   "volume_mm3": 9.3e-05
+  },
+  {
+   "index": 21,
+   "source_id": 21,
+   "acronym": "CIL",
+   "name": "Central nucleus of the inferior lobe",
+   "color": "#9370db",
+   "voxels_source_grid": 1776,
+   "volume_mm3": 2.8e-05
+  },
+  {
+   "index": 22,
+   "source_id": 22,
+   "acronym": "Cinf",
+   "name": "Commissura infima of Haller",
+   "color": "#da70d6",
+   "voxels_source_grid": 345,
+   "volume_mm3": 5e-06
+  },
+  {
+   "index": 23,
+   "source_id": 23,
+   "acronym": "CM",
+   "name": "Mammillary body",
+   "color": "#006a82",
+   "voxels_source_grid": 14838,
+   "volume_mm3": 0.000232
+  },
+  {
+   "index": 24,
+   "source_id": 24,
+   "acronym": "CO/OT",
+   "name": "Optic chiasm / optic tract",
+   "color": "#ffe4c4",
+   "voxels_source_grid": 458442,
+   "volume_mm3": 0.007163
+  },
+  {
+   "index": 25,
+   "source_id": 25,
+   "acronym": "CON",
+   "name": "Caudal octavolateralis nucleus",
+   "color": "#3cb371",
+   "voxels_source_grid": 52952,
+   "volume_mm3": 0.000827
+  },
+  {
+   "index": 26,
+   "source_id": 26,
+   "acronym": "CP",
+   "name": "Central posterior thalamic nucleus",
+   "color": "#00ffff",
+   "voxels_source_grid": 208804,
+   "volume_mm3": 0.003263
+  },
+  {
+   "index": 27,
+   "source_id": 27,
+   "acronym": "CPN",
+   "name": "Central pretectal nucleus",
+   "color": "#fee4c4",
+   "voxels_source_grid": 7576,
+   "volume_mm3": 0.000118
+  },
+  {
+   "index": 28,
+   "source_id": 28,
+   "acronym": "CPop",
+   "name": "Supraoptic commissure",
+   "color": "#daa520",
+   "voxels_source_grid": 22927,
+   "volume_mm3": 0.000358
+  },
+  {
+   "index": 29,
+   "source_id": 29,
+   "acronym": "Cpost",
+   "name": "Posterior commissure",
+   "color": "#008080",
+   "voxels_source_grid": 1932,
+   "volume_mm3": 3e-05
+  },
+  {
+   "index": 30,
+   "source_id": 30,
+   "acronym": "Ctec",
+   "name": "Tectal commissure",
+   "color": "#bc8f8f",
+   "voxels_source_grid": 16369,
+   "volume_mm3": 0.000256
+  },
+  {
+   "index": 31,
+   "source_id": 31,
+   "acronym": "Ctub",
+   "name": "Commissure of the posterior tuberculum",
+   "color": "#ff69b4",
+   "voxels_source_grid": 9661,
+   "volume_mm3": 0.000151
+  },
+  {
+   "index": 32,
+   "source_id": 32,
+   "acronym": "Cven",
+   "name": "Ventral rhombencephalic commisure",
+   "color": "#ffdab9",
+   "voxels_source_grid": 28863,
+   "volume_mm3": 0.000451
+  },
+  {
+   "index": 33,
+   "source_id": 33,
+   "acronym": "DAO",
+   "name": "Dorsal accessory optic nucleus",
+   "color": "#7cfc00",
+   "voxels_source_grid": 7020,
+   "volume_mm3": 0.00011
+  },
+  {
+   "index": 34,
+   "source_id": 34,
+   "acronym": "Dc",
+   "name": "Central zone of dorsal telencephalon area",
+   "color": "#4682b4",
+   "voxels_source_grid": 1741674,
+   "volume_mm3": 0.027214
+  },
+  {
+   "index": 35,
+   "source_id": 35,
+   "acronym": "DH",
+   "name": "Dorsal horn",
+   "color": "#8b4513",
+   "voxels_source_grid": 79733,
+   "volume_mm3": 0.001246
+  },
+  {
+   "index": 36,
+   "source_id": 36,
+   "acronym": "DIL",
+   "name": "Diffuse nucleus of the inferior lobe",
+   "color": "#7dfc00",
+   "voxels_source_grid": 465674,
+   "volume_mm3": 0.007276
+  },
+  {
+   "index": 37,
+   "source_id": 37,
+   "acronym": "DiV",
+   "name": "Diencephalic ventricle",
+   "color": "#ffdead",
+   "voxels_source_grid": 16067,
+   "volume_mm3": 0.000251
+  },
+  {
+   "index": 38,
+   "source_id": 38,
+   "acronym": "DIV",
+   "name": "Trochlear decussation",
+   "color": "#4782b4",
+   "voxels_source_grid": 1011,
+   "volume_mm3": 1.6e-05
+  },
+  {
+   "index": 39,
+   "source_id": 39,
+   "acronym": "Dl",
+   "name": "Lateral zone of dorsal telencephalon",
+   "color": "#5846b4",
+   "voxels_source_grid": 602520,
+   "volume_mm3": 0.009414
+  },
+  {
+   "index": 40,
+   "source_id": 40,
+   "acronym": "Dm",
+   "name": "Medial zone of dorsal telencephalon",
+   "color": "#b446ab",
+   "voxels_source_grid": 1006505,
+   "volume_mm3": 0.015727
+  },
+  {
+   "index": 41,
+   "source_id": 41,
+   "acronym": "DON",
+   "name": "Descending octaval nucleus",
+   "color": "#f5f5dc",
+   "voxels_source_grid": 558428,
+   "volume_mm3": 0.008725
+  },
+  {
+   "index": 42,
+   "source_id": 42,
+   "acronym": "DOT",
+   "name": "Dorsomedial optic tract",
+   "color": "#ff6600",
+   "voxels_source_grid": 16312,
+   "volume_mm3": 0.000255
+  },
+  {
+   "index": 43,
+   "source_id": 43,
+   "acronym": "Dp",
+   "name": "Posterior zone of dorsal telencephalon area",
+   "color": "#f5deb3",
+   "voxels_source_grid": 385628,
+   "volume_mm3": 0.006025
+  },
+  {
+   "index": 44,
+   "source_id": 44,
+   "acronym": "DP",
+   "name": "Dorsal posterior thalamic nucleus",
+   "color": "#ff00ff",
+   "voxels_source_grid": 72908,
+   "volume_mm3": 0.001139
+  },
+  {
+   "index": 45,
+   "source_id": 45,
+   "acronym": "DR",
+   "name": "Dorsal root",
+   "color": "#20b2aa",
+   "voxels_source_grid": 20538,
+   "volume_mm3": 0.000321
+  },
+  {
+   "index": 46,
+   "source_id": 46,
+   "acronym": "DTN",
+   "name": "Dorsal tegmental nucleus",
+   "color": "#ff1493",
+   "voxels_source_grid": 2340,
+   "volume_mm3": 3.7e-05
+  },
+  {
+   "index": 47,
+   "source_id": 47,
+   "acronym": "DV",
+   "name": "Descending trigeminal root",
+   "color": "#add8e6",
+   "voxels_source_grid": 141751,
+   "volume_mm3": 0.002215
+  },
+  {
+   "index": 48,
+   "source_id": 48,
+   "acronym": "E",
+   "name": "Epiphysis",
+   "color": "#708090",
+   "voxels_source_grid": 6633,
+   "volume_mm3": 0.000104
+  },
+  {
+   "index": 49,
+   "source_id": 49,
+   "acronym": "ECL",
+   "name": "External cellular layer of olfactory bulb",
+   "color": "#718090",
+   "voxels_source_grid": 90500,
+   "volume_mm3": 0.001414
+  },
+  {
+   "index": 50,
+   "source_id": 50,
+   "acronym": "EG",
+   "name": "Granular eminence",
+   "color": "#21b2aa",
+   "voxels_source_grid": 956035,
+   "volume_mm3": 0.014938
+  },
+  {
+   "index": 51,
+   "source_id": 51,
+   "acronym": "EmTl",
+   "name": "Lateral thalamic eminence",
+   "color": "#46efe7",
+   "voxels_source_grid": 46978,
+   "volume_mm3": 0.000734
+  },
+  {
+   "index": 52,
+   "source_id": 52,
+   "acronym": "EmTm",
+   "name": "Medial thalamic eminence",
+   "color": "#ffa07a",
+   "voxels_source_grid": 65863,
+   "volume_mm3": 0.001029
+  },
+  {
+   "index": 53,
+   "source_id": 53,
+   "acronym": "EmTr",
+   "name": "Rostral thalamic eminence",
+   "color": "#90ee90",
+   "voxels_source_grid": 27832,
+   "volume_mm3": 0.000435
+  },
+  {
+   "index": 54,
+   "source_id": 54,
+   "acronym": "ENd",
+   "name": "Entopeduncular nucleus, dorsal part",
+   "color": "#adff2f",
+   "voxels_source_grid": 26652,
+   "volume_mm3": 0.000416
+  },
+  {
+   "index": 55,
+   "source_id": 55,
+   "acronym": "ENv",
+   "name": "Entopeduncular nucleus, ventral part",
+   "color": "#f5fffa",
+   "voxels_source_grid": 19149,
+   "volume_mm3": 0.000299
+  },
+  {
+   "index": 56,
+   "source_id": 56,
+   "acronym": "EW",
+   "name": "Edinger-Westphal nucleus",
+   "color": "#ff6347",
+   "voxels_source_grid": 5059,
+   "volume_mm3": 7.9e-05
+  },
+  {
+   "index": 57,
+   "source_id": 57,
+   "acronym": "Flv",
+   "name": "Ventral part of lateral funiculus",
+   "color": "#faf0e6",
+   "voxels_source_grid": 80812,
+   "volume_mm3": 0.001263
+  },
+  {
+   "index": 58,
+   "source_id": 58,
+   "acronym": "FR",
+   "name": "Habenulo-interpeduncular tract",
+   "color": "#800000",
+   "voxels_source_grid": 11648,
+   "volume_mm3": 0.000182
+  },
+  {
+   "index": 59,
+   "source_id": 59,
+   "acronym": "Fv",
+   "name": "Ventral funiculus",
+   "color": "#32cd32",
+   "voxels_source_grid": 82577,
+   "volume_mm3": 0.00129
+  },
+  {
+   "index": 60,
+   "source_id": 60,
+   "acronym": "GC",
+   "name": "Central grey",
+   "color": "#d147ff",
+   "voxels_source_grid": 207599,
+   "volume_mm3": 0.003244
+  },
+  {
+   "index": 61,
+   "source_id": 61,
+   "acronym": "GL",
+   "name": "Glomerular layer of olfactory bulb",
+   "color": "#ff00bf",
+   "voxels_source_grid": 281831,
+   "volume_mm3": 0.004404
+  },
+  {
+   "index": 62,
+   "source_id": 62,
+   "acronym": "Had",
+   "name": "Dorsal habenular nucleus",
+   "color": "#fe8c00",
+   "voxels_source_grid": 139455,
+   "volume_mm3": 0.002179
+  },
+  {
+   "index": 63,
+   "source_id": 63,
+   "acronym": "Hav",
+   "name": "Ventral habenular nucleus",
+   "color": "#1b6eff",
+   "voxels_source_grid": 47794,
+   "volume_mm3": 0.000747
+  },
+  {
+   "index": 64,
+   "source_id": 64,
+   "acronym": "Hc",
+   "name": "Caudal zone of periventricular hypothalamus",
+   "color": "#db7093",
+   "voxels_source_grid": 1398689,
+   "volume_mm3": 0.021855
+  },
+  {
+   "index": 65,
+   "source_id": 65,
+   "acronym": "Hd",
+   "name": "Dorsal zone of periventricular hypothalamus",
+   "color": "#ffc0cb",
+   "voxels_source_grid": 207171,
+   "volume_mm3": 0.003237
+  },
+  {
+   "index": 66,
+   "source_id": 66,
+   "acronym": "Hv",
+   "name": "Ventral zone of periventricular hypothalamus",
+   "color": "#fe1493",
+   "voxels_source_grid": 153086,
+   "volume_mm3": 0.002392
+  },
+  {
+   "index": 67,
+   "source_id": 67,
+   "acronym": "I",
+   "name": "Intermediate thalamic nucleus",
+   "color": "#ff8d00",
+   "voxels_source_grid": 5548,
+   "volume_mm3": 8.7e-05
+  },
+  {
+   "index": 68,
+   "source_id": 68,
+   "acronym": "IAF",
+   "name": "Inner arcuate fibers",
+   "color": "#8fbc8f",
+   "voxels_source_grid": 9620,
+   "volume_mm3": 0.00015
+  },
+  {
+   "index": 69,
+   "source_id": 69,
+   "acronym": "ICL",
+   "name": "Internal cellular layer of olfactory bulb",
+   "color": "#ff8b00",
+   "voxels_source_grid": 80194,
+   "volume_mm3": 0.001253
+  },
+  {
+   "index": 70,
+   "source_id": 70,
+   "acronym": "IMRF",
+   "name": "Intermediate reticular formation",
+   "color": "#fffff0",
+   "voxels_source_grid": 492675,
+   "volume_mm3": 0.007698
+  },
+  {
+   "index": 71,
+   "source_id": 71,
+   "acronym": "IN",
+   "name": "Intermediate nucleus",
+   "color": "#ffaa00",
+   "voxels_source_grid": 2809,
+   "volume_mm3": 4.4e-05
+  },
+  {
+   "index": 72,
+   "source_id": 72,
+   "acronym": "IO",
+   "name": "Inferior olive",
+   "color": "#00ced1",
+   "voxels_source_grid": 52776,
+   "volume_mm3": 0.000825
+  },
+  {
+   "index": 73,
+   "source_id": 73,
+   "acronym": "IR",
+   "name": "Inferior raphe",
+   "color": "#ffb82b",
+   "voxels_source_grid": 32898,
+   "volume_mm3": 0.000514
+  },
+  {
+   "index": 74,
+   "source_id": 74,
+   "acronym": "IRF",
+   "name": "Inferior reticular formation",
+   "color": "#6b8000",
+   "voxels_source_grid": 401410,
+   "volume_mm3": 0.006272
+  },
+  {
+   "index": 75,
+   "source_id": 75,
+   "acronym": "LC",
+   "name": "Locus coeruleus",
+   "color": "#fffacd",
+   "voxels_source_grid": 4198,
+   "volume_mm3": 6.6e-05
+  },
+  {
+   "index": 76,
+   "source_id": 76,
+   "acronym": "LCa",
+   "name": "Caudal lobe of cerebellum",
+   "color": "#ff8c01",
+   "voxels_source_grid": 638611,
+   "volume_mm3": 0.009978
+  },
+  {
+   "index": 77,
+   "source_id": 77,
+   "acronym": "LFB",
+   "name": "Lateral forebrain bundle",
+   "color": "#9400d3",
+   "voxels_source_grid": 19999,
+   "volume_mm3": 0.000312
+  },
+  {
+   "index": 78,
+   "source_id": 78,
+   "acronym": "LH",
+   "name": "Lateral hypothalamic nucleus",
+   "color": "#b22222",
+   "voxels_source_grid": 17542,
+   "volume_mm3": 0.000274
+  },
+  {
+   "index": 79,
+   "source_id": 79,
+   "acronym": "LLF",
+   "name": "Lateral longitudinal fascicle",
+   "color": "#ff7f50",
+   "voxels_source_grid": 106988,
+   "volume_mm3": 0.001672
+  },
+  {
+   "index": 80,
+   "source_id": 80,
+   "acronym": "LOT",
+   "name": "Lateral olfactory tract",
+   "color": "#87ceeb",
+   "voxels_source_grid": 8513,
+   "volume_mm3": 0.000133
+  },
+  {
+   "index": 81,
+   "source_id": 81,
+   "acronym": "LR",
+   "name": "Lateral recess of diencephalic ventricle",
+   "color": "#6495ed",
+   "voxels_source_grid": 5621,
+   "volume_mm3": 8.8e-05
+  },
+  {
+   "index": 82,
+   "source_id": 82,
+   "acronym": "LRN",
+   "name": "Lateral reticular nucleus",
+   "color": "#f0e68c",
+   "voxels_source_grid": 49893,
+   "volume_mm3": 0.00078
+  },
+  {
+   "index": 83,
+   "source_id": 83,
+   "acronym": "MAC",
+   "name": "Mauthner cell",
+   "color": "#9500d3",
+   "voxels_source_grid": 2803,
+   "volume_mm3": 4.4e-05
+  },
+  {
+   "index": 84,
+   "source_id": 84,
+   "acronym": "MaON",
+   "name": "Magnocellular octaval nucleus",
+   "color": "#fe6600",
+   "voxels_source_grid": 26174,
+   "volume_mm3": 0.000409
+  },
+  {
+   "index": 85,
+   "source_id": 85,
+   "acronym": "MFB",
+   "name": "Medial forebrain bundle",
+   "color": "#6b8e23",
+   "voxels_source_grid": 14574,
+   "volume_mm3": 0.000228
+  },
+  {
+   "index": 86,
+   "source_id": 86,
+   "acronym": "MFN",
+   "name": "Medial funicular nucleus",
+   "color": "#87cefa",
+   "voxels_source_grid": 172228,
+   "volume_mm3": 0.002691
+  },
+  {
+   "index": 87,
+   "source_id": 87,
+   "acronym": "MLF",
+   "name": "Medial longitudinal fascicle",
+   "color": "#8b008b",
+   "voxels_source_grid": 439248,
+   "volume_mm3": 0.006863
+  },
+  {
+   "index": 88,
+   "source_id": 88,
+   "acronym": "MON",
+   "name": "Medial octavolateralis nucleus",
+   "color": "#ffa500",
+   "voxels_source_grid": 652083,
+   "volume_mm3": 0.010189
+  },
+  {
+   "index": 89,
+   "source_id": 89,
+   "acronym": "MOT",
+   "name": "Medial olfactory tract",
+   "color": "#f6f5dc",
+   "voxels_source_grid": 8055,
+   "volume_mm3": 0.000126
+  },
+  {
+   "index": 90,
+   "source_id": 90,
+   "acronym": "NC",
+   "name": "Commissural nucleus of Cajal",
+   "color": "#f4f5dc",
+   "voxels_source_grid": 21480,
+   "volume_mm3": 0.000336
+  },
+  {
+   "index": 91,
+   "source_id": 91,
+   "acronym": "NDV",
+   "name": "Nucleus of the descending trigeminal root",
+   "color": "#ffe4b5",
+   "voxels_source_grid": 12123,
+   "volume_mm3": 0.000189
+  },
+  {
+   "index": 92,
+   "source_id": 92,
+   "acronym": "NI",
+   "name": "Isthmic nucleus",
+   "color": "#d2691e",
+   "voxels_source_grid": 36842,
+   "volume_mm3": 0.000576
+  },
+  {
+   "index": 93,
+   "source_id": 93,
+   "acronym": "NIn",
+   "name": "Interpeduncular nucleus",
+   "color": "#8c008b",
+   "voxels_source_grid": 172879,
+   "volume_mm3": 0.002701
+  },
+  {
+   "index": 94,
+   "source_id": 94,
+   "acronym": "NLL",
+   "name": "Nucleus of the lateral lemniscus",
+   "color": "#d3691e",
+   "voxels_source_grid": 2325,
+   "volume_mm3": 3.6e-05
+  },
+  {
+   "index": 95,
+   "source_id": 95,
+   "acronym": "nLOT-a",
+   "name": "Nucleus of the lateral olfactory tract, anterior part",
+   "color": "#fff8dc",
+   "voxels_source_grid": 96186,
+   "volume_mm3": 0.001503
+  },
+  {
+   "index": 96,
+   "source_id": 96,
+   "acronym": "nLOT-i",
+   "name": "Nucleus of the lateral olfactory tract, intermediate part",
+   "color": "#2f4f4f",
+   "voxels_source_grid": 77395,
+   "volume_mm3": 0.001209
+  },
+  {
+   "index": 97,
+   "source_id": 97,
+   "acronym": "nLOT-p",
+   "name": "Nucleus of the lateral olfactory tract, posterior part",
+   "color": "#8b713d",
+   "voxels_source_grid": 71100,
+   "volume_mm3": 0.001111
+  },
+  {
+   "index": 98,
+   "source_id": 98,
+   "acronym": "NLV",
+   "name": "Nucleus lateralis valvulae",
+   "color": "#afeeee",
+   "voxels_source_grid": 138072,
+   "volume_mm3": 0.002157
+  },
+  {
+   "index": 99,
+   "source_id": 99,
+   "acronym": "NMLF",
+   "name": "Nucleus of the medial longitudinal fascicle",
+   "color": "#fff0f5",
+   "voxels_source_grid": 82263,
+   "volume_mm3": 0.001285
+  },
+  {
+   "index": 100,
+   "source_id": 100,
+   "acronym": "NR",
+   "name": "Red nucleus",
+   "color": "#dc7093",
+   "voxels_source_grid": 1071,
+   "volume_mm3": 1.7e-05
+  },
+  {
+   "index": 101,
+   "source_id": 101,
+   "acronym": "OENc",
+   "name": "Octavolateralis efferent neurons, caudal part",
+   "color": "#fef0f5",
+   "voxels_source_grid": 2483,
+   "volume_mm3": 3.9e-05
+  },
+  {
+   "index": 102,
+   "source_id": 102,
+   "acronym": "OENr",
+   "name": "Octavolateralis efferent neurons, rostral part",
+   "color": "#ff4500",
+   "voxels_source_grid": 35962,
+   "volume_mm3": 0.000562
+  },
+  {
+   "index": 103,
+   "source_id": 103,
+   "acronym": "P",
+   "name": "Posterior thalamic nucleus",
+   "color": "#f0ffff",
+   "voxels_source_grid": 8835,
+   "volume_mm3": 0.000138
+  },
+  {
+   "index": 104,
+   "source_id": 104,
+   "acronym": "PC",
+   "name": "Posterior cerebellar tract",
+   "color": "#ffd700",
+   "voxels_source_grid": 9412,
+   "volume_mm3": 0.000147
+  },
+  {
+   "index": 105,
+   "source_id": 105,
+   "acronym": "PCN",
+   "name": "Paracommissural nucleus",
+   "color": "#d8bfd8",
+   "voxels_source_grid": 8309,
+   "volume_mm3": 0.00013
+  },
+  {
+   "index": 106,
+   "source_id": 106,
+   "acronym": "PGa",
+   "name": "Anterior preglomerular nucleus",
+   "color": "#ffe4e1",
+   "voxels_source_grid": 29580,
+   "volume_mm3": 0.000462
+  },
+  {
+   "index": 107,
+   "source_id": 107,
+   "acronym": "PGc",
+   "name": "Caudal preglomerular nucleus",
+   "color": "#da7093",
+   "voxels_source_grid": 961,
+   "volume_mm3": 1.5e-05
+  },
+  {
+   "index": 108,
+   "source_id": 108,
+   "acronym": "PGl",
+   "name": "Lateral preglomerular nucleus",
+   "color": "#2e8b57",
+   "voxels_source_grid": 166659,
+   "volume_mm3": 0.002604
+  },
+  {
+   "index": 109,
+   "source_id": 109,
+   "acronym": "PGm",
+   "name": "Medial preglomerular nucleus",
+   "color": "#fe00ff",
+   "voxels_source_grid": 80251,
+   "volume_mm3": 0.001254
+  },
+  {
+   "index": 110,
+   "source_id": 110,
+   "acronym": "PGZ",
+   "name": "Periventricular grey zone of optic tectum",
+   "color": "#0100ff",
+   "voxels_source_grid": 2847719,
+   "volume_mm3": 0.044496
+  },
+  {
+   "index": 111,
+   "source_id": 111,
+   "acronym": "PL",
+   "name": "Perilemniscal nucleus",
+   "color": "#9acd32",
+   "voxels_source_grid": 19842,
+   "volume_mm3": 0.00031
+  },
+  {
+   "index": 112,
+   "source_id": 112,
+   "acronym": "PLLN",
+   "name": "Posterior lateral line nerves",
+   "color": "#bdb76b",
+   "voxels_source_grid": 47397,
+   "volume_mm3": 0.000741
+  },
+  {
+   "index": 113,
+   "source_id": 113,
+   "acronym": "PM",
+   "name": "Magnocellular preoptic nucleus",
+   "color": "#cd32c3",
+   "voxels_source_grid": 17791,
+   "volume_mm3": 0.000278
+  },
+  {
+   "index": 114,
+   "source_id": 114,
+   "acronym": "PMg",
+   "name": "Gigantocellular part of magnocellular preoptic nucleus",
+   "color": "#e6e6fa",
+   "voxels_source_grid": 1868,
+   "volume_mm3": 2.9e-05
+  },
+  {
+   "index": 115,
+   "source_id": 115,
+   "acronym": "PO",
+   "name": "Posterior pretectal nucleus",
+   "color": "#e7e6fa",
+   "voxels_source_grid": 5305,
+   "volume_mm3": 8.3e-05
+  },
+  {
+   "index": 116,
+   "source_id": 116,
+   "acronym": "POF",
+   "name": "Primary olfactory fiber layer",
+   "color": "#cd5c5c",
+   "voxels_source_grid": 309769,
+   "volume_mm3": 0.00484
+  },
+  {
+   "index": 117,
+   "source_id": 117,
+   "acronym": "PON",
+   "name": "Posterior octaval nucleus",
+   "color": "#40e0d0",
+   "voxels_source_grid": 20667,
+   "volume_mm3": 0.000323
+  },
+  {
+   "index": 118,
+   "source_id": 118,
+   "acronym": "PPa",
+   "name": "Parvocellular preoptic nucleus, anterior part",
+   "color": "#9bcd32",
+   "voxels_source_grid": 325283,
+   "volume_mm3": 0.005083
+  },
+  {
+   "index": 119,
+   "source_id": 119,
+   "acronym": "PPd",
+   "name": "Periventricular pretectal nucleus, dorsal part",
+   "color": "#ce5c5c",
+   "voxels_source_grid": 7497,
+   "volume_mm3": 0.000117
+  },
+  {
+   "index": 120,
+   "source_id": 120,
+   "acronym": "PPp",
+   "name": "Parvocellular preoptic nucleus, posterior part",
+   "color": "#cc5c5c",
+   "voxels_source_grid": 78337,
+   "volume_mm3": 0.001224
+  },
+  {
+   "index": 121,
+   "source_id": 121,
+   "acronym": "PPv",
+   "name": "Periventricular pretectal nucleus, ventral part",
+   "color": "#5f9ea0",
+   "voxels_source_grid": 28984,
+   "volume_mm3": 0.000453
+  },
+  {
+   "index": 122,
+   "source_id": 122,
+   "acronym": "PR",
+   "name": "Posterior recess of diencephalic ventricle",
+   "color": "#008000",
+   "voxels_source_grid": 8221,
+   "volume_mm3": 0.000128
+  },
+  {
+   "index": 123,
+   "source_id": 123,
+   "acronym": "PSm",
+   "name": "Magnocellular superficial pretectal nucleus",
+   "color": "#fe4500",
+   "voxels_source_grid": 11642,
+   "volume_mm3": 0.000182
+  },
+  {
+   "index": 124,
+   "source_id": 124,
+   "acronym": "PSp",
+   "name": "Parvocellular superficial pretectal nucleus",
+   "color": "#90bc8f",
+   "voxels_source_grid": 46442,
+   "volume_mm3": 0.000726
+  },
+  {
+   "index": 125,
+   "source_id": 125,
+   "acronym": "PTN",
+   "name": "Posterior tuberal nucleus",
+   "color": "#c71585",
+   "voxels_source_grid": 68256,
+   "volume_mm3": 0.001066
+  },
+  {
+   "index": 126,
+   "source_id": 126,
+   "acronym": "PVO",
+   "name": "Paraventricular organ",
+   "color": "#b0c4de",
+   "voxels_source_grid": 85220,
+   "volume_mm3": 0.001332
+  },
+  {
+   "index": 127,
+   "source_id": 127,
+   "acronym": "R",
+   "name": "Rostrolateral nucleus",
+   "color": "#1e90ff",
+   "voxels_source_grid": 1385,
+   "volume_mm3": 2.2e-05
+  },
+  {
+   "index": 128,
+   "source_id": 128,
+   "acronym": "RT",
+   "name": "Rostral tegmental nucleus",
+   "color": "#22ff00",
+   "voxels_source_grid": 76163,
+   "volume_mm3": 0.00119
+  },
+  {
+   "index": 129,
+   "source_id": 129,
+   "acronym": "RV",
+   "name": "Rhombencephalic ventricle",
+   "color": "#98fb98",
+   "voxels_source_grid": 38094,
+   "volume_mm3": 0.000595
+  },
+  {
+   "index": 130,
+   "source_id": 130,
+   "acronym": "SC",
+   "name": "Suprachiasmatic nucleus",
+   "color": "#a0522d",
+   "voxels_source_grid": 63237,
+   "volume_mm3": 0.000988
+  },
+  {
+   "index": 131,
+   "source_id": 131,
+   "acronym": "SCO",
+   "name": "Subcommissural organ",
+   "color": "#ff0000",
+   "voxels_source_grid": 743,
+   "volume_mm3": 1.2e-05
+  },
+  {
+   "index": 132,
+   "source_id": 132,
+   "acronym": "SD",
+   "name": "Dorsal sac",
+   "color": "#01ff00",
+   "voxels_source_grid": 19336,
+   "volume_mm3": 0.000302
+  },
+  {
+   "index": 133,
+   "source_id": 133,
+   "acronym": "SG",
+   "name": "Subglomerular nucleus",
+   "color": "#0001ff",
+   "voxels_source_grid": 4119,
+   "volume_mm3": 6.4e-05
+  },
+  {
+   "index": 134,
+   "source_id": 134,
+   "acronym": "SGN",
+   "name": "Secondary gustatory nucleus",
+   "color": "#ff01ff",
+   "voxels_source_grid": 38258,
+   "volume_mm3": 0.000598
+  },
+  {
+   "index": 135,
+   "source_id": 135,
+   "acronym": "SGT",
+   "name": "Secondary gustatory tract",
+   "color": "#6f8090",
+   "voxels_source_grid": 161414,
+   "volume_mm3": 0.002522
+  },
+  {
+   "index": 136,
+   "source_id": 136,
+   "acronym": "SO",
+   "name": "Secondary octaval population",
+   "color": "#ff00fe",
+   "voxels_source_grid": 89841,
+   "volume_mm3": 0.001404
+  },
+  {
+   "index": 137,
+   "source_id": 137,
+   "acronym": "SR",
+   "name": "Superior raphe",
+   "color": "#fd00ff",
+   "voxels_source_grid": 40478,
+   "volume_mm3": 0.000632
+  },
+  {
+   "index": 138,
+   "source_id": 138,
+   "acronym": "SRF",
+   "name": "Superior reticular formation",
+   "color": "#0100cd",
+   "voxels_source_grid": 339880,
+   "volume_mm3": 0.005311
+  },
+  {
+   "index": 139,
+   "source_id": 139,
+   "acronym": "SRN",
+   "name": "Superior reticular nucleus",
+   "color": "#0001cd",
+   "voxels_source_grid": 20876,
+   "volume_mm3": 0.000326
+  },
+  {
+   "index": 140,
+   "source_id": 140,
+   "acronym": "T",
+   "name": "Tangential nucleus",
+   "color": "#d3b48c",
+   "voxels_source_grid": 12145,
+   "volume_mm3": 0.00019
+  },
+  {
+   "index": 141,
+   "source_id": 141,
+   "acronym": "TBS",
+   "name": "Bulbo-spinal tract",
+   "color": "#67cdaa",
+   "voxels_source_grid": 144478,
+   "volume_mm3": 0.002257
+  },
+  {
+   "index": 142,
+   "source_id": 142,
+   "acronym": "TelV",
+   "name": "Telencephalic ventricles",
+   "color": "#d1b48c",
+   "voxels_source_grid": 5152,
+   "volume_mm3": 8e-05
+  },
+  {
+   "index": 143,
+   "source_id": 143,
+   "acronym": "TeO",
+   "name": "Optic tectum",
+   "color": "#fe0000",
+   "voxels_source_grid": 6806625,
+   "volume_mm3": 0.106354
+  },
+  {
+   "index": 144,
+   "source_id": 144,
+   "acronym": "TeV",
+   "name": "Tectal ventricle",
+   "color": "#2f8b57",
+   "voxels_source_grid": 19498,
+   "volume_mm3": 0.000305
+  },
+  {
+   "index": 145,
+   "source_id": 145,
+   "acronym": "TGN",
+   "name": "Tertiary gustatory nucleus",
+   "color": "#2d8b57",
+   "voxels_source_grid": 13612,
+   "volume_mm3": 0.000213
+  },
+  {
+   "index": 146,
+   "source_id": 146,
+   "acronym": "TL",
+   "name": "Torus longitudinalis",
+   "color": "#00fe00",
+   "voxels_source_grid": 349224,
+   "volume_mm3": 0.005457
+  },
+  {
+   "index": 147,
+   "source_id": 147,
+   "acronym": "TLa",
+   "name": "Torus lateralis",
+   "color": "#dd9fdd",
+   "voxels_source_grid": 192938,
+   "volume_mm3": 0.003015
+  },
+  {
+   "index": 148,
+   "source_id": 148,
+   "acronym": "TMCa",
+   "name": "Anterior mesencephalo-cerebellar tract",
+   "color": "#e9967a",
+   "voxels_source_grid": 11386,
+   "volume_mm3": 0.000178
+  },
+  {
+   "index": 149,
+   "source_id": 149,
+   "acronym": "TMCp",
+   "name": "Posterior mesencephalo-cerebellar tract",
+   "color": "#a62a2a",
+   "voxels_source_grid": 2129,
+   "volume_mm3": 3.3e-05
+  },
+  {
+   "index": 150,
+   "source_id": 150,
+   "acronym": "TPM",
+   "name": "Pretecto-mammillary tract",
+   "color": "#fefafa",
+   "voxels_source_grid": 13427,
+   "volume_mm3": 0.00021
+  },
+  {
+   "index": 151,
+   "source_id": 151,
+   "acronym": "TPp",
+   "name": "Periventricular nucleus of posterior tuberculum",
+   "color": "#1fb2aa",
+   "voxels_source_grid": 291527,
+   "volume_mm3": 0.004555
+  },
+  {
+   "index": 152,
+   "source_id": 152,
+   "acronym": "TS",
+   "name": "Torus semicircularis, not split into nuclei",
+   "color": "#feff00",
+   "voxels_source_grid": 1106621,
+   "volume_mm3": 0.017291
+  },
+  {
+   "index": 153,
+   "source_id": 154,
+   "acronym": "TTB",
+   "name": "Tecto-bulbar tract",
+   "color": "#ffb6c1",
+   "voxels_source_grid": 520876,
+   "volume_mm3": 0.008139
+  },
+  {
+   "index": 154,
+   "source_id": 155,
+   "acronym": "TTBc",
+   "name": "Crossed tecto-bulbar tract",
+   "color": "#4b0082",
+   "voxels_source_grid": 59583,
+   "volume_mm3": 0.000931
+  },
+  {
+   "index": 155,
+   "source_id": 156,
+   "acronym": "TTBr",
+   "name": "Uncrossed tecto-bulbar tract",
+   "color": "#ffebcd",
+   "voxels_source_grid": 53495,
+   "volume_mm3": 0.000836
+  },
+  {
+   "index": 156,
+   "source_id": 157,
+   "acronym": "TVS",
+   "name": "Vestibulo-spinal tract",
+   "color": "#ffe5c4",
+   "voxels_source_grid": 9915,
+   "volume_mm3": 0.000155
+  },
+  {
+   "index": 157,
+   "source_id": 158,
+   "acronym": "Val-g",
+   "name": "Lateral division of valvula cerebelli, granular layer",
+   "color": "#4c0082",
+   "voxels_source_grid": 4798,
+   "volume_mm3": 7.5e-05
+  },
+  {
+   "index": 158,
+   "source_id": 159,
+   "acronym": "Val-m",
+   "name": "Lateral division of valvula cerebelli, molecular layer",
+   "color": "#feb6c1",
+   "voxels_source_grid": 30227,
+   "volume_mm3": 0.000472
+  },
+  {
+   "index": 159,
+   "source_id": 160,
+   "acronym": "Vam-g",
+   "name": "Medial division of valvula cerebelli, granular layer",
+   "color": "#feebcd",
+   "voxels_source_grid": 123402,
+   "volume_mm3": 0.001928
+  },
+  {
+   "index": 160,
+   "source_id": 161,
+   "acronym": "Vam-m",
+   "name": "Medial division of valvula cerebelli, molecular layer",
+   "color": "#3db371",
+   "voxels_source_grid": 160519,
+   "volume_mm3": 0.002508
+  },
+  {
+   "index": 161,
+   "source_id": 162,
+   "acronym": "VAO",
+   "name": "Ventral accessory optic nucleus",
+   "color": "#fedab9",
+   "voxels_source_grid": 15555,
+   "volume_mm3": 0.000243
+  },
+  {
+   "index": 162,
+   "source_id": 163,
+   "acronym": "Vas",
+   "name": "Vascular lacuna of area postrema",
+   "color": "#deb887",
+   "voxels_source_grid": 8224,
+   "volume_mm3": 0.000128
+  },
+  {
+   "index": 163,
+   "source_id": 164,
+   "acronym": "Vc",
+   "name": "Central nucleus of ventral telencephalon area",
+   "color": "#00ff6a",
+   "voxels_source_grid": 91925,
+   "volume_mm3": 0.001436
+  },
+  {
+   "index": 164,
+   "source_id": 165,
+   "acronym": "Vd-dd",
+   "name": "Dorsal zone of ventral telencephalon",
+   "color": "#8c4513",
+   "voxels_source_grid": 95926,
+   "volume_mm3": 0.001499
+  },
+  {
+   "index": 165,
+   "source_id": 166,
+   "acronym": "Vd-vd",
+   "name": "Ventral zone of ventral telencephalon",
+   "color": "#7bfc00",
+   "voxels_source_grid": 78408,
+   "volume_mm3": 0.001225
+  },
+  {
+   "index": 166,
+   "source_id": 167,
+   "acronym": "Vdd",
+   "name": "Dorsal most zone of ventral telencephalon",
+   "color": "#ffffe0",
+   "voxels_source_grid": 108452,
+   "volume_mm3": 0.001695
+  },
+  {
+   "index": 167,
+   "source_id": 168,
+   "acronym": "Vl",
+   "name": "Lateral nucleus of ventral telencephalon area",
+   "color": "#ff1593",
+   "voxels_source_grid": 150696,
+   "volume_mm3": 0.002355
+  },
+  {
+   "index": 168,
+   "source_id": 169,
+   "acronym": "VL",
+   "name": "Ventrolateral thalamic nucleus",
+   "color": "#ffdbb9",
+   "voxels_source_grid": 77619,
+   "volume_mm3": 0.001213
+  },
+  {
+   "index": 169,
+   "source_id": 170,
+   "acronym": "VM",
+   "name": "Ventromedial thalamic nucleus",
+   "color": "#ee82ee",
+   "voxels_source_grid": 77377,
+   "volume_mm3": 0.001209
+  },
+  {
+   "index": 170,
+   "source_id": 171,
+   "acronym": "VOT",
+   "name": "Ventrolateral optic tract",
+   "color": "#ff1393",
+   "voxels_source_grid": 114595,
+   "volume_mm3": 0.001791
+  },
+  {
+   "index": 171,
+   "source_id": 172,
+   "acronym": "Vp",
+   "name": "Postcommisural nucleus of ventral telencephalon area",
+   "color": "#65f365",
+   "voxels_source_grid": 48566,
+   "volume_mm3": 0.000759
+  },
+  {
+   "index": 172,
+   "source_id": 173,
+   "acronym": "Vs",
+   "name": "Supracomissural nucleus of ventral telencephalon area",
+   "color": "#f6deb3",
+   "voxels_source_grid": 12072,
+   "volume_mm3": 0.000189
+  },
+  {
+   "index": 173,
+   "source_id": 174,
+   "acronym": "Vv",
+   "name": "Ventral nucleus of ventral telencephalon area",
+   "color": "#b8860b",
+   "voxels_source_grid": 305833,
+   "volume_mm3": 0.004779
+  },
+  {
+   "index": 174,
+   "source_id": 175,
+   "acronym": "ZL",
+   "name": "Zona limitans",
+   "color": "#4a0082",
+   "voxels_source_grid": 34923,
+   "volume_mm3": 0.000546
+  },
+  {
+   "index": 175,
+   "source_id": 176,
+   "acronym": "III",
+   "name": "Oculomotor nerve",
+   "color": "#1495ff",
+   "voxels_source_grid": 10455,
+   "volume_mm3": 0.000163
+  },
+  {
+   "index": 176,
+   "source_id": 177,
+   "acronym": "IIIm",
+   "name": "Oculomotor nucleus",
+   "color": "#ff1494",
+   "voxels_source_grid": 68386,
+   "volume_mm3": 0.001069
+  },
+  {
+   "index": 177,
+   "source_id": 178,
+   "acronym": "IV",
+   "name": "Trochlear nerve",
+   "color": "#708190",
+   "voxels_source_grid": 1855,
+   "volume_mm3": 2.9e-05
+  },
+  {
+   "index": 178,
+   "source_id": 179,
+   "acronym": "IVm",
+   "name": "Trochlear nucleus",
+   "color": "#228b22",
+   "voxels_source_grid": 7493,
+   "volume_mm3": 0.000117
+  },
+  {
+   "index": 179,
+   "source_id": 180,
+   "acronym": "V",
+   "name": "Trigeminal nerve",
+   "color": "#f8f8ff",
+   "voxels_source_grid": 56796,
+   "volume_mm3": 0.000887
+  },
+  {
+   "index": 180,
+   "source_id": 181,
+   "acronym": "Vmd",
+   "name": "Trigeminal motor nucleus, dorsal part",
+   "color": "#238b22",
+   "voxels_source_grid": 209506,
+   "volume_mm3": 0.003274
+  },
+  {
+   "index": 181,
+   "source_id": 182,
+   "acronym": "Vmn",
+   "name": "Mesencephalic nucleus of the trigeminal nerve",
+   "color": "#fea07a",
+   "voxels_source_grid": 17838,
+   "volume_mm3": 0.000279
+  },
+  {
+   "index": 182,
+   "source_id": 183,
+   "acronym": "Vmv",
+   "name": "Trigeminal motor nucleus, ventral part",
+   "color": "#707f90",
+   "voxels_source_grid": 7266,
+   "volume_mm3": 0.000114
+  },
+  {
+   "index": 183,
+   "source_id": 184,
+   "acronym": "Vmvr",
+   "name": "Ventral trigeminal motor root",
+   "color": "#aeff2f",
+   "voxels_source_grid": 1375,
+   "volume_mm3": 2.1e-05
+  },
+  {
+   "index": 184,
+   "source_id": 185,
+   "acronym": "Vsm",
+   "name": "Primary sensory trigeminal nucleus",
+   "color": "#4169e1",
+   "voxels_source_grid": 6729,
+   "volume_mm3": 0.000105
+  },
+  {
+   "index": 185,
+   "source_id": 186,
+   "acronym": "Vsr",
+   "name": "Sensory root of the trigeminal nerve",
+   "color": "#fe6347",
+   "voxels_source_grid": 2438,
+   "volume_mm3": 3.8e-05
+  },
+  {
+   "index": 186,
+   "source_id": 187,
+   "acronym": "VImc",
+   "name": "Caudal abducens nerve motor nucleus",
+   "color": "#4269e1",
+   "voxels_source_grid": 4857,
+   "volume_mm3": 7.6e-05
+  },
+  {
+   "index": 187,
+   "source_id": 188,
+   "acronym": "VImr",
+   "name": "Rostral abducens nerve motor nucleus",
+   "color": "#acff2f",
+   "voxels_source_grid": 4096,
+   "volume_mm3": 6.4e-05
+  },
+  {
+   "index": 188,
+   "source_id": 189,
+   "acronym": "VIILo",
+   "name": "Facial lobe",
+   "color": "#ff1492",
+   "voxels_source_grid": 135223,
+   "volume_mm3": 0.002113
+  },
+  {
+   "index": 189,
+   "source_id": 190,
+   "acronym": "VIIm",
+   "name": "Facial motor nucleus",
+   "color": "#ff02ff",
+   "voxels_source_grid": 18187,
+   "volume_mm3": 0.000284
+  },
+  {
+   "index": 190,
+   "source_id": 191,
+   "acronym": "VIImr",
+   "name": "Facial motor root",
+   "color": "#36c6c6",
+   "voxels_source_grid": 25096,
+   "volume_mm3": 0.000392
+  },
+  {
+   "index": 191,
+   "source_id": 192,
+   "acronym": "VIIs",
+   "name": "Sensory root of the facial nerve",
+   "color": "#8a2be2",
+   "voxels_source_grid": 16924,
+   "volume_mm3": 0.000264
+  },
+  {
+   "index": 192,
+   "source_id": 193,
+   "acronym": "VIII",
+   "name": "Octaval nerve",
+   "color": "#f0fff0",
+   "voxels_source_grid": 393103,
+   "volume_mm3": 0.006142
+  },
+  {
+   "index": 193,
+   "source_id": 194,
+   "acronym": "IXLo",
+   "name": "Glossopharyngeal lobe",
+   "color": "#aed8e6",
+   "voxels_source_grid": 13799,
+   "volume_mm3": 0.000216
+  },
+  {
+   "index": 194,
+   "source_id": 195,
+   "acronym": "IXm",
+   "name": "Glossopharyngeal nerve motor nucleus",
+   "color": "#fec0cb",
+   "voxels_source_grid": 60286,
+   "volume_mm3": 0.000942
+  },
+  {
+   "index": 195,
+   "source_id": 196,
+   "acronym": "X",
+   "name": "Vagal nerve",
+   "color": "#7fffd4",
+   "voxels_source_grid": 100556,
+   "volume_mm3": 0.001571
+  },
+  {
+   "index": 196,
+   "source_id": 197,
+   "acronym": "XLo",
+   "name": "Vagal lobe",
+   "color": "#f4a460",
+   "voxels_source_grid": 357899,
+   "volume_mm3": 0.005592
+  },
+  {
+   "index": 197,
+   "source_id": 198,
+   "acronym": "Xm",
+   "name": "Vagal motor nucleus",
+   "color": "#8ebc8f",
+   "voxels_source_grid": 135611,
+   "volume_mm3": 0.002119
+  },
+  {
+   "index": 198,
+   "source_id": 201,
+   "acronym": "NInc",
+   "name": "Nucleus incertus",
+   "color": "#fedead",
+   "voxels_source_grid": 2549,
+   "volume_mm3": 4e-05
+  },
+  {
+   "index": 199,
+   "source_id": 202,
+   "acronym": "PAGr",
+   "name": "Rostral periaqueductal grey, genetically defined",
+   "color": "#01ced1",
+   "voxels_source_grid": 17360,
+   "volume_mm3": 0.000271
+  },
+  {
+   "index": 200,
+   "source_id": 203,
+   "acronym": "Pit",
+   "name": "Pituitary, partial neurophysis",
+   "color": "#00ff7f",
+   "voxels_source_grid": 37984,
+   "volume_mm3": 0.000593
+  },
+  {
+   "index": 201,
+   "source_id": 900,
+   "acronym": "RemD",
+   "name": "Remaining diencephalon",
+   "color": "#a20d5f",
+   "voxels_source_grid": 3240249,
+   "volume_mm3": 0.050629
+  },
+  {
+   "index": 202,
+   "source_id": 901,
+   "acronym": "RemM",
+   "name": "Remaining mesencephalon",
+   "color": "#609ea0",
+   "voxels_source_grid": 1544044,
+   "volume_mm3": 0.024126
+  },
+  {
+   "index": 203,
+   "source_id": 902,
+   "acronym": "RemR",
+   "name": "Remaining rhombencephalon",
+   "color": "#5e9ea0",
+   "voxels_source_grid": 2940872,
+   "volume_mm3": 0.045951
+  },
+  {
+   "index": 204,
+   "source_id": 903,
+   "acronym": "RemSC",
+   "name": "Remaining spinal cord",
+   "color": "#ff4600",
+   "voxels_source_grid": 460027,
+   "volume_mm3": 0.007188
+  },
+  {
+   "index": 205,
+   "source_id": 904,
+   "acronym": "RemT",
+   "name": "Remaining telencephalon",
+   "color": "#e0ffff",
+   "voxels_source_grid": 1212037,
+   "volume_mm3": 0.018938
+  },
+  {
+   "index": 206,
+   "source_id": 1002,
+   "acronym": "SV",
+   "name": "Saccus vasculosus",
+   "color": "#ffdfad",
+   "voxels_source_grid": 33169,
+   "volume_mm3": 0.000518
+  },
+  {
+   "index": 207,
+   "source_id": 1006,
+   "acronym": "MPN",
+   "name": "Medial pretoral nucleus",
+   "color": "#4b0182",
+   "voxels_source_grid": 43635,
+   "volume_mm3": 0.000682
+  }
+ ],
+ "meshes": "meshes.json",
+ "mesh_units": "mm",
+ "mesh_note": "Marching-cubes surfaces of the atlas labels on the 2.5 µm source grid, decimated for display.",
+ "provenance": {
+  "dataset": "https://gin.g-node.org/danionella/dc_atlas (atlases/dc_mixed_hhg6/1.0)",
+  "licence": "CC BY-NC-SA 4.0 (non-commercial use; adaptations under the same licence)",
+  "citation": "Kadobianskyi M, Henninger J, Markov D, Groneberg A, Veith J, Renz M, Atabay KD, Reddien PW, Maler L, Judkewitz B (2026). Multimodal reference brain atlas of adult Danionella cerebrum. Nature Methods. doi:10.1038/s41592-026-03351-z",
+  "sha256": {
+   "reference.nii.gz": "2ad0d5fdb603a44fbc729d491dbf66463898973e717122ae8e187d388b0dc87a",
+   "segmentation.nii.gz": "8e8bcf338db8e0e77de987a605c56886fe89cf34c89c2d142e7894b58e1464f9",
+   "dc_label_descriptions.txt": "67aa1113313c0ef4de9cb52ffa3e9fea4014936d7f462365b6bcc3f375570c15"
+  }
+ },
+ "processing": [
+  "Source grid 520 × 1002 × 365 at 2.5 µm, cropped to the labelled brain with a 30 µm margin.",
+  "Template block-averaged and labels subsampled by nearest neighbour to 7.5 µm for the browser. Region volumes are counted on the source grid.",
+  "Axis directions follow the BrainGlobe packaging of this atlas (orientation “las”: first voxel at left, anterior, superior). They agree with the labelled anatomy; the generic direction codes in the file header do not and were not used.",
+  "The label file holds 207 labels; five of them (names beginning “Remaining”) cover tissue not assigned to a named structure.",
+  "Display window: 0.5th–99.7th percentile of labelled voxels. Region names, spellings and colours are those of the atlas files. This adapted copy is shared under CC BY-NC-SA 4.0."
+ ],
+ "sizes_bytes": {
+  "image-reference.u8.gz": 2886386,
+  "labels.u16.gz": 202501
+ }
+}

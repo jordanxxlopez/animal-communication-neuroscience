@@ -11,6 +11,11 @@ export const MORE_REFS = {
   stolzberg2017: {cite: 'Stolzberg D, Wong C, Butler BE, Lomber SG (2017). Catlas: an magnetic resonance imaging-based three-dimensional cortical atlas and tissue probability maps for the domestic cat (Felis catus). Journal of Comparative Neurology 525:3190–3206.', doi: '10.1002/cne.24271'},
   nadkarni2019: {cite: 'Nadkarni NA, Bougacha S, Garin C, Dhenain M, Picq J-L (2019). A 3D population-based brain atlas of the mouse lemur primate with examples of applications in aging studies and comparative anatomy. NeuroImage 185:85–95.', doi: '10.1016/j.neuroimage.2018.10.010'},
   vandenhole2014: {cite: 'Vanden Hole C, Van Daele PAAG, Desmet N, Devos P, Adriaens D (2014). Does sociality imply a complex vocal communication system? A case study for Fukomys micklemi (Bathyergidae, Rodentia). Bioacoustics 23:143–160.', doi: '10.1080/09524622.2013.841085'},
+  cook2024: {cite: 'Cook VANO, Groneberg AH, Hoffmann M, Kadobianskyi M, Veith J, Schulze L, Henninger J, Britz R, Judkewitz B (2024). Ultrafast sound production mechanism in one of the smallest vertebrates. PNAS 121:e2314017121.', doi: '10.1073/pnas.2314017121'},
+  veith2024: {cite: 'Veith J, Chaigne T, Svanidze A, Dressler LE, Hoffmann M, Gerhardt B, Judkewitz B (2024). The mechanism for directional hearing in fish. Nature 631:118–124.', doi: '10.1038/s41586-024-07507-9'},
+  groneberg2024: {cite: 'Groneberg AH, Dressler LE, Kadobianskyi M, Müller J, Judkewitz B (2024). Development of sound production in Danionella cerebrum. Journal of Experimental Biology 227:jeb247782.', doi: '10.1242/jeb.247782'},
+  vasconcelos2024: {cite: 'Vasconcelos RO, Bolgan M, Matos AB, Van-Dunem SP, Penim J, Amorim MCP (2024). Characterization of the vocal behavior of the miniature and transparent fish model, Danionella cerebrum. Journal of the Acoustical Society of America 155:781–789.', doi: '10.1121/10.0024346'},
+  kadobianskyi2026: {cite: 'Kadobianskyi M, Henninger J, Markov D, Groneberg A, Veith J, Renz M, Atabay KD, Reddien PW, Maler L, Judkewitz B (2026). Multimodal reference brain atlas of adult Danionella cerebrum. Nature Methods.', doi: '10.1038/s41592-026-03351-z'},
   butler2015: {cite: 'Butler BE, Hall AJ, Lomber SG (2015). High-field functional imaging of pitch processing in auditory cortex of the cat. PLOS ONE 10:e0134362.', doi: '10.1371/journal.pone.0134362'},
 };
 
@@ -58,6 +63,15 @@ export const MORE_SPECIES = [
    photo: ph('grey-mouse-lemur', 'Лариса Артемьева, Wikimedia Commons', 'CC0', 'https://commons.wikimedia.org/wiki/File:Microcebus_murinus_452184379.jpg', 'Photographed in Madagascar; not a subject of the atlas study.'),
    plain: 'A small primate with an MRI brain template and an atlas of 120 structures.',
    body: [['The atlas', 'The template is the mean of 34 animals aged 15 to 58 months, scanned at 7 T with a T2-weighted sequence at 115 × 115 × 230 µm. It was up-sampled to 91 µm for manual segmentation of 120 structures.', ['nadkarni2019']]],
+   reviews: []},
+  {id: 'danionella', common: 'Danionella', latin: 'Danionella cerebrum', group: 'Fish', signal: 'Bursts of short sound pulses produced by males',
+   photo: {...ph('danionella', 'Cook et al. (2024), PNAS, Fig. 1A', 'CC BY 4.0', 'https://doi.org/10.1073/pnas.2314017121', 'A male. The scale bar is 1 mm.'), focus: '0% 50%', tile: 'assets/photos/danionella-tile.jpg'},
+   plain: 'A transparent fish about 12 mm long. Males make loud pulses of sound by striking the swim bladder with a small piece of cartilage.',
+   body: [['Sound pulses', 'Males produce pulses of about 2.5 ms with a broad frequency spectrum that exceeds 20 kHz. The pulses are strung together into bursts at a rate of about 60 or about 120 pulses per second. The fish is 10 to 12 mm long, yet a single pulse corresponds to approximately 147 dB (re 1 µPa) at a distance of one body length. Decibel values in water use a different reference pressure from values in air, so the two cannot be compared directly.', ['cook2024']],
+          ['Sound production', 'High-speed video and micro-CT scans indicate how a pulse is made. A specialised muscle pulls the fifth rib forward, and the rib hooks into a groove in a drumming cartilage. In the mechanism proposed by the authors, the cartilage then snaps free and strikes the swim bladder. The swim bladder is compressed in less than 125 µs, faster than any known muscle can contract. In bursts of about 120 pulses per second the left and right sides alternate; in bursts of about 60 per second one side works alone.', ['cook2024']],
+          ['Directional hearing', 'Sound reaches the two inner ears of so small an animal at almost the same time. Danionella nevertheless startles away from a sound source. Experiments that controlled sound pressure and particle motion separately showed that both are needed for a directional response, and that their relative phase sets its direction. A chain of small bones, the Weberian ossicles, carries the motion of the swim bladder to the inner ear.', ['veith2024']],
+          ['Development', 'Young fish begin to produce clicks during the second month of life. The clicks become louder and more frequent as the fish mature, while the repetition rates of about 60 and 120 per second stay stable. [[groneberg2024]] In adults, vocal activity peaked at midday, and time spent calling was positively associated with the number of viable eggs. [[vasconcelos2024]]', []],
+          ['The atlas', 'The brain remains visible in living adults, because the fish is transparent and has no skull above the brain. The atlas is an average of 21 adult fish. Its authors delineated 203 regions from images of fibre tracts and the expression of 29 marker genes, and found sex differences in the size of forebrain, cerebellar and hindbrain regions. The distributed label file shown here (version 1.0) holds 207 labels, five of which mark tissue not assigned to a named structure.', ['kadobianskyi2026']]],
    reviews: []},
 ];
 export const MORE_ATLASES = Object.fromEntries(MORE_SPECIES.filter(s => !s.noAtlas).map(s => [s.id, {status: 'available', refs: []}]));
@@ -107,5 +121,7 @@ export const CHAPTER_PLAN = {
   'domestic-cat': {titles: ['Auditory cortex', 'The brain'], inst: ['', 'atlas3d'], facts: []},
   'ansells-mole-rat': {titles: [], inst: [], facts: []},
   'micklems-mole-rat': {titles: ['The calls'], inst: ['sounds'], facts: [['15 + 4', 'adult and juvenile call types described [[vandenhole2014]]']]},
+  'danionella': {titles: ['The calls', 'A drum inside the body', 'Hearing where a sound comes from', 'Growing into a voice', 'The brain'], inst: ['sounds', 'videos', '', '', 'atlas3d'],
+    facts: [['≈ 12 mm', 'body length [[cook2024]]'], ['≈ 147 dB', 're 1 µPa in water, at one body length [[cook2024]]'], ['60 or 120', 'pulses per second [[cook2024]]']]},
   'grey-mouse-lemur': {titles: ['The brain'], inst: ['atlas3d'], facts: [['34', 'animals averaged in the MRI template [[nadkarni2019]]']]},
 };
