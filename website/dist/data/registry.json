@@ -124,5 +124,12 @@
   "url": "https://zenodo.org/records/4945428",
   "licence": "CC0 1.0",
   "use": "Recordings"
+ },
+ {
+  "species": "rhesus-macaque",
+  "name": "PrimaVoice cross-species stimulus set (macaque calls)",
+  "url": "https://zenodo.org/records/15297317",
+  "licence": "CC BY 4.0",
+  "use": "Recordings"
  }
 ]

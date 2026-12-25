@@ -1970,6 +1970,756 @@
   "playback": "One separately recorded call from each of eight monkeys (in order: Al, Be, Mu, Qu, Io, Sn, Th, Tw), joined by this site with 0.35 s of silence between them. The monkeys were not answering each other. Each call scaled to a common peak level; no filtering."
  },
  {
+  "id": "macaque-grunt-1",
+  "species": "rhesus-macaque",
+  "title": "Grunt 1 (female)",
+  "kind": "Grunts",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/grunt-1.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/grunt-1.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M3_1.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-grunt-4",
+  "species": "rhesus-macaque",
+  "title": "Grunt 4 (male)",
+  "kind": "Grunts",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/grunt-4.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/grunt-4.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M4_1.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-aggressive-1",
+  "species": "rhesus-macaque",
+  "title": "Aggressive call 1 (female)",
+  "kind": "Aggressive calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/aggressive-1.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/aggressive-1.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M5_1.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-aggressive-4",
+  "species": "rhesus-macaque",
+  "title": "Aggressive call 4 (male)",
+  "kind": "Aggressive calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/aggressive-4.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/aggressive-4.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M6_1.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-scream-1",
+  "species": "rhesus-macaque",
+  "title": "Scream 1 (female)",
+  "kind": "Screams",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/scream-1.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/scream-1.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M7_1.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-scream-4",
+  "species": "rhesus-macaque",
+  "title": "Scream 4 (male)",
+  "kind": "Screams",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/scream-4.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/scream-4.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M8_1.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-coo-1",
+  "species": "rhesus-macaque",
+  "title": "Coo 1 (female)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-1.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-1.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M1_1.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-grunt-2",
+  "species": "rhesus-macaque",
+  "title": "Grunt 2 (female)",
+  "kind": "Grunts",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/grunt-2.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/grunt-2.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M3_2.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-grunt-3",
+  "species": "rhesus-macaque",
+  "title": "Grunt 3 (female)",
+  "kind": "Grunts",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/grunt-3.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/grunt-3.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M3_3.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-grunt-5",
+  "species": "rhesus-macaque",
+  "title": "Grunt 5 (male)",
+  "kind": "Grunts",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/grunt-5.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/grunt-5.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M4_2.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-grunt-6",
+  "species": "rhesus-macaque",
+  "title": "Grunt 6 (male)",
+  "kind": "Grunts",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/grunt-6.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/grunt-6.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M4_3.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-aggressive-2",
+  "species": "rhesus-macaque",
+  "title": "Aggressive call 2 (female)",
+  "kind": "Aggressive calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/aggressive-2.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/aggressive-2.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M5_2.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-aggressive-3",
+  "species": "rhesus-macaque",
+  "title": "Aggressive call 3 (female)",
+  "kind": "Aggressive calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/aggressive-3.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/aggressive-3.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M5_3.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-aggressive-5",
+  "species": "rhesus-macaque",
+  "title": "Aggressive call 5 (male)",
+  "kind": "Aggressive calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/aggressive-5.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/aggressive-5.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M6_2.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-aggressive-6",
+  "species": "rhesus-macaque",
+  "title": "Aggressive call 6 (male)",
+  "kind": "Aggressive calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/aggressive-6.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/aggressive-6.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M6_3.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-scream-2",
+  "species": "rhesus-macaque",
+  "title": "Scream 2 (female)",
+  "kind": "Screams",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/scream-2.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/scream-2.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M7_2.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-scream-3",
+  "species": "rhesus-macaque",
+  "title": "Scream 3 (female)",
+  "kind": "Screams",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/scream-3.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/scream-3.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M7_3.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-scream-5",
+  "species": "rhesus-macaque",
+  "title": "Scream 5 (male)",
+  "kind": "Screams",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/scream-5.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/scream-5.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M8_2.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-scream-6",
+  "species": "rhesus-macaque",
+  "title": "Scream 6 (male)",
+  "kind": "Screams",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/scream-6.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/scream-6.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M8_3.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-coo-2",
+  "species": "rhesus-macaque",
+  "title": "Coo 2 (female)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-2.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-2.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M1_2.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-coo-3",
+  "species": "rhesus-macaque",
+  "title": "Coo 3 (female)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-3.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-3.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M1_3.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-coo-4",
+  "species": "rhesus-macaque",
+  "title": "Coo 4 (male)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-4.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-4.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M2_1.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-coo-5",
+  "species": "rhesus-macaque",
+  "title": "Coo 5 (male)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-5.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-5.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M2_2.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-coo-6",
+  "species": "rhesus-macaque",
+  "title": "Coo 6 (male)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-6.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-6.png",
+   "t1": 0.5,
+   "f0": 0.0,
+   "f1": 11968.6,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48828,
+   "duration_s": 0.5,
+   "file": "2_M2_3.wav",
+   "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+   "doi": "10.5281/zenodo.15297317",
+   "url": "https://zenodo.org/records/15297317",
+   "licence": "CC BY 4.0",
+   "citation": "Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"
+  },
+  "playback": "Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."
+ },
+ {
+  "id": "macaque-coo-al",
+  "species": "rhesus-macaque",
+  "title": "Coo, monkey Al (male)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-al.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-al.png",
+   "t1": 0.3634,
+   "f0": 0.0,
+   "f1": 3957.7,
+   "db_range": 60,
+   "nperseg": 512,
+   "hop": 128,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 24414,
+   "duration_s": 0.363,
+   "file": "Fukushima2015.zip: AL913.wav",
+   "sha256": "a7cea538560195d3e70a41c2763ae7320ff0a3118ddb840988e4c09aa629bd15",
+   "doi": "10.5061/dryad.7f4p9",
+   "url": "https://zenodo.org/records/4945428",
+   "licence": "CC0 1.0",
+   "citation": "Fukushima M, Doyle AM, Mullarkey MP, Mishkin M, Averbeck BB (2015) Distributed acoustic cues for caller identity in macaque vocalization. Royal Society Open Science 2:150432. doi:10.1098/rsos.150432"
+  },
+  "playback": "One call as segmented by the authors. 0.05 s of silence added before and after. Each call scaled to a common peak level; no filtering."
+ },
+ {
   "id": "macaque-coo-be",
   "species": "rhesus-macaque",
   "title": "Coo, monkey Be (male)",
@@ -1991,6 +2741,96 @@
    "sample_rate": 24414,
    "duration_s": 0.195,
    "file": "Fukushima2015.zip: BE443.wav",
+   "sha256": "a7cea538560195d3e70a41c2763ae7320ff0a3118ddb840988e4c09aa629bd15",
+   "doi": "10.5061/dryad.7f4p9",
+   "url": "https://zenodo.org/records/4945428",
+   "licence": "CC0 1.0",
+   "citation": "Fukushima M, Doyle AM, Mullarkey MP, Mishkin M, Averbeck BB (2015) Distributed acoustic cues for caller identity in macaque vocalization. Royal Society Open Science 2:150432. doi:10.1098/rsos.150432"
+  },
+  "playback": "One call as segmented by the authors. 0.05 s of silence added before and after. Each call scaled to a common peak level; no filtering."
+ },
+ {
+  "id": "macaque-coo-mu",
+  "species": "rhesus-macaque",
+  "title": "Coo, monkey Mu (male)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-mu.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-mu.png",
+   "t1": 0.4035,
+   "f0": 0.0,
+   "f1": 3957.7,
+   "db_range": 60,
+   "nperseg": 512,
+   "hop": 128,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 24414,
+   "duration_s": 0.403,
+   "file": "Fukushima2015.zip: MU359.wav",
+   "sha256": "a7cea538560195d3e70a41c2763ae7320ff0a3118ddb840988e4c09aa629bd15",
+   "doi": "10.5061/dryad.7f4p9",
+   "url": "https://zenodo.org/records/4945428",
+   "licence": "CC0 1.0",
+   "citation": "Fukushima M, Doyle AM, Mullarkey MP, Mishkin M, Averbeck BB (2015) Distributed acoustic cues for caller identity in macaque vocalization. Royal Society Open Science 2:150432. doi:10.1098/rsos.150432"
+  },
+  "playback": "One call as segmented by the authors. 0.05 s of silence added before and after. Each call scaled to a common peak level; no filtering."
+ },
+ {
+  "id": "macaque-coo-qu",
+  "species": "rhesus-macaque",
+  "title": "Coo, monkey Qu (male)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-qu.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-qu.png",
+   "t1": 0.5633,
+   "f0": 0.0,
+   "f1": 3957.7,
+   "db_range": 60,
+   "nperseg": 512,
+   "hop": 128,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 24414,
+   "duration_s": 0.563,
+   "file": "Fukushima2015.zip: QU640.wav",
+   "sha256": "a7cea538560195d3e70a41c2763ae7320ff0a3118ddb840988e4c09aa629bd15",
+   "doi": "10.5061/dryad.7f4p9",
+   "url": "https://zenodo.org/records/4945428",
+   "licence": "CC0 1.0",
+   "citation": "Fukushima M, Doyle AM, Mullarkey MP, Mishkin M, Averbeck BB (2015) Distributed acoustic cues for caller identity in macaque vocalization. Royal Society Open Science 2:150432. doi:10.1098/rsos.150432"
+  },
+  "playback": "One call as segmented by the authors. 0.05 s of silence added before and after. Each call scaled to a common peak level; no filtering."
+ },
+ {
+  "id": "macaque-coo-io",
+  "species": "rhesus-macaque",
+  "title": "Coo, monkey Io (female)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-io.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-io.png",
+   "t1": 0.5175,
+   "f0": 0.0,
+   "f1": 3957.7,
+   "db_range": 60,
+   "nperseg": 512,
+   "hop": 128,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 24414,
+   "duration_s": 0.518,
+   "file": "Fukushima2015.zip: IO946.wav",
    "sha256": "a7cea538560195d3e70a41c2763ae7320ff0a3118ddb840988e4c09aa629bd15",
    "doi": "10.5061/dryad.7f4p9",
    "url": "https://zenodo.org/records/4945428",
@@ -2051,6 +2891,36 @@
    "sample_rate": 24414,
    "duration_s": 0.691,
    "file": "Fukushima2015.zip: TH998.wav",
+   "sha256": "a7cea538560195d3e70a41c2763ae7320ff0a3118ddb840988e4c09aa629bd15",
+   "doi": "10.5061/dryad.7f4p9",
+   "url": "https://zenodo.org/records/4945428",
+   "licence": "CC0 1.0",
+   "citation": "Fukushima M, Doyle AM, Mullarkey MP, Mishkin M, Averbeck BB (2015) Distributed acoustic cues for caller identity in macaque vocalization. Royal Society Open Science 2:150432. doi:10.1098/rsos.150432"
+  },
+  "playback": "One call as segmented by the authors. 0.05 s of silence added before and after. Each call scaled to a common peak level; no filtering."
+ },
+ {
+  "id": "macaque-coo-tw",
+  "species": "rhesus-macaque",
+  "title": "Coo, monkey Tw (female)",
+  "kind": "Coo calls",
+  "files": {
+   "original": "assets/sound/rhesus-macaque/coo-tw.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/rhesus-macaque/coo-tw.png",
+   "t1": 0.5766,
+   "f0": 0.0,
+   "f1": 3957.7,
+   "db_range": 60,
+   "nperseg": 512,
+   "hop": 128,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 24414,
+   "duration_s": 0.577,
+   "file": "Fukushima2015.zip: TW215.wav",
    "sha256": "a7cea538560195d3e70a41c2763ae7320ff0a3118ddb840988e4c09aa629bd15",
    "doi": "10.5061/dryad.7f4p9",
    "url": "https://zenodo.org/records/4945428",

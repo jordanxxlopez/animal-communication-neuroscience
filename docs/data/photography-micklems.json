@@ -1,0 +1,12 @@
+[
+ {
+  "species": "micklems-mole-rat",
+  "asset": "assets/photos/micklems-mole-rat.jpg",
+  "title": "Fig. 1B",
+  "page": "https://doi.org/10.1038/s41598-022-26351-3",
+  "artist": "Caspar et al. (2022)",
+  "licence": "CC BY 4.0",
+  "source_sha256": "bd76e366cca34db8e6a9f02376f1e8cad794dbfe8d1af6e93c707b0374981500",
+  "transformation": "Right-hand part of panel B, cropped to leave out the panel letter; no other edits"
+ }
+]

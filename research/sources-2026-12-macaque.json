@@ -49,6 +49,13 @@
   "licence": "CC0 1.0"
  },
  {
+  "path": "data/raw/rhesus-macaque/primavoice.zip",
+  "url": "https://zenodo.org/api/records/15297317/files/Human_Macaque_Marmoset_NonVocal_Localizer.zip/content",
+  "bytes": 4025469,
+  "sha256": "b134186d2949fc93c32af127a4056c9963374383906f493f469e7d62f03b12d2",
+  "licence": "CC BY 4.0"
+ },
+ {
   "path": "data/raw/rhesus-macaque/442814899.jpg",
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442814899/original.jpg",
   "bytes": 2061806,

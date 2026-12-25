@@ -1,12 +1,13 @@
 """Rhesus macaque (version 3.3): brain atlas, recordings and photograph.
 
-Sources (all CC0):
+Sources (CC0 unless stated):
   NMT v2.0 symmetric template with CHARM and SARM labels, TemplateFlow tpl-NMT31Sym
   Coo calls of Fukushima et al. 2015, https://zenodo.org/records/4945428 (Dryad doi:10.5061/dryad.7f4p9)
+  Call types: PrimaVoice stimulus set, https://zenodo.org/records/15297317, CC BY 4.0
   Photograph: iNaturalist observation 247886114
 Run: python -I scripts/build_macaque.py
 """
-import colorsys, io, json, sys, urllib.request, zipfile
+import colorsys, csv, io, json, sys, urllib.request, zipfile
 from pathlib import Path
 import numpy as np, nibabel as nib, soundfile as sf
 from PIL import Image
@@ -19,6 +20,7 @@ SID = "rhesus-macaque"; RAW = ROOT / "data/raw" / SID; T = "https://templateflow
 IMG, CH, SA = "tpl-NMT31Sym_res-1_desc-brain_T1w.nii.gz", "tpl-NMT31Sym_atlas-CHARM_scale-6_res-1_dseg.nii.gz", "tpl-NMT31Sym_atlas-SARM_scale-6_res-1_dseg.nii.gz"
 MASK, CHT, SAT = "tpl-NMT31Sym_res-1_desc-brain_mask.nii.gz", "tpl-NMT31Sym_atlas-CHARM_dseg.tsv", "tpl-NMT31Sym_atlas-SARM_dseg.tsv"
 FILES = {**{n: T + n for n in (IMG, CH, SA, MASK, CHT, SAT)}, "Fukushima2015.zip": "https://zenodo.org/api/records/4945428/files/Fukushima2015.zip/content",
+         "primavoice.zip": "https://zenodo.org/api/records/15297317/files/Human_Macaque_Marmoset_NonVocal_Localizer.zip/content",
          "442814899.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/442814899/original.jpg"}
 CITE = "Fukushima M, Doyle AM, Mullarkey MP, Mishkin M, Averbeck BB (2015) Distributed acoustic cues for caller identity in macaque vocalization. Royal Society Open Science 2:150432. doi:10.1098/rsos.150432"
 
@@ -27,7 +29,7 @@ def fetch():
     for n, u in FILES.items():
         if not (RAW / n).exists():
             with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "acn-site-builder/1.0"})) as r: (RAW / n).write_bytes(r.read())
-        man.append(dict(path=f"data/raw/{SID}/{n}", url=u, bytes=(RAW / n).stat().st_size, sha256=sha(RAW / n), licence="CC0 1.0"))
+        man.append(dict(path=f"data/raw/{SID}/{n}", url=u, bytes=(RAW / n).stat().st_size, sha256=sha(RAW / n), licence="CC BY 4.0" if n == "primavoice.zip" else "CC0 1.0"))
     json.dump(man, open(ROOT / "research/sources-2026-12-macaque.json", "w"), indent=1, ensure_ascii=False)
     return {m["path"].split("/")[-1]: m["sha256"] for m in man}
 
@@ -45,13 +47,25 @@ def sounds(S):
     todo = [("eight-voices", "Eight different voices", np.concatenate(parts), "Fukushima2015.zip: " + ", ".join(f"{m}{n}.wav" for m, n, _ in CALLS),
              f"One separately recorded call from each of eight monkeys (in order: {names}), joined by this site with 0.35 s of silence between them. The monkeys were not answering each other.")]
     for m, n, sex in CALLS:
-        if m in ("TH", "SN", "BE"): todo.append((f"coo-{m.lower()}", f"Coo, monkey {m.title()} ({sex})", X[m], f"Fukushima2015.zip: {m}{n}.wav", "One call as segmented by the authors."))
+        todo.append((f"coo-{m.lower()}", f"Coo, monkey {m.title()} ({sex})", X[m], f"Fukushima2015.zip: {m}{n}.wav", "One call as segmented by the authors."))
     for i, title, x, src, note in todo:
         sf.write(d / f"{i}.wav", x, fs, subtype="PCM_16"); y = np.pad(x, int(.05 * fs)) if len(x) < fs else x
         if len(y) != len(x): sf.write(d / f"{i}.wav", y, fs, subtype="PCM_16"); note += " 0.05 s of silence added before and after."
         new.append(dict(id=f"macaque-{i}", species=SID, title=title, kind="Coo calls", files={"original": f"assets/sound/{SID}/{i}.wav"}, spectrogram=spec_png(y + 1e-7, fs, d / f"{i}.png", 4000, 1024 if len(y) > fs else 512, 60),
             source=dict(sample_rate=fs, duration_s=round(len(y) / fs, 3), file=src, sha256=S["Fukushima2015.zip"], doi="10.5061/dryad.7f4p9", url="https://zenodo.org/records/4945428", licence="CC0 1.0", citation=CITE),
             playback=note + " Each call scaled to a common peak level; no filtering."))
+    # the remaining named monkeys, then the call types of the PrimaVoice set as labelled in its table
+    pv = zipfile.ZipFile(RAW / "primavoice.zip"); rows = [r for r in csv.DictReader(io.StringIO(pv.read("Human_Macaque_Marmoset_NonVocal_Localizer/Localizer.csv").decode("utf-8-sig")), delimiter="\t") if r["main"] == "2_macaque"]; assert len(rows) == 24
+    kinds = {"05_coo": ("Coo", "Coo calls"), "06_grunt": ("Grunt", "Grunts"), "07_aggressive": ("Aggressive call", "Aggressive calls"), "08_scream": ("Scream", "Screams")}; count = {}; extra = []
+    for r in sorted(rows, key=lambda r: r["name"]):
+        one, many = kinds[r["subcategory"]]; count[one] = n = count.get(one, 0) + 1; i = f"{r['subcategory'][3:]}-{n}"; f = f"Human_Macaque_Marmoset_NonVocal_Localizer/Localizer/{r['name']}.wav"
+        x, fs = sf.read(io.BytesIO(pv.read(f)), dtype="float32"); assert fs == 48828 and x.ndim == 1; x = x / np.abs(x).max() * .89; sf.write(d / f"{i}.wav", x, fs, subtype="PCM_16")
+        extra.append(dict(id=f"macaque-{i}", species=SID, title=f"{one} {n} ({r['sex']})", kind=many, files={"original": f"assets/sound/{SID}/{i}.wav"}, spectrogram=spec_png(x + 1e-7, fs, d / f"{i}.png", 12000, 1024, 60),
+            source=dict(sample_rate=fs, duration_s=round(len(x) / fs, 3), file=f"{r['name']}.wav", sha256=S["primavoice.zip"], doi="10.5281/zenodo.15297317", url="https://zenodo.org/records/15297317", licence="CC BY 4.0", citation="Bodin C, Trapeau R, Belin P (2025) PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates. Zenodo. doi:10.5281/zenodo.15297317"),
+            playback="Call recorded by M. Hauser (1991) and prepared by the authors of the set: duration set to 0.5 s, resampled, loudness equalised, 10 ms fade at each end. Call type and sex as labelled in the set. Scaled here to a common peak level."))
+    new = new[:1] + [e for k in ("Grunts", "Aggressive calls", "Screams", "Coo calls") for e in extra if e["kind"] == k] + new[1:]
+    lead = ["macaque-eight-voices"] + [f"macaque-{k}-{n}" for k in ("grunt", "aggressive", "scream") for n in (1, 4)] + ["macaque-coo-1"]  # species pages show the first eight
+    new = [next(e for e in new if e["id"] == i) for i in lead] + [e for e in new if e["id"] not in lead]
     p = D / "data/sounds.json"; old = [s for s in json.load(open(p)) if s["species"] != SID]; json.dump(old + new, open(p, "w"), indent=1, ensure_ascii=False); print("sounds", len(old) + len(new), [n["source"]["duration_s"] for n in new])
 
 def media(S):
@@ -60,7 +74,8 @@ def media(S):
               open(D / "data/photography-macaque.json", "w"), indent=1, ensure_ascii=False)
     p = D / "data/registry.json"; old = [r for r in json.load(open(p)) if r["species"] != SID]
     json.dump(old + [dict(species=SID, name="NIMH Macaque Template v2.0 (symmetric) with CHARM and SARM, TemplateFlow NMT31Sym", url="https://github.com/templateflow/tpl-NMT31Sym", licence="CC0 1.0", use="Brain atlas sections and surfaces"),
-        dict(species=SID, name="Fukushima et al. (2015) coo call recordings", url="https://zenodo.org/records/4945428", licence="CC0 1.0", use="Recordings")], open(p, "w"), indent=1, ensure_ascii=False)
+        dict(species=SID, name="Fukushima et al. (2015) coo call recordings", url="https://zenodo.org/records/4945428", licence="CC0 1.0", use="Recordings"),
+        dict(species=SID, name="PrimaVoice cross-species stimulus set (macaque calls)", url="https://zenodo.org/records/15297317", licence="CC BY 4.0", use="Recordings")], open(p, "w"), indent=1, ensure_ascii=False)
 
 MESHES = {"C": "AI R RT CL ML AL RTL CM RM RTM CPB RPB 45a 45b 44 M1 V1".split(), "S": "MG ICo PAG DVC".split()}
 

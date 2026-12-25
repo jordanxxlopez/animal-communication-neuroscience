@@ -1,12 +1,12 @@
 import {SPECIES as BASE_SPECIES, REFS as BASE_REFS, ATLASES as BASE_ATLASES, REVIEWS, VERDICTS} from './content.js?v=20261117a';
 import {NEWREFS, FINCH_PARTS, FINCH_GROUPS} from './chapters.js?v=20261117a';
-import {MORE_REFS, MORE_SPECIES, MORE_ATLASES, FINCH_SECTIONS, FINCH_FACTS, CHAPTER_PLAN} from './species.js?v=20261224b';
+import {MORE_REFS, MORE_SPECIES, MORE_ATLASES, FINCH_SECTIONS, FINCH_FACTS, CHAPTER_PLAN} from './species.js?v=20261224c';
 import * as charts from './charts.js?v=20261117a';
 import * as M from './models.js?v=20261117a';
 import {renderHome, teardown as homeTeardown} from './home.js?v=20261224b';
 import {ARTICLES, EX_REFS, articleCards, renderIndex as explainedIndex, renderArticle, teardown as exTeardown} from './explained.js?v=20261224b';
 
-const V = '20261224b';
+const V = '20261224c';
 const SPECIES = [...BASE_SPECIES, ...MORE_SPECIES];
 const ATLASES = {...BASE_ATLASES, ...MORE_ATLASES};
 const REFS = {...BASE_REFS, ...NEWREFS, ...MORE_REFS, ...EX_REFS};
@@ -125,9 +125,11 @@ const LOADING3D = '<p class="loading" role="status">Loading 3D surfaces…</p>';
 const atlasTile = (s, m) => `<a class="atlas-tile" href="#atlas/${s.id}"><img src="assets/atlas-thumbs/${s.id}.jpg?v=${V}" alt="" loading="lazy"><b>${esc(s.common)}</b><span>${m?.regions?.length ? fmt(m.regions.length) + ' regions' : m?.dims ? 'MRI, unlabelled' : 'Surface atlas'}</span></a>`;
 const analysisRows = list => list.map(r => `<tr><td><a href="${aHref(r)}">${esc(r.title)}</a><div class="small muted">${esc(r.summary)}</div></td><td>${esc(SP[r.species].common)}</td><td class="hide-sm">${esc(r.kind)}</td><td>${chip(r.verdict)}</td></tr>`).join('');
 const analysisTable = list => `<div class="tbl"><table><thead><tr><th>Analysis</th><th>Species</th><th class="hide-sm">Type</th><th>Outcome</th></tr></thead><tbody>${analysisRows(list)}</tbody></table></div>`;
+// A species without its own atlas names the related species whose atlas is offered instead.
+const noAtlas = s => s.related ? `<span class="faint">None for this species.</span> <a href="#atlas/${s.related[0]}">${esc(SP[s.related[0]].common)} atlas</a> <span class="faint">(same genus)</span>` : '<span class="faint">None available</span>';
 function speciesTable(sounds) {
   const n = id => sounds.filter(x => x.species === id).length;
-  return `<div class="tbl"><table><thead><tr><th></th><th>Species</th><th class="hide-sm">Signals studied</th><th>Brain atlas</th><th class="num">Recordings</th></tr></thead><tbody>${SPECIES.map(s => `<tr><td style="width:64px">${s.photo ? `<img class="sp-thumb" src="${esc(s.photo.src)}" alt="" loading="lazy">` : ''}</td><td><a href="#species/${s.id}">${esc(s.common)}</a><br><i>${esc(s.latin)}</i></td><td class="hide-sm">${esc(s.signal)}</td><td>${hasAtlas(s.id) ? `<a href="#atlas/${s.id}">3D atlas</a>` : '<span class="faint">None available</span>'}</td><td class="num">${n(s.id) || '<span class="faint">0</span>'}</td></tr>`).join('')}</tbody></table></div>`;
+  return `<div class="tbl"><table><thead><tr><th></th><th>Species</th><th class="hide-sm">Signals studied</th><th>Brain atlas</th><th class="num">Recordings</th></tr></thead><tbody>${SPECIES.map(s => `<tr><td style="width:64px">${s.photo ? `<img class="sp-thumb" src="${esc(s.photo.src)}" alt="" loading="lazy">` : ''}</td><td><a href="#species/${s.id}">${esc(s.common)}</a><br><i>${esc(s.latin)}</i></td><td class="hide-sm">${esc(s.signal)}</td><td>${hasAtlas(s.id) ? `<a href="#atlas/${s.id}">3D atlas</a>` : noAtlas(s)}</td><td class="num">${n(s.id) || '<span class="faint">0</span>'}</td></tr>`).join('')}</tbody></table></div>`;
 }
 const UP = {'house-mouse': '-z', 'common-marmoset': '+z', 'zebra-finch': '+z', 'honeybee': '-y'};
 async function specimen(el, id, onSelect) {
@@ -231,7 +233,7 @@ async function speciesPage(id, secId) {
   if (analyses.length) secs.push({id: 'analyses', title: 'Analyses', full: analysisTable(analyses)});
   const atlasFig = meta && !secs.some(x => x.inst === 'atlas3d' || x.inst === 'pathway');
   main.innerHTML = `<div class="wrap"><div class="sp-head"><div><p class="crumb"><a href="#species">Species</a> / ${esc(s.group)}</p><h1>${esc(s.common)}</h1><p class="latin">${esc(s.latin)}</p><p class="lede">${esc(s.plain)}</p>${(() => { const F = id === 'zebra-finch' ? FINCH_FACTS : [...(CHAPTER_PLAN[id]?.facts || []), ...(meta?.regions?.length ? [[fmt(meta.regions.length), 'regions in the brain atlas']] : []), ...(sounds.length ? [[fmt(sounds.length), sounds.length > 1 ? 'recordings' : 'recording']] : [])]; return F.length ? `<ul class="facts-row">${F.map(f => `<li><b>${esc(f[0])}</b> ${cited(f[1], used)}</li>`).join('')}</ul>` : ''; })()}
-      <dl class="meta" style="margin-top:1.2rem"><dt>Signals</dt><dd>${esc(s.signal)}</dd><dt>Brain atlas</dt><dd>${meta ? `<a href="#atlas/${id}">${esc(meta.title)}</a>` : 'None available'}</dd><dt>Recordings</dt><dd>${sounds.length ? fmt(sounds.length) : 'None'}</dd></dl></div>
+      <dl class="meta" style="margin-top:1.2rem"><dt>Signals</dt><dd>${esc(s.signal)}</dd><dt>Brain atlas</dt><dd>${meta ? `<a href="#atlas/${id}">${esc(meta.title)}</a>` : noAtlas(s)}</dd><dt>Recordings</dt><dd>${sounds.length ? fmt(sounds.length) : 'None'}</dd></dl></div>
     ${s.photo ? `<figure><img src="${esc(s.photo.src)}" alt="${esc(s.common)}"${s.photo.focus ? ' style="height:auto;aspect-ratio:auto;object-fit:contain"' : ''}><p class="credit">Photograph: <a href="${esc(s.photo.url)}">${esc(s.photo.credit)}</a>, ${esc(s.photo.licence)}.${s.photo.note ? ' ' + esc(s.photo.note) : ''}</p></figure>` : '<div></div>'}</div></div>
   <nav class="subnav" aria-label="Sections"><ol>${secs.map(x => `<li><a href="#species/${id}/${x.id}" data-sec="${x.id}"><span class="sec-n">${secs.indexOf(x) + 1}</span>${esc(x.title)}</a></li>`).join('')}<li><a href="#species/${id}/refs" data-sec="refs">References</a></li></ol></nav>
   <div class="wrap">${secs.map(x => `<section class="sec" id="sec-${x.id}"><h2><span class="sec-n">${secs.indexOf(x) + 1}</span>${esc(x.title)}</h2>${x.full || (x.textOnly ? `<div class="prose text">${x.html}</div>` : `<div class="sec-grid${x.wide ? ' wide' : ''}"><div class="prose">${x.html}</div><div data-inst="${x.inst || ''}"></div></div>`)}</section>`).join('')}
@@ -398,6 +400,7 @@ async function dataPage() {
       <h2 style="margin-top:1.6rem">Reproducibility</h2><p>Derived files are generated from the original downloads by scripts in the <a href="${GH}">repository</a>. Source URLs and SHA-256 checksums are listed in <a href="${GH}/blob/main/research/sources-2026-11.json">sources-2026-11.json</a>.</p></div></div></div>`;
 }
 const RELEASES = [
+  ['3.4', '24 December 2026', 'Rhesus macaque: 29 recordings added, covering grunts, aggressive calls, screams and coos. Micklem’s mole-rat: photograph and sections on hearing and scent added; the related Ansell’s mole-rat atlas is linked where no atlas of the species exists.'],
   ['3.3', '24 December 2026', 'Rhesus macaque added: MRI template with cortical and subcortical atlases (340 regions), four recordings, a species page and an explained study.'],
   ['3.2', '24 December 2026', 'Danionella, a transparent fish, added: brain atlas (207 labels), two recordings, three high-speed and behaviour videos, a species page and an explained study.'],
   ['3.1', '13 November 2026', 'Studies explained: plain-language summaries of ten published studies covering ten species, each written from the full text of the paper, with its limits and a glossary.'],
