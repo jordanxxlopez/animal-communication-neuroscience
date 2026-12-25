@@ -1,0 +1,1381 @@
+{
+ "species": "chimpanzee",
+ "title": "Juna.Chimp template with the Davi130 parcellation",
+ "dims": [
+  105,
+  123,
+  99
+ ],
+ "spacing_mm": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "view": {
+  "up": "+z",
+  "names": {
+   "x": "Sagittal",
+   "y": "Coronal",
+   "z": "Horizontal"
+  },
+  "ends": {
+   "x": [
+    "L",
+    "R"
+   ],
+   "y": [
+    "P",
+    "A"
+   ],
+   "z": [
+    "V",
+    "D"
+   ]
+  }
+ },
+ "flip_display": {
+  "y": true,
+  "z": true
+ },
+ "images": [
+  {
+   "file": "image-t1.u8.gz",
+   "name": "Average T1-weighted chimpanzee MRI (Juna.Chimp template)",
+   "window_source_units": [
+    0.003921568859368563,
+    1.0
+   ],
+   "kind": "measured average"
+  }
+ ],
+ "labels": {
+  "file": "labels.u16.gz",
+  "dtype": "uint16",
+  "count": 130
+ },
+ "regions": [
+  {
+   "index": 1,
+   "source_id": 1,
+   "atlas": "Davi130",
+   "acronym": "L.aSFG",
+   "name": "Anterior superior frontal gyrus, left",
+   "color": "#5e7fd1",
+   "voxels_source_grid": 2058,
+   "volume_mm3": 2058.0
+  },
+  {
+   "index": 2,
+   "source_id": 2,
+   "atlas": "Davi130",
+   "acronym": "R.aSFG",
+   "name": "Anterior superior frontal gyrus, right",
+   "color": "#5e7fd1",
+   "voxels_source_grid": 2252,
+   "volume_mm3": 2252.0
+  },
+  {
+   "index": 3,
+   "source_id": 3,
+   "atlas": "Davi130",
+   "acronym": "L.mSFG",
+   "name": "Middle superior frontal gyrus, left",
+   "color": "#a4e549",
+   "voxels_source_grid": 5026,
+   "volume_mm3": 5026.0
+  },
+  {
+   "index": 4,
+   "source_id": 4,
+   "atlas": "Davi130",
+   "acronym": "R.mSFG",
+   "name": "Middle superior frontal gyrus, right",
+   "color": "#a4e549",
+   "voxels_source_grid": 5297,
+   "volume_mm3": 5297.0
+  },
+  {
+   "index": 5,
+   "source_id": 5,
+   "atlas": "Davi130",
+   "acronym": "L.pSFG",
+   "name": "Posterior superior frontal gyrus, left",
+   "color": "#d179c6",
+   "voxels_source_grid": 4438,
+   "volume_mm3": 4438.0
+  },
+  {
+   "index": 6,
+   "source_id": 6,
+   "atlas": "Davi130",
+   "acronym": "R.pSFG",
+   "name": "Posterior superior frontal gyrus, right",
+   "color": "#d179c6",
+   "voxels_source_grid": 4374,
+   "volume_mm3": 4374.0
+  },
+  {
+   "index": 7,
+   "source_id": 7,
+   "atlas": "Davi130",
+   "acronym": "L.aMFG",
+   "name": "Anterior middle frontal gyrus, left",
+   "color": "#67e5d0",
+   "voxels_source_grid": 2945,
+   "volume_mm3": 2945.0
+  },
+  {
+   "index": 8,
+   "source_id": 8,
+   "atlas": "Davi130",
+   "acronym": "R.aMFG",
+   "name": "Anterior middle frontal gyrus, right",
+   "color": "#67e5d0",
+   "voxels_source_grid": 2920,
+   "volume_mm3": 2920.0
+  },
+  {
+   "index": 9,
+   "source_id": 9,
+   "atlas": "Davi130",
+   "acronym": "L.pMFG",
+   "name": "Posterior middle frontal gyrus, left",
+   "color": "#d18f42",
+   "voxels_source_grid": 3565,
+   "volume_mm3": 3565.0
+  },
+  {
+   "index": 10,
+   "source_id": 10,
+   "atlas": "Davi130",
+   "acronym": "R.pMFG",
+   "name": "Posterior middle frontal gyrus, right",
+   "color": "#d18f42",
+   "voxels_source_grid": 3517,
+   "volume_mm3": 3517.0
+  },
+  {
+   "index": 11,
+   "source_id": 11,
+   "atlas": "Davi130",
+   "acronym": "L.aIFG",
+   "name": "Anterior inferior frontal gyrus, left",
+   "color": "#9d85e5",
+   "voxels_source_grid": 1319,
+   "volume_mm3": 1319.0
+  },
+  {
+   "index": 12,
+   "source_id": 12,
+   "atlas": "Davi130",
+   "acronym": "R.aIFG",
+   "name": "Anterior inferior frontal gyrus, right",
+   "color": "#9d85e5",
+   "voxels_source_grid": 1331,
+   "volume_mm3": 1331.0
+  },
+  {
+   "index": 13,
+   "source_id": 13,
+   "atlas": "Davi130",
+   "acronym": "L.mIFG",
+   "name": "Middle inferior frontal gyrus, left",
+   "color": "#63d15e",
+   "voxels_source_grid": 2413,
+   "volume_mm3": 2413.0
+  },
+  {
+   "index": 14,
+   "source_id": 14,
+   "atlas": "Davi130",
+   "acronym": "R.mIFG",
+   "name": "Middle inferior frontal gyrus, right",
+   "color": "#63d15e",
+   "voxels_source_grid": 2355,
+   "volume_mm3": 2355.0
+  },
+  {
+   "index": 15,
+   "source_id": 15,
+   "atlas": "Davi130",
+   "acronym": "L.pIFG",
+   "name": "Posterior inferior frontal gyrus, left",
+   "color": "#e5497d",
+   "voxels_source_grid": 3606,
+   "volume_mm3": 3606.0
+  },
+  {
+   "index": 16,
+   "source_id": 16,
+   "atlas": "Davi130",
+   "acronym": "R.pIFG",
+   "name": "Posterior inferior frontal gyrus, right",
+   "color": "#e5497d",
+   "voxels_source_grid": 3625,
+   "volume_mm3": 3625.0
+  },
+  {
+   "index": 17,
+   "source_id": 17,
+   "atlas": "Davi130",
+   "acronym": "L.mOFC",
+   "name": "Medial orbitofrontal cortex, left",
+   "color": "#79b0d1",
+   "voxels_source_grid": 2956,
+   "volume_mm3": 2956.0
+  },
+  {
+   "index": 18,
+   "source_id": 18,
+   "atlas": "Davi130",
+   "acronym": "R.mOFC",
+   "name": "Medial orbitofrontal cortex, right",
+   "color": "#79b0d1",
+   "voxels_source_grid": 3144,
+   "volume_mm3": 3144.0
+  },
+  {
+   "index": 19,
+   "source_id": 19,
+   "atlas": "Davi130",
+   "acronym": "L.latOFC",
+   "name": "Lateral orbitofrontal cortex, left",
+   "color": "#dbe567",
+   "voxels_source_grid": 3533,
+   "volume_mm3": 3533.0
+  },
+  {
+   "index": 20,
+   "source_id": 20,
+   "atlas": "Davi130",
+   "acronym": "R.latOFC",
+   "name": "Lateral orbitofrontal cortex, right",
+   "color": "#dbe567",
+   "voxels_source_grid": 3404,
+   "volume_mm3": 3404.0
+  },
+  {
+   "index": 21,
+   "source_id": 21,
+   "atlas": "Davi130",
+   "acronym": "L.ACC",
+   "name": "Anterior cingulate cortex, left",
+   "color": "#b342d1",
+   "voxels_source_grid": 1785,
+   "volume_mm3": 1785.0
+  },
+  {
+   "index": 22,
+   "source_id": 22,
+   "atlas": "Davi130",
+   "acronym": "R.ACC",
+   "name": "Anterior cingulate cortex, right",
+   "color": "#b342d1",
+   "voxels_source_grid": 1919,
+   "volume_mm3": 1919.0
+  },
+  {
+   "index": 23,
+   "source_id": 23,
+   "atlas": "Davi130",
+   "acronym": "L.MCC",
+   "name": "Middle cingulate cortex, left",
+   "color": "#85e5b5",
+   "voxels_source_grid": 3338,
+   "volume_mm3": 3338.0
+  },
+  {
+   "index": 24,
+   "source_id": 24,
+   "atlas": "Davi130",
+   "acronym": "R.MCC",
+   "name": "Middle cingulate cortex, right",
+   "color": "#85e5b5",
+   "voxels_source_grid": 3687,
+   "volume_mm3": 3687.0
+  },
+  {
+   "index": 25,
+   "source_id": 25,
+   "atlas": "Davi130",
+   "acronym": "L.PCC",
+   "name": "Posterior cingulate cortex, left",
+   "color": "#d1755e",
+   "voxels_source_grid": 1532,
+   "volume_mm3": 1532.0
+  },
+  {
+   "index": 26,
+   "source_id": 26,
+   "atlas": "Davi130",
+   "acronym": "R.PCC",
+   "name": "Posterior cingulate cortex, right",
+   "color": "#d1755e",
+   "voxels_source_grid": 1742,
+   "volume_mm3": 1742.0
+  },
+  {
+   "index": 27,
+   "source_id": 27,
+   "atlas": "Davi130",
+   "acronym": "L.sPrCG",
+   "name": "Superior precentral gyrus, left",
+   "color": "#4956e5",
+   "voxels_source_grid": 3242,
+   "volume_mm3": 3242.0
+  },
+  {
+   "index": 28,
+   "source_id": 28,
+   "atlas": "Davi130",
+   "acronym": "R.sPrCG",
+   "name": "Superior precentral gyrus, right",
+   "color": "#4956e5",
+   "voxels_source_grid": 3357,
+   "volume_mm3": 3357.0
+  },
+  {
+   "index": 29,
+   "source_id": 29,
+   "atlas": "Davi130",
+   "acronym": "L.mPrCG",
+   "name": "Middle precentral gyrus, left",
+   "color": "#9ad179",
+   "voxels_source_grid": 2269,
+   "volume_mm3": 2269.0
+  },
+  {
+   "index": 30,
+   "source_id": 30,
+   "atlas": "Davi130",
+   "acronym": "R.mPrCG",
+   "name": "Middle precentral gyrus, right",
+   "color": "#9ad179",
+   "voxels_source_grid": 2283,
+   "volume_mm3": 2283.0
+  },
+  {
+   "index": 31,
+   "source_id": 31,
+   "atlas": "Davi130",
+   "acronym": "L.iPrCG",
+   "name": "Inferior precentral gyrus, left",
+   "color": "#e567bb",
+   "voxels_source_grid": 2696,
+   "volume_mm3": 2696.0
+  },
+  {
+   "index": 32,
+   "source_id": 32,
+   "atlas": "Davi130",
+   "acronym": "R.iPrCG",
+   "name": "Inferior precentral gyrus, right",
+   "color": "#e567bb",
+   "voxels_source_grid": 2737,
+   "volume_mm3": 2737.0
+  },
+  {
+   "index": 33,
+   "source_id": 33,
+   "atlas": "Davi130",
+   "acronym": "L.PCL",
+   "name": "Paracentral lobule, left",
+   "color": "#42cbd1",
+   "voxels_source_grid": 1733,
+   "volume_mm3": 1733.0
+  },
+  {
+   "index": 34,
+   "source_id": 34,
+   "atlas": "Davi130",
+   "acronym": "R.PCL",
+   "name": "Paracentral lobule, right",
+   "color": "#42cbd1",
+   "voxels_source_grid": 1953,
+   "volume_mm3": 1953.0
+  },
+  {
+   "index": 35,
+   "source_id": 35,
+   "atlas": "Davi130",
+   "acronym": "L.FrOP",
+   "name": "Frontal operculum, left",
+   "color": "#e5cd85",
+   "voxels_source_grid": 1032,
+   "volume_mm3": 1032.0
+  },
+  {
+   "index": 36,
+   "source_id": 36,
+   "atlas": "Davi130",
+   "acronym": "R.FrOP",
+   "name": "Frontal operculum, right",
+   "color": "#e5cd85",
+   "voxels_source_grid": 987,
+   "volume_mm3": 987.0
+  },
+  {
+   "index": 37,
+   "source_id": 37,
+   "atlas": "Davi130",
+   "acronym": "L.PaOP",
+   "name": "Parietal operculum, left",
+   "color": "#925ed1",
+   "voxels_source_grid": 1697,
+   "volume_mm3": 1697.0
+  },
+  {
+   "index": 38,
+   "source_id": 38,
+   "atlas": "Davi130",
+   "acronym": "R.PaOP",
+   "name": "Parietal operculum, right",
+   "color": "#925ed1",
+   "voxels_source_grid": 1540,
+   "volume_mm3": 1540.0
+  },
+  {
+   "index": 39,
+   "source_id": 39,
+   "atlas": "Davi130",
+   "acronym": "L.aIns",
+   "name": "Anterior insula, left",
+   "color": "#49e562",
+   "voxels_source_grid": 1404,
+   "volume_mm3": 1404.0
+  },
+  {
+   "index": 40,
+   "source_id": 40,
+   "atlas": "Davi130",
+   "acronym": "R.aIns",
+   "name": "Anterior insula, right",
+   "color": "#49e562",
+   "voxels_source_grid": 1475,
+   "volume_mm3": 1475.0
+  },
+  {
+   "index": 41,
+   "source_id": 41,
+   "atlas": "Davi130",
+   "acronym": "L.pIns",
+   "name": "Posterior insula, left",
+   "color": "#d17984",
+   "voxels_source_grid": 1388,
+   "volume_mm3": 1388.0
+  },
+  {
+   "index": 42,
+   "source_id": 42,
+   "atlas": "Davi130",
+   "acronym": "R.pIns",
+   "name": "Posterior insula, right",
+   "color": "#d17984",
+   "voxels_source_grid": 1250,
+   "volume_mm3": 1250.0
+  },
+  {
+   "index": 43,
+   "source_id": 43,
+   "atlas": "Davi130",
+   "acronym": "L.aTTG",
+   "name": "Anterior transverse temporal gyrus, left",
+   "color": "#679ce5",
+   "voxels_source_grid": 1400,
+   "volume_mm3": 1400.0
+  },
+  {
+   "index": 44,
+   "source_id": 44,
+   "atlas": "Davi130",
+   "acronym": "R.aTTG",
+   "name": "Anterior transverse temporal gyrus, right",
+   "color": "#679ce5",
+   "voxels_source_grid": 1399,
+   "volume_mm3": 1399.0
+  },
+  {
+   "index": 45,
+   "source_id": 45,
+   "atlas": "Davi130",
+   "acronym": "L.pTTG",
+   "name": "Posterior transverse temporal gyrus, left",
+   "color": "#a8d142",
+   "voxels_source_grid": 1614,
+   "volume_mm3": 1614.0
+  },
+  {
+   "index": 46,
+   "source_id": 46,
+   "atlas": "Davi130",
+   "acronym": "R.pTTG",
+   "name": "Posterior transverse temporal gyrus, right",
+   "color": "#a8d142",
+   "voxels_source_grid": 1345,
+   "volume_mm3": 1345.0
+  },
+  {
+   "index": 47,
+   "source_id": 47,
+   "atlas": "Davi130",
+   "acronym": "L.aSTG",
+   "name": "Anterior superior temporal gyrus, left",
+   "color": "#e585e5",
+   "voxels_source_grid": 2353,
+   "volume_mm3": 2353.0
+  },
+  {
+   "index": 48,
+   "source_id": 48,
+   "atlas": "Davi130",
+   "acronym": "R.aSTG",
+   "name": "Anterior superior temporal gyrus, right",
+   "color": "#e585e5",
+   "voxels_source_grid": 2296,
+   "volume_mm3": 2296.0
+  },
+  {
+   "index": 49,
+   "source_id": 49,
+   "atlas": "Davi130",
+   "acronym": "L.pSTG",
+   "name": "Posterior superior temporal gyrus, left",
+   "color": "#5ed1af",
+   "voxels_source_grid": 3049,
+   "volume_mm3": 3049.0
+  },
+  {
+   "index": 50,
+   "source_id": 50,
+   "atlas": "Davi130",
+   "acronym": "R.pSTG",
+   "name": "Posterior superior temporal gyrus, right",
+   "color": "#5ed1af",
+   "voxels_source_grid": 3066,
+   "volume_mm3": 3066.0
+  },
+  {
+   "index": 51,
+   "source_id": 51,
+   "atlas": "Davi130",
+   "acronym": "L.aMTG",
+   "name": "Anterior middle temporal gyrus, left",
+   "color": "#e58949",
+   "voxels_source_grid": 1886,
+   "volume_mm3": 1886.0
+  },
+  {
+   "index": 52,
+   "source_id": 52,
+   "atlas": "Davi130",
+   "acronym": "R.aMTG",
+   "name": "Anterior middle temporal gyrus, right",
+   "color": "#e58949",
+   "voxels_source_grid": 1986,
+   "volume_mm3": 1986.0
+  },
+  {
+   "index": 53,
+   "source_id": 53,
+   "atlas": "Davi130",
+   "acronym": "L.pMTG",
+   "name": "Posterior middle temporal gyrus, left",
+   "color": "#8379d1",
+   "voxels_source_grid": 4831,
+   "volume_mm3": 4831.0
+  },
+  {
+   "index": 54,
+   "source_id": 54,
+   "atlas": "Davi130",
+   "acronym": "R.pMTG",
+   "name": "Posterior middle temporal gyrus, right",
+   "color": "#8379d1",
+   "voxels_source_grid": 4989,
+   "volume_mm3": 4989.0
+  },
+  {
+   "index": 55,
+   "source_id": 55,
+   "atlas": "Davi130",
+   "acronym": "L.aITG",
+   "name": "Anterior inferior temporal gyrus, left",
+   "color": "#7ce567",
+   "voxels_source_grid": 1740,
+   "volume_mm3": 1740.0
+  },
+  {
+   "index": 56,
+   "source_id": 56,
+   "atlas": "Davi130",
+   "acronym": "R.aITG",
+   "name": "Anterior inferior temporal gyrus, right",
+   "color": "#7ce567",
+   "voxels_source_grid": 1675,
+   "volume_mm3": 1675.0
+  },
+  {
+   "index": 57,
+   "source_id": 57,
+   "atlas": "Davi130",
+   "acronym": "L.pITG",
+   "name": "Posterior inferior temporal gyrus, left",
+   "color": "#d14284",
+   "voxels_source_grid": 2448,
+   "volume_mm3": 2448.0
+  },
+  {
+   "index": 58,
+   "source_id": 58,
+   "atlas": "Davi130",
+   "acronym": "R.pITG",
+   "name": "Posterior inferior temporal gyrus, right",
+   "color": "#d14284",
+   "voxels_source_grid": 2432,
+   "volume_mm3": 2432.0
+  },
+  {
+   "index": 59,
+   "source_id": 59,
+   "atlas": "Davi130",
+   "acronym": "L.EHC",
+   "name": "Entorhinal cortex, left",
+   "color": "#85cde5",
+   "voxels_source_grid": 1025,
+   "volume_mm3": 1025.0
+  },
+  {
+   "index": 60,
+   "source_id": 60,
+   "atlas": "Davi130",
+   "acronym": "R.EHC",
+   "name": "Entorhinal cortex, right",
+   "color": "#85cde5",
+   "voxels_source_grid": 1066,
+   "volume_mm3": 1066.0
+  },
+  {
+   "index": 61,
+   "source_id": 61,
+   "atlas": "Davi130",
+   "acronym": "L.aFFG",
+   "name": "Anterior fusiform gyrus, left",
+   "color": "#d1cb5e",
+   "voxels_source_grid": 1844,
+   "volume_mm3": 1844.0
+  },
+  {
+   "index": 62,
+   "source_id": 62,
+   "atlas": "Davi130",
+   "acronym": "R.aFFG",
+   "name": "Anterior fusiform gyrus, right",
+   "color": "#d1cb5e",
+   "voxels_source_grid": 1709,
+   "volume_mm3": 1709.0
+  },
+  {
+   "index": 63,
+   "source_id": 63,
+   "atlas": "Davi130",
+   "acronym": "L.pFFG",
+   "name": "Posterior fusiform gyrus, left",
+   "color": "#b049e5",
+   "voxels_source_grid": 1482,
+   "volume_mm3": 1482.0
+  },
+  {
+   "index": 64,
+   "source_id": 64,
+   "atlas": "Davi130",
+   "acronym": "R.pFFG",
+   "name": "Posterior fusiform gyrus, right",
+   "color": "#b049e5",
+   "voxels_source_grid": 1382,
+   "volume_mm3": 1382.0
+  },
+  {
+   "index": 65,
+   "source_id": 65,
+   "atlas": "Davi130",
+   "acronym": "L.PHC",
+   "name": "Parahippocampal gyrus, left",
+   "color": "#79d199",
+   "voxels_source_grid": 2691,
+   "volume_mm3": 2691.0
+  },
+  {
+   "index": 66,
+   "source_id": 66,
+   "atlas": "Davi130",
+   "acronym": "R.PHC",
+   "name": "Parahippocampal gyrus, right",
+   "color": "#79d199",
+   "voxels_source_grid": 2843,
+   "volume_mm3": 2843.0
+  },
+  {
+   "index": 67,
+   "source_id": 67,
+   "atlas": "Davi130",
+   "acronym": "L.Amy",
+   "name": "Amygdala, left",
+   "color": "#e57167",
+   "voxels_source_grid": 891,
+   "volume_mm3": 891.0
+  },
+  {
+   "index": 68,
+   "source_id": 68,
+   "atlas": "Davi130",
+   "acronym": "R.Amy",
+   "name": "Amygdala, right",
+   "color": "#e57167",
+   "voxels_source_grid": 782,
+   "volume_mm3": 782.0
+  },
+  {
+   "index": 69,
+   "source_id": 69,
+   "atlas": "Davi130",
+   "acronym": "L.HC",
+   "name": "Hippocampus, left",
+   "color": "#4261d1",
+   "voxels_source_grid": 2124,
+   "volume_mm3": 2124.0
+  },
+  {
+   "index": 70,
+   "source_id": 70,
+   "atlas": "Davi130",
+   "acronym": "R.HC",
+   "name": "Hippocampus, right",
+   "color": "#4261d1",
+   "voxels_source_grid": 2138,
+   "volume_mm3": 2138.0
+  },
+  {
+   "index": 71,
+   "source_id": 71,
+   "atlas": "Davi130",
+   "acronym": "L.sPoCG",
+   "name": "Superior postcentral gyrus, left",
+   "color": "#b5e585",
+   "voxels_source_grid": 2231,
+   "volume_mm3": 2231.0
+  },
+  {
+   "index": 72,
+   "source_id": 72,
+   "atlas": "Davi130",
+   "acronym": "R.sPoCG",
+   "name": "Superior postcentral gyrus, right",
+   "color": "#b5e585",
+   "voxels_source_grid": 2308,
+   "volume_mm3": 2308.0
+  },
+  {
+   "index": 73,
+   "source_id": 73,
+   "atlas": "Davi130",
+   "acronym": "L.mPoCG",
+   "name": "Middle postcentral gyrus, left",
+   "color": "#d15eb9",
+   "voxels_source_grid": 1929,
+   "volume_mm3": 1929.0
+  },
+  {
+   "index": 74,
+   "source_id": 74,
+   "atlas": "Davi130",
+   "acronym": "R.mPoCG",
+   "name": "Middle postcentral gyrus, right",
+   "color": "#d15eb9",
+   "voxels_source_grid": 1806,
+   "volume_mm3": 1806.0
+  },
+  {
+   "index": 75,
+   "source_id": 75,
+   "atlas": "Davi130",
+   "acronym": "L.iPoCG",
+   "name": "Inferior postcentral gyrus, left",
+   "color": "#49e5d7",
+   "voxels_source_grid": 2031,
+   "volume_mm3": 2031.0
+  },
+  {
+   "index": 76,
+   "source_id": 76,
+   "atlas": "Davi130",
+   "acronym": "R.iPoCG",
+   "name": "Inferior postcentral gyrus, right",
+   "color": "#49e5d7",
+   "voxels_source_grid": 2075,
+   "volume_mm3": 2075.0
+  },
+  {
+   "index": 77,
+   "source_id": 77,
+   "atlas": "Davi130",
+   "acronym": "L.SPL",
+   "name": "Superior parietal lobule, left",
+   "color": "#d1af79",
+   "voxels_source_grid": 5446,
+   "volume_mm3": 5446.0
+  },
+  {
+   "index": 78,
+   "source_id": 78,
+   "atlas": "Davi130",
+   "acronym": "R.SPL",
+   "name": "Superior parietal lobule, right",
+   "color": "#d1af79",
+   "voxels_source_grid": 5362,
+   "volume_mm3": 5362.0
+  },
+  {
+   "index": 79,
+   "source_id": 79,
+   "atlas": "Davi130",
+   "acronym": "L.SMG",
+   "name": "Supramarginal gyrus, left",
+   "color": "#9067e5",
+   "voxels_source_grid": 3847,
+   "volume_mm3": 3847.0
+  },
+  {
+   "index": 80,
+   "source_id": 80,
+   "atlas": "Davi130",
+   "acronym": "R.SMG",
+   "name": "Supramarginal gyrus, right",
+   "color": "#9067e5",
+   "voxels_source_grid": 3893,
+   "volume_mm3": 3893.0
+  },
+  {
+   "index": 81,
+   "source_id": 81,
+   "atlas": "Davi130",
+   "acronym": "L.AnG",
+   "name": "Angular gyrus, left",
+   "color": "#42d147",
+   "voxels_source_grid": 5144,
+   "volume_mm3": 5144.0
+  },
+  {
+   "index": 82,
+   "source_id": 82,
+   "atlas": "Davi130",
+   "acronym": "R.AnG",
+   "name": "Angular gyrus, right",
+   "color": "#42d147",
+   "voxels_source_grid": 4880,
+   "volume_mm3": 4880.0
+  },
+  {
+   "index": 83,
+   "source_id": 83,
+   "atlas": "Davi130",
+   "acronym": "L.PCun",
+   "name": "Precuneus, left",
+   "color": "#e5859d",
+   "voxels_source_grid": 2784,
+   "volume_mm3": 2784.0
+  },
+  {
+   "index": 84,
+   "source_id": 84,
+   "atlas": "Davi130",
+   "acronym": "R.PCun",
+   "name": "Precuneus, right",
+   "color": "#e5859d",
+   "voxels_source_grid": 3062,
+   "volume_mm3": 3062.0
+  },
+  {
+   "index": 85,
+   "source_id": 85,
+   "atlas": "Davi130",
+   "acronym": "L.Cun",
+   "name": "Cuneus, left",
+   "color": "#5e9dd1",
+   "voxels_source_grid": 3798,
+   "volume_mm3": 3798.0
+  },
+  {
+   "index": 86,
+   "source_id": 86,
+   "atlas": "Davi130",
+   "acronym": "R.Cun",
+   "name": "Cuneus, right",
+   "color": "#5e9dd1",
+   "voxels_source_grid": 4088,
+   "volume_mm3": 4088.0
+  },
+  {
+   "index": 87,
+   "source_id": 87,
+   "atlas": "Davi130",
+   "acronym": "L.LG",
+   "name": "Lingual gyrus, left",
+   "color": "#cce549",
+   "voxels_source_grid": 2375,
+   "volume_mm3": 2375.0
+  },
+  {
+   "index": 88,
+   "source_id": 88,
+   "atlas": "Davi130",
+   "acronym": "R.LG",
+   "name": "Lingual gyrus, right",
+   "color": "#cce549",
+   "voxels_source_grid": 2315,
+   "volume_mm3": 2315.0
+  },
+  {
+   "index": 89,
+   "source_id": 89,
+   "atlas": "Davi130",
+   "acronym": "L.Calc",
+   "name": "Calcarine area, left",
+   "color": "#c579d1",
+   "voxels_source_grid": 2973,
+   "volume_mm3": 2973.0
+  },
+  {
+   "index": 90,
+   "source_id": 90,
+   "atlas": "Davi130",
+   "acronym": "R.Calc",
+   "name": "Calcarine area, right",
+   "color": "#c579d1",
+   "voxels_source_grid": 3150,
+   "volume_mm3": 3150.0
+  },
+  {
+   "index": 91,
+   "source_id": 91,
+   "atlas": "Davi130",
+   "acronym": "L.sOG",
+   "name": "Superior occipital gyrus, left",
+   "color": "#67e5b0",
+   "voxels_source_grid": 5400,
+   "volume_mm3": 5400.0
+  },
+  {
+   "index": 92,
+   "source_id": 92,
+   "atlas": "Davi130",
+   "acronym": "R.sOG",
+   "name": "Superior occipital gyrus, right",
+   "color": "#67e5b0",
+   "voxels_source_grid": 5165,
+   "volume_mm3": 5165.0
+  },
+  {
+   "index": 93,
+   "source_id": 93,
+   "atlas": "Davi130",
+   "acronym": "L.mOG",
+   "name": "Middle occipital gyrus, left",
+   "color": "#d16b42",
+   "voxels_source_grid": 3529,
+   "volume_mm3": 3529.0
+  },
+  {
+   "index": 94,
+   "source_id": 94,
+   "atlas": "Davi130",
+   "acronym": "R.mOG",
+   "name": "Middle occipital gyrus, right",
+   "color": "#d16b42",
+   "voxels_source_grid": 3159,
+   "volume_mm3": 3159.0
+  },
+  {
+   "index": 95,
+   "source_id": 95,
+   "atlas": "Davi130",
+   "acronym": "L.iOG",
+   "name": "Inferior occipital gyrus, left",
+   "color": "#8585e5",
+   "voxels_source_grid": 2833,
+   "volume_mm3": 2833.0
+  },
+  {
+   "index": 96,
+   "source_id": 96,
+   "atlas": "Davi130",
+   "acronym": "R.iOG",
+   "name": "Inferior occipital gyrus, right",
+   "color": "#8585e5",
+   "voxels_source_grid": 2850,
+   "volume_mm3": 2850.0
+  },
+  {
+   "index": 97,
+   "source_id": 97,
+   "atlas": "Davi130",
+   "acronym": "L.CN",
+   "name": "Caudate nucleus, left",
+   "color": "#80d15e",
+   "voxels_source_grid": 1509,
+   "volume_mm3": 1509.0
+  },
+  {
+   "index": 98,
+   "source_id": 98,
+   "atlas": "Davi130",
+   "acronym": "R.CN",
+   "name": "Caudate nucleus, right",
+   "color": "#80d15e",
+   "voxels_source_grid": 1534,
+   "volume_mm3": 1534.0
+  },
+  {
+   "index": 99,
+   "source_id": 99,
+   "atlas": "Davi130",
+   "acronym": "L.NA",
+   "name": "Nucleus accumbens, left",
+   "color": "#e549a5",
+   "voxels_source_grid": 437,
+   "volume_mm3": 437.0
+  },
+  {
+   "index": 100,
+   "source_id": 100,
+   "atlas": "Davi130",
+   "acronym": "R.NA",
+   "name": "Nucleus accumbens, right",
+   "color": "#e549a5",
+   "voxels_source_grid": 439,
+   "volume_mm3": 439.0
+  },
+  {
+   "index": 101,
+   "source_id": 101,
+   "atlas": "Davi130",
+   "acronym": "L.BF",
+   "name": "Basal forebrain nuclei, left",
+   "color": "#79c6d1",
+   "voxels_source_grid": 820,
+   "volume_mm3": 820.0
+  },
+  {
+   "index": 102,
+   "source_id": 102,
+   "atlas": "Davi130",
+   "acronym": "R.BF",
+   "name": "Basal forebrain nuclei, right",
+   "color": "#79c6d1",
+   "voxels_source_grid": 917,
+   "volume_mm3": 917.0
+  },
+  {
+   "index": 103,
+   "source_id": 103,
+   "atlas": "Davi130",
+   "acronym": "L.Pu",
+   "name": "Putamen, left",
+   "color": "#e5cf67",
+   "voxels_source_grid": 2636,
+   "volume_mm3": 2636.0
+  },
+  {
+   "index": 104,
+   "source_id": 104,
+   "atlas": "Davi130",
+   "acronym": "R.Pu",
+   "name": "Putamen, right",
+   "color": "#e5cf67",
+   "voxels_source_grid": 2820,
+   "volume_mm3": 2820.0
+  },
+  {
+   "index": 105,
+   "source_id": 105,
+   "atlas": "Davi130",
+   "acronym": "L.GP",
+   "name": "Globus pallidus, left",
+   "color": "#8e42d1",
+   "voxels_source_grid": 697,
+   "volume_mm3": 697.0
+  },
+  {
+   "index": 106,
+   "source_id": 106,
+   "atlas": "Davi130",
+   "acronym": "R.GP",
+   "name": "Globus pallidus, right",
+   "color": "#8e42d1",
+   "voxels_source_grid": 805,
+   "volume_mm3": 805.0
+  },
+  {
+   "index": 107,
+   "source_id": 107,
+   "atlas": "Davi130",
+   "acronym": "L.Th",
+   "name": "Thalamus, left",
+   "color": "#85e59c",
+   "voxels_source_grid": 1780,
+   "volume_mm3": 1780.0
+  },
+  {
+   "index": 108,
+   "source_id": 108,
+   "atlas": "Davi130",
+   "acronym": "R.Th",
+   "name": "Thalamus, right",
+   "color": "#85e59c",
+   "voxels_source_grid": 1784,
+   "volume_mm3": 1784.0
+  },
+  {
+   "index": 109,
+   "source_id": 109,
+   "atlas": "Davi130",
+   "acronym": "L.HTh",
+   "name": "Hypothalamus, left",
+   "color": "#d15e63",
+   "voxels_source_grid": 298,
+   "volume_mm3": 298.0
+  },
+  {
+   "index": 110,
+   "source_id": 110,
+   "atlas": "Davi130",
+   "acronym": "R.HTh",
+   "name": "Hypothalamus, right",
+   "color": "#d15e63",
+   "voxels_source_grid": 300,
+   "volume_mm3": 300.0
+  },
+  {
+   "index": 111,
+   "source_id": 111,
+   "atlas": "Davi130",
+   "acronym": "L.CerIX",
+   "name": "Cerebellum IX, tonsil, left",
+   "color": "#497ee5",
+   "voxels_source_grid": 1462,
+   "volume_mm3": 1462.0
+  },
+  {
+   "index": 112,
+   "source_id": 112,
+   "atlas": "Davi130",
+   "acronym": "R.CerIX",
+   "name": "Cerebellum IX, tonsil, right",
+   "color": "#497ee5",
+   "voxels_source_grid": 1573,
+   "volume_mm3": 1573.0
+  },
+  {
+   "index": 113,
+   "source_id": 113,
+   "atlas": "Davi130",
+   "acronym": "L.CerVIII",
+   "name": "Cerebellum VIIIAB, inferior posterior lobe, PML, left",
+   "color": "#b0d179",
+   "voxels_source_grid": 2412,
+   "volume_mm3": 2412.0
+  },
+  {
+   "index": 114,
+   "source_id": 114,
+   "atlas": "Davi130",
+   "acronym": "R.CerVIII",
+   "name": "Cerebellum VIIIAB, inferior posterior lobe, PML, right",
+   "color": "#b0d179",
+   "voxels_source_grid": 2381,
+   "volume_mm3": 2381.0
+  },
+  {
+   "index": 115,
+   "source_id": 115,
+   "atlas": "Davi130",
+   "acronym": "L.CrusI",
+   "name": "Cerebellum VIIA, superior posterior lobe, crus I of ansiform lobule, left",
+   "color": "#e567dc",
+   "voxels_source_grid": 4833,
+   "volume_mm3": 4833.0
+  },
+  {
+   "index": 116,
+   "source_id": 116,
+   "atlas": "Davi130",
+   "acronym": "R.CrusI",
+   "name": "Cerebellum VIIA, superior posterior lobe, crus I of ansiform lobule, right",
+   "color": "#e567dc",
+   "voxels_source_grid": 5015,
+   "volume_mm3": 5015.0
+  },
+  {
+   "index": 117,
+   "source_id": 117,
+   "atlas": "Davi130",
+   "acronym": "L.CrusII",
+   "name": "Cerebellum VIIA, superior posterior lobe, crus II of ansiform lobule with paramedian 1, left",
+   "color": "#42d1b2",
+   "voxels_source_grid": 4718,
+   "volume_mm3": 4718.0
+  },
+  {
+   "index": 118,
+   "source_id": 118,
+   "atlas": "Davi130",
+   "acronym": "R.CrusII",
+   "name": "Cerebellum VIIA, superior posterior lobe, crus II of ansiform lobule with paramedian 1, right",
+   "color": "#42d1b2",
+   "voxels_source_grid": 4491,
+   "volume_mm3": 4491.0
+  },
+  {
+   "index": 119,
+   "source_id": 119,
+   "atlas": "Davi130",
+   "acronym": "L.CerVI",
+   "name": "Cerebellum VI, superior posterior lobe, left",
+   "color": "#e5b485",
+   "voxels_source_grid": 1975,
+   "volume_mm3": 1975.0
+  },
+  {
+   "index": 120,
+   "source_id": 120,
+   "atlas": "Davi130",
+   "acronym": "R.CerVI",
+   "name": "Cerebellum VI, superior posterior lobe, right",
+   "color": "#e5b485",
+   "voxels_source_grid": 2180,
+   "volume_mm3": 2180.0
+  },
+  {
+   "index": 121,
+   "source_id": 121,
+   "atlas": "Davi130",
+   "acronym": "L.CerVB",
+   "name": "Cerebellum V, anterior lobe B, left",
+   "color": "#745ed1",
+   "voxels_source_grid": 1560,
+   "volume_mm3": 1560.0
+  },
+  {
+   "index": 122,
+   "source_id": 122,
+   "atlas": "Davi130",
+   "acronym": "R.CerVB",
+   "name": "Cerebellum V, anterior lobe B, right",
+   "color": "#745ed1",
+   "voxels_source_grid": 1659,
+   "volume_mm3": 1659.0
+  },
+  {
+   "index": 123,
+   "source_id": 123,
+   "atlas": "Davi130",
+   "acronym": "L.CerVA",
+   "name": "Cerebellum V, anterior lobe A, left",
+   "color": "#57e549",
+   "voxels_source_grid": 1413,
+   "volume_mm3": 1413.0
+  },
+  {
+   "index": 124,
+   "source_id": 124,
+   "atlas": "Davi130",
+   "acronym": "R.CerVA",
+   "name": "Cerebellum V, anterior lobe A, right",
+   "color": "#57e549",
+   "voxels_source_grid": 1496,
+   "volume_mm3": 1496.0
+  },
+  {
+   "index": 125,
+   "source_id": 125,
+   "atlas": "Davi130",
+   "acronym": "L.CerIV",
+   "name": "Cerebellum IV, anterior quadrangulate lobe, left",
+   "color": "#d1799b",
+   "voxels_source_grid": 1259,
+   "volume_mm3": 1259.0
+  },
+  {
+   "index": 126,
+   "source_id": 126,
+   "atlas": "Davi130",
+   "acronym": "R.CerIV",
+   "name": "Cerebellum IV, anterior quadrangulate lobe, right",
+   "color": "#d1799b",
+   "voxels_source_grid": 1364,
+   "volume_mm3": 1364.0
+  },
+  {
+   "index": 127,
+   "source_id": 127,
+   "atlas": "Davi130",
+   "acronym": "L.CerIII",
+   "name": "Cerebellum III, anterior quadrangulate lobe, left",
+   "color": "#67bce5",
+   "voxels_source_grid": 1145,
+   "volume_mm3": 1145.0
+  },
+  {
+   "index": 128,
+   "source_id": 128,
+   "atlas": "Davi130",
+   "acronym": "R.CerIII",
+   "name": "Cerebellum III, anterior quadrangulate lobe, right",
+   "color": "#67bce5",
+   "voxels_source_grid": 1157,
+   "volume_mm3": 1157.0
+  },
+  {
+   "index": 129,
+   "source_id": 129,
+   "atlas": "Davi130",
+   "acronym": "L.CerII",
+   "name": "Cerebellum II, anterior quadrangulate lobe, left",
+   "color": "#ccd142",
+   "voxels_source_grid": 674,
+   "volume_mm3": 674.0
+  },
+  {
+   "index": 130,
+   "source_id": 130,
+   "atlas": "Davi130",
+   "acronym": "R.CerII",
+   "name": "Cerebellum II, anterior quadrangulate lobe, right",
+   "color": "#ccd142",
+   "voxels_source_grid": 792,
+   "volume_mm3": 792.0
+  }
+ ],
+ "meshes": "meshes.json",
+ "mesh_units": "mm",
+ "mesh_note": "Marching-cubes surfaces of the atlas labels on the 1 mm source grid, lightly smoothed and decimated for display.",
+ "provenance": {
+  "dataset": "https://zenodo.org/records/4738619",
+  "licence": "CC BY 4.0",
+  "citation": "Vickery S, Hopkins WD, Sherwood CC, et al. (2020). Chimpanzee brain morphometry utilizing standardized MRI preprocessing and macroanatomical annotations. eLife 9:e60136. doi:10.7554/eLife.60136",
+  "sha256": {
+   "Juna_Chimp_T1_1mm_skull_stripped.nii.gz": "df8524a7b1f900322bb7ac5921d44be27f55b94fc611c7d3333f11a400a4d036",
+   "Davi130_1mm.nii.gz": "3d0081137641efa07a7d691c351e9ab28fa9315c42474dd8e38e22ea8d493560",
+   "Davi130.csv": "fa7ed8c8c9f9dd711889ee72d7c65628474c8d4e671452d851b2db1ff97a476f"
+  }
+ },
+ "processing": [
+  "Source grid 1 mm, cropped to the brain; image and labels otherwise unresampled.",
+  "65 regions in each hemisphere (130 in total), drawn by the authors from visible folds and landmarks of the template.",
+  "Left and right follow the file header and agree with the L and R labels of the atlas.",
+  "Region names are those of the atlas table, with spelling corrected and the hemisphere added. Region colours were assigned for this site and carry no meaning."
+ ],
+ "sizes_bytes": {
+  "image-t1.u8.gz": 438237,
+  "labels.u16.gz": 60760
+ }
+}

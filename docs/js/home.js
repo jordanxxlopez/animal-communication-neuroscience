@@ -5,8 +5,8 @@ import {LiveSpectrogram} from './livespec.js?v=20261113a';
 const PLAY = '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 0l9 5-9 5z" fill="currentColor"/></svg>';
 const STOP = '<svg viewBox="0 0 10 10" aria-hidden="true"><rect width="10" height="10" fill="currentColor"/></svg>';
 // The recording that represents each species on this page; species not listed use their first recording.
-const FEATURE = {'zebra-finch': 'finch-song-B189', 'common-marmoset': 'marmoset-phee_223119', 'egyptian-fruit-bat': 'bat-social6', 'european-starling': 'starling-b1125-1', 'danionella': 'danionella-fig1', 'rhesus-macaque': 'macaque-eight-voices'};
-const ORDER = ['zebra-finch', 'common-marmoset', 'house-mouse', 'egyptian-fruit-bat', 'rhesus-macaque', 'danionella', 'european-starling', 'norway-rat', 'eurasian-blackcap', 'grey-mouse-lemur', 'domestic-cat', 'micklems-mole-rat', 'honeybee'];
+const FEATURE = {'zebra-finch': 'finch-song-B189', 'common-marmoset': 'marmoset-phee_223119', 'egyptian-fruit-bat': 'bat-social6', 'european-starling': 'starling-b1125-1', 'danionella': 'danionella-fig1', 'rhesus-macaque': 'macaque-eight-voices', 'chimpanzee': 'chimp-hoot-jomeo'};
+const ORDER = ['zebra-finch', 'common-marmoset', 'house-mouse', 'egyptian-fruit-bat', 'chimpanzee', 'rhesus-macaque', 'danionella', 'european-starling', 'norway-rat', 'eurasian-blackcap', 'grey-mouse-lemur', 'domestic-cat', 'micklems-mole-rat', 'honeybee'];
 
 const lc = n => /^(Egyptian|Norway|European|Eurasian|Micklem|Ansell|Danionella)/.test(n) ? n : n[0].toLowerCase() + n.slice(1);
 let cleanup = [];

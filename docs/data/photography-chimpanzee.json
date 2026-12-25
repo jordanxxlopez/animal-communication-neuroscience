@@ -1,0 +1,12 @@
+[
+ {
+  "species": "chimpanzee",
+  "asset": "assets/photos/chimpanzee.jpg",
+  "title": "Eastern chimpanzee, Uganda",
+  "page": "https://www.inaturalist.org/observations/127958395",
+  "artist": "Wairambar Rainforest",
+  "licence": "CC BY 4.0",
+  "source_sha256": "8709575449d99ae09155730fbc7ce64e3dc40978dacc822693f77d32f8faf31e",
+  "transformation": "Resized; no other edits"
+ }
+]

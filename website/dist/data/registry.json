@@ -131,5 +131,26 @@
   "url": "https://zenodo.org/records/15297317",
   "licence": "CC BY 4.0",
   "use": "Recordings"
+ },
+ {
+  "species": "chimpanzee",
+  "name": "Juna.Chimp T1 template and Davi130 parcellation",
+  "url": "https://zenodo.org/records/4738619",
+  "licence": "CC BY 4.0",
+  "use": "Brain atlas sections and surfaces"
+ },
+ {
+  "species": "chimpanzee",
+  "name": "Gombe chimpanzee recordings, 1971–73 (Plooij et al.)",
+  "url": "https://zenodo.org/records/4986320",
+  "licence": "CC0 1.0",
+  "use": "Recordings"
+ },
+ {
+  "species": "chimpanzee",
+  "name": "Log of the adult Gombe recordings (Plooij et al.)",
+  "url": "https://zenodo.org/records/4979944",
+  "licence": "CC0 1.0",
+  "use": "Identification of recordings"
  }
 ]

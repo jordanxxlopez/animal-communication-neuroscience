@@ -2,7 +2,7 @@
 // Each summary was written from the open-access full text of the paper it describes (read via PubMed Central,
 // November 2026) and states only what that paper reports. A fact from any other paper carries its own [[reference]].
 // DOIs were checked with Crossref/Scite; none of these papers carries a retraction or editorial notice.
-// The Danionella and macaque summaries were added in December 2026; their DOIs were checked with Crossref.
+// The Danionella, macaque and chimpanzee summaries were added in December 2026; their DOIs were checked with Crossref.
 import {LiveSpectrogram} from './livespec.js?v=20261113a';
 
 export const ARTICLES = [
@@ -233,6 +233,26 @@ export const ARTICLES = [
       'The catch-and-release sequence is a model that combines the videos with the anatomy; the authors describe it as a hypothesis. Decibels in water and in air use different reference levels, so the figure cannot be set directly against sounds heard in air. The study explains how the sound is made and does not test what particular calls mean to other fish.'],
     terms: [['Swim bladder', 'A gas-filled chamber that fish use mainly to control buoyancy.'], ['Pulse', 'One very short sound, here lasting about 2.5 thousandths of a second.'], ['Burst', 'A series of pulses repeated at a steady rate.'], ['Micro-CT', 'X-ray imaging that shows the inside of a small object in three dimensions.']],
     links: [['#atlas/danionella', 'Danionella brain atlas'], ['#recordings/video', 'High-speed video from the study']],
+  },
+  {
+    id: 'chimpanzee-combinations', species: 'chimpanzee', ref: 'leroux2023', year: 2023, journal: 'Nature Communications', sound: 'chimp-waa-bark', soundNote: 'A waa-bark, one of the two calls in the study. This one was recorded at Gombe in 1971–73 and was not used in the experiment.',
+    title: 'Two calls that mean more together',
+    dek: 'Chimpanzees that meet a snake can join an alarm call to a call that brings others. Listeners respond to the pair more strongly than to either call alone.',
+    question: [
+      'In language, words combine into phrases whose meaning comes from their parts. Whether our closest relatives do anything similar with their calls was unclear.',
+      'Chimpanzees give an “alarm-huu” when surprised or frightened. They give a “waa-bark” in situations such as fights and hunts, where it may bring others to help. The two had been heard together near snakes. The question was whether the pair means something to those who hear it.'],
+    method: [
+      'The team worked with a wild community in the Budongo forest in Uganda. In the first part, chimpanzees came across a model snake made with real python skin, and the researchers noted which calls they gave and who joined them.',
+      'In the second part, six adults each heard calls from a hidden loudspeaker: an alarm-huu, a waa-bark, or the two joined with a one-second gap. The pairs were assembled from calls recorded separately, so they could not simply be a third kind of call.'],
+    found: [
+      'The snake drew the combination in 9 of 21 trials. In the other 12, the chimpanzees gave alarm-huus but no waa-barks. Others joined the caller in 10 trials, and in 9 of those the caller had used the combination.',
+      'Listeners looked toward the loudspeaker longest after the combination, longer than the responses to the two single calls added together. In three of the six playbacks of the pair, the listener walked up to the loudspeaker. None did so after a single call.'],
+    matters: [
+      'The authors propose that the pair works like a simple phrase, with a meaning close to “danger, come here” that is built from its two parts. If so, some of the abilities behind syntax may already have been present in the last common ancestor of humans and chimpanzees.'],
+    limits: [
+      'The playback part was small: 15 trials with six animals, five of them male. The study could not tell whether the two calls act as equal parts or whether one changes the strength of the other. Playing the calls in the opposite order would help to separate these ideas.'],
+    terms: [['Alarm-huu', 'A call given when a chimpanzee is surprised or alarmed.'], ['Waa-bark', 'A bark given in fights, hunts and encounters with predators.'], ['Playback experiment', 'Playing recorded sounds to animals to see how they respond.'], ['Syntax', 'The rules by which words or signals combine into larger units.']],
+    links: [['#atlas/chimpanzee', 'Chimpanzee brain atlas'], ['#recordings/chimp-waa-bark', 'Chimpanzee recordings']],
   },
   {
     id: 'macaque-voices', species: 'rhesus-macaque', ref: 'fukushima2015', year: 2015, journal: 'Royal Society Open Science', sound: 'macaque-eight-voices', soundNote: 'One call from each of the eight monkeys in the study, joined by this site with silences between them.',

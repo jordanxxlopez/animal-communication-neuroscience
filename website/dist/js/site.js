@@ -1,12 +1,12 @@
 import {SPECIES as BASE_SPECIES, REFS as BASE_REFS, ATLASES as BASE_ATLASES, REVIEWS, VERDICTS} from './content.js?v=20261117a';
 import {NEWREFS, FINCH_PARTS, FINCH_GROUPS} from './chapters.js?v=20261117a';
-import {MORE_REFS, MORE_SPECIES, MORE_ATLASES, FINCH_SECTIONS, FINCH_FACTS, CHAPTER_PLAN} from './species.js?v=20261224c';
+import {MORE_REFS, MORE_SPECIES, MORE_ATLASES, FINCH_SECTIONS, FINCH_FACTS, CHAPTER_PLAN} from './species.js?v=20261225a';
 import * as charts from './charts.js?v=20261117a';
 import * as M from './models.js?v=20261117a';
-import {renderHome, teardown as homeTeardown} from './home.js?v=20261224b';
-import {ARTICLES, EX_REFS, articleCards, renderIndex as explainedIndex, renderArticle, teardown as exTeardown} from './explained.js?v=20261224b';
+import {renderHome, teardown as homeTeardown} from './home.js?v=20261225a';
+import {ARTICLES, EX_REFS, articleCards, renderIndex as explainedIndex, renderArticle, teardown as exTeardown} from './explained.js?v=20261225a';
 
-const V = '20261224c';
+const V = '20261225a';
 const SPECIES = [...BASE_SPECIES, ...MORE_SPECIES];
 const ATLASES = {...BASE_ATLASES, ...MORE_ATLASES};
 const REFS = {...BASE_REFS, ...NEWREFS, ...MORE_REFS, ...EX_REFS};
@@ -215,7 +215,7 @@ async function speciesPage(id, secId) {
   else {
     const plan = CHAPTER_PLAN[id] || {titles: [], inst: [], facts: []};
     const bird = s.group === 'Songbird', seen = new Set();
-    const AUD = /auditory|(belt|rostral core|rostrotemporal core) region|cochlear|inferior collicul|medial geniculate|superior oliv|lateral lemnisc|trapezoid body|octaval (nucleus|population)|torus semicircularis|field l\b|ovoidalis|nidopallium caudomedial|caudomedial nidopallium|caudal mesopallium|caudomedial mesopallium|high vocal|robust nucleus of the arcopallium|area x\b|cluster n\b/i, AUDA = new Set(['HVC', 'RA', 'LMAN', 'MAN', 'MLd', 'Ov', 'NCM', 'CMM', 'CM']);
+    const AUD = /auditory|transverse temporal|(belt|rostral core|rostrotemporal core) region|cochlear|inferior collicul|medial geniculate|superior oliv|lateral lemnisc|trapezoid body|octaval (nucleus|population)|torus semicircularis|field l\b|ovoidalis|nidopallium caudomedial|caudomedial nidopallium|caudal mesopallium|caudomedial mesopallium|high vocal|robust nucleus of the arcopallium|area x\b|cluster n\b/i, AUDA = new Set(['HVC', 'RA', 'LMAN', 'MAN', 'MLd', 'Ov', 'NCM', 'CMM', 'CM']);
     const aud = (meta?.regions || []).filter(r => (AUD.test(r.name) || (bird && AUDA.has(r.acronym))) && !/, layer /i.test(r.name) && !seen.has(r.name) && seen.add(r.name));
     const brain = () => `<dl class="meta" style="margin-top:.9rem"><dt>Atlas</dt><dd>${esc(meta.title)}</dd><dt>Regions</dt><dd>${meta.regions?.length ? fmt(meta.regions.length) : 'Not delineated'}</dd>${meta.dims ? `<dt>Grid</dt><dd>${meta.dims.join(' × ')}${meta.unit === 'voxel' ? ' voxels' : ` at ${meta.spacing_mm[0]} mm`}</dd>` : ''}<dt>Source</dt><dd>${esc((meta.provenance.citation || '').split('. doi')[0])}</dd><dt>Licence</dt><dd>${esc(meta.provenance.licence)}</dd></dl>
       ${aud.length ? `<h3 class="sub">${bird ? 'Auditory and song-system' : s.group === 'Fish' ? 'Octaval (hearing and balance) and auditory' : 'Auditory'} regions named in this atlas</h3><ul class="reg-links">${aud.slice(0, 16).map(r => `<li><a href="#atlas/${id}?r=${r.index}">${esc(r.name)}</a></li>`).join('')}</ul>${aud.length > 16 ? `<p class="small faint">${aud.length - 16} more in the atlas viewer.</p>` : ''}` : ''}
@@ -400,6 +400,7 @@ async function dataPage() {
       <h2 style="margin-top:1.6rem">Reproducibility</h2><p>Derived files are generated from the original downloads by scripts in the <a href="${GH}">repository</a>. Source URLs and SHA-256 checksums are listed in <a href="${GH}/blob/main/research/sources-2026-11.json">sources-2026-11.json</a>.</p></div></div></div>`;
 }
 const RELEASES = [
+  ['3.5', '25 December 2026', 'Chimpanzee added: MRI template with 130 regions, 22 recordings of wild chimpanzees, a species page and an explained study.'],
   ['3.4', '24 December 2026', 'Rhesus macaque: 29 recordings added, covering grunts, aggressive calls, screams and coos. Micklem’s mole-rat: photograph and sections on hearing and scent added; the related Ansell’s mole-rat atlas is linked where no atlas of the species exists.'],
   ['3.3', '24 December 2026', 'Rhesus macaque added: MRI template with cortical and subcortical atlases (340 regions), four recordings, a species page and an explained study.'],
   ['3.2', '24 December 2026', 'Danionella, a transparent fish, added: brain atlas (207 labels), two recordings, three high-speed and behaviour videos, a species page and an explained study.'],

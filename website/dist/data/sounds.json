@@ -2928,5 +2928,665 @@
    "citation": "Fukushima M, Doyle AM, Mullarkey MP, Mishkin M, Averbeck BB (2015) Distributed acoustic cues for caller identity in macaque vocalization. Royal Society Open Science 2:150432. doi:10.1098/rsos.150432"
   },
   "playback": "One call as segmented by the authors. 0.05 s of silence added before and after. Each call scaled to a common peak level; no filtering."
+ },
+ {
+  "id": "chimp-hoot-jomeo",
+  "species": "chimpanzee",
+  "title": "Pant-hoot, Jomeo",
+  "kind": "Pant-hoots",
+  "files": {
+   "original": "assets/sound/chimpanzee/hoot-jomeo.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/hoot-jomeo.png",
+   "t1": 16.6,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 16.6,
+   "file": "Demo Thesis 3.wav, 21.2–37.8 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163621) reads: “Jomeo panthoot”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-waa-bark",
+  "species": "chimpanzee",
+  "title": "Waa-bark",
+  "kind": "Barks",
+  "files": {
+   "original": "assets/sound/chimpanzee/waa-bark.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/waa-bark.png",
+   "t1": 2.5,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 2.5,
+   "file": "Demo Thesis 3.wav, 1044.9–1047.4 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163646) reads: “waa bark”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-scream-nova",
+  "species": "chimpanzee",
+  "title": "Screams, Nova",
+  "kind": "Screams",
+  "files": {
+   "original": "assets/sound/chimpanzee/scream-nova.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/scream-nova.png",
+   "t1": 14.5,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 14.5,
+   "file": "Demo Thesis 3.wav, 371.5–386 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163634) reads: “Nova screams (rough)”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-coughs-mike",
+  "species": "chimpanzee",
+  "title": "Coughs, Mike",
+  "kind": "Grunts and coughs",
+  "files": {
+   "original": "assets/sound/chimpanzee/coughs-mike.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/coughs-mike.png",
+   "t1": 2.3,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 2.3,
+   "file": "Demo Thesis 3.wav, 481.3–483.6 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163638) reads: “Mike coughs”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-pantbarks-fifi",
+  "species": "chimpanzee",
+  "title": "Pant-barks, Fifi",
+  "kind": "Barks",
+  "files": {
+   "original": "assets/sound/chimpanzee/pantbarks-fifi.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/pantbarks-fifi.png",
+   "t1": 22.0,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 22.0,
+   "file": "Demo Thesis 3.wav, 411–433 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2014.25",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Pusey A (2014) Longitudinal recordings of the vocalizations of immature Gombe chimpanzees for developmental studies. Scientific Data 1:140025. doi:10.1038/sdata.2014.25"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163635) reads: “Fifi pantbarks, Freud uh's”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-squeaks-nova",
+  "species": "chimpanzee",
+  "title": "Squeaks, Nova",
+  "kind": "Screams",
+  "files": {
+   "original": "assets/sound/chimpanzee/squeaks-nova.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/squeaks-nova.png",
+   "t1": 4.7,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 4.7,
+   "file": "Demo Thesis 3.wav, 521.9–526.6 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163640) reads: “Nova squeaks”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-hoots-group",
+  "species": "chimpanzee",
+  "title": "Group hooting together",
+  "kind": "Pant-hoots",
+  "files": {
+   "original": "assets/sound/chimpanzee/hoots-group.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/hoots-group.png",
+   "t1": 6.4,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 6.4,
+   "file": "Demo Thesis 2.wav, 1165.4–1171.8 s",
+   "sha256": "285873e260e1103cb12c8a4184caa7a4ff2488a13e3c9a1962fae0a171f9cef8",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163610) reads: “General group hoots (simultaneously)”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-lipsmacking",
+  "species": "chimpanzee",
+  "title": "Lip-smacking",
+  "kind": "Lip-smacking",
+  "files": {
+   "original": "assets/sound/chimpanzee/lipsmacking.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/lipsmacking.png",
+   "t1": 12.0,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 12.0,
+   "file": "Demo Thesis 3.wav, 770–782 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163644) reads: “lipsmacking and teethclapping”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-hoot-humphrey",
+  "species": "chimpanzee",
+  "title": "Pant-hoot, Humphrey",
+  "kind": "Pant-hoots",
+  "files": {
+   "original": "assets/sound/chimpanzee/hoot-humphrey.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/hoot-humphrey.png",
+   "t1": 17.0,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 17.0,
+   "file": "Demo Thesis 3.wav, 55.6–72.6 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163623) reads: “Humphrey panthoot”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-hoot-charlie",
+  "species": "chimpanzee",
+  "title": "Pant-hoot, Charlie",
+  "kind": "Pant-hoots",
+  "files": {
+   "original": "assets/sound/chimpanzee/hoot-charlie.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/hoot-charlie.png",
+   "t1": 13.4,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 13.4,
+   "file": "Demo Thesis 3.wav, 119.8–133.2 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163626) reads: “Charlie panthoot”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-hoot-figan-1",
+  "species": "chimpanzee",
+  "title": "Pant-hoot 1, Figan",
+  "kind": "Pant-hoots",
+  "files": {
+   "original": "assets/sound/chimpanzee/hoot-figan-1.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/hoot-figan-1.png",
+   "t1": 8.9,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 8.9,
+   "file": "Demo Thesis 3.wav, 43–51.9 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163622) reads: “FG panthoot”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-hoot-figan-2",
+  "species": "chimpanzee",
+  "title": "Pant-hoot 2, Figan",
+  "kind": "Pant-hoots",
+  "files": {
+   "original": "assets/sound/chimpanzee/hoot-figan-2.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/hoot-figan-2.png",
+   "t1": 16.0,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 16.0,
+   "file": "Demo Thesis 3.wav, 138.4–154.4 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163627) reads: “Figan panthoot”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-hoot-pair",
+  "species": "chimpanzee",
+  "title": "Pant-hoot, two callers",
+  "kind": "Pant-hoots",
+  "files": {
+   "original": "assets/sound/chimpanzee/hoot-pair.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/hoot-pair.png",
+   "t1": 20.8,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 20.8,
+   "file": "Demo Thesis 3.wav, 172.6–193.4 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2014.25",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Pusey A (2014) Longitudinal recordings of the vocalizations of immature Gombe chimpanzees for developmental studies. Scientific Data 1:140025. doi:10.1038/sdata.2014.25"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163628) reads: “Pallas+Plato panthoot”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-hoot-plato",
+  "species": "chimpanzee",
+  "title": "Pant-hoot, young Plato",
+  "kind": "Pant-hoots",
+  "files": {
+   "original": "assets/sound/chimpanzee/hoot-plato.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/hoot-plato.png",
+   "t1": 9.6,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 9.6,
+   "file": "Demo Thesis 3.wav, 205–214.6 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2014.25",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Pusey A (2014) Longitudinal recordings of the vocalizations of immature Gombe chimpanzees for developmental studies. Scientific Data 1:140025. doi:10.1038/sdata.2014.25"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163629) reads: “Plato panthoot”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-scream-pallas",
+  "species": "chimpanzee",
+  "title": "Screams, Pallas",
+  "kind": "Screams",
+  "files": {
+   "original": "assets/sound/chimpanzee/scream-pallas.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/scream-pallas.png",
+   "t1": 5.4,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 5.4,
+   "file": "Demo Thesis 3.wav, 357.2–362.6 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163633) reads: “Pallas screams, screams (glottal), crying”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-scream-fifi",
+  "species": "chimpanzee",
+  "title": "Scream, squeaks, Fifi",
+  "kind": "Screams",
+  "files": {
+   "original": "assets/sound/chimpanzee/scream-fifi.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/scream-fifi.png",
+   "t1": 6.1,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 6.1,
+   "file": "Demo Thesis 3.wav, 492.2–498.3 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163639) reads: “Fifi scream, squeaks, silence,”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-squeaks-nova-2",
+  "species": "chimpanzee",
+  "title": "Squeaks 2, Nova",
+  "kind": "Screams",
+  "files": {
+   "original": "assets/sound/chimpanzee/squeaks-nova-2.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/squeaks-nova-2.png",
+   "t1": 13.2,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 13.2,
+   "file": "Demo Thesis 3.wav, 654.4–667.6 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163641) reads: “Nova squeaks”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-pantbarks",
+  "species": "chimpanzee",
+  "title": "Pant-barks",
+  "kind": "Barks",
+  "files": {
+   "original": "assets/sound/chimpanzee/pantbarks.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/pantbarks.png",
+   "t1": 6.6,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 6.6,
+   "file": "Demo Thesis 2.wav, 1274–1280.6 s",
+   "sha256": "285873e260e1103cb12c8a4184caa7a4ff2488a13e3c9a1962fae0a171f9cef8",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163613) reads: “Pantbarking”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-barks-flo-flint",
+  "species": "chimpanzee",
+  "title": "Barks, Flo and Flint",
+  "kind": "Barks",
+  "files": {
+   "original": "assets/sound/chimpanzee/barks-flo-flint.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/barks-flo-flint.png",
+   "t1": 3.0,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 3.0,
+   "file": "Demo Thesis 3.wav, 1032.6–1035.6 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2014.25",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Pusey A (2014) Longitudinal recordings of the vocalizations of immature Gombe chimpanzees for developmental studies. Scientific Data 1:140025. doi:10.1038/sdata.2014.25"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163645) reads: “Flo and Flint coughs and barks”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-rough-grunts",
+  "species": "chimpanzee",
+  "title": "Rough grunts",
+  "kind": "Grunts and coughs",
+  "files": {
+   "original": "assets/sound/chimpanzee/rough-grunts.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/rough-grunts.png",
+   "t1": 1.8,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 1.8,
+   "file": "Demo Thesis 3.wav, 459.2–461 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163636) reads: “Unidentified individual grunts (rough)”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-rough-grunts-winkle",
+  "species": "chimpanzee",
+  "title": "Rough grunts, Winkle",
+  "kind": "Grunts and coughs",
+  "files": {
+   "original": "assets/sound/chimpanzee/rough-grunts-winkle.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/rough-grunts-winkle.png",
+   "t1": 3.0,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 1024,
+   "hop": 256,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 3.0,
+   "file": "Demo Thesis 3.wav, 471.4–474.4 s",
+   "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+   "doi": "10.1038/sdata.2015.27",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Wilson ML, Pusey A (2015) An archive of longitudinal recordings of the vocalizations of adult Gombe chimpanzees. Scientific Data 2:150027. doi:10.1038/sdata.2015.27"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163637) reads: “Winkle grunts (rough)”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
+ },
+ {
+  "id": "chimp-coughs-fifi",
+  "species": "chimpanzee",
+  "title": "Coughs, Fifi",
+  "kind": "Grunts and coughs",
+  "files": {
+   "original": "assets/sound/chimpanzee/coughs-fifi.wav"
+  },
+  "spectrogram": {
+   "file": "assets/sound/chimpanzee/coughs-fifi.png",
+   "t1": 5.2,
+   "f0": 0.0,
+   "f1": 6000.0,
+   "db_range": 60,
+   "nperseg": 2048,
+   "hop": 512,
+   "window": "hann"
+  },
+  "source": {
+   "sample_rate": 48000,
+   "duration_s": 5.2,
+   "file": "Demo Thesis 2.wav, 84–89.2 s",
+   "sha256": "285873e260e1103cb12c8a4184caa7a4ff2488a13e3c9a1962fae0a171f9cef8",
+   "doi": "10.1038/sdata.2014.25",
+   "url": "https://zenodo.org/records/4986320",
+   "licence": "CC0 1.0",
+   "citation": "Plooij FX, van de Rijt-Plooij H, Fischer M, Pusey A (2014) Longitudinal recordings of the vocalizations of immature Gombe chimpanzees for developmental studies. Scientific Data 1:140025. doi:10.1038/sdata.2014.25"
+  },
+  "playback": "Wild chimpanzees at Gombe, Tanzania, 1971–73. The archive’s log for this clip (Macaulay Library 163602) reads: “Fifi coughs”. Cut from the archive’s demonstration tape, resampled from 96 to 48 kHz, filtered to remove rumble below 50 Hz and scaled to a common peak level."
  }
 ]

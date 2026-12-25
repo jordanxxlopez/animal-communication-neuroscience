@@ -1,0 +1,58 @@
+[
+ {
+  "path": "data/raw/chimpanzee/Juna_Chimp_T1_1mm_skull_stripped.nii.gz",
+  "url": "https://zenodo.org/api/records/4738619/files/Juna_Chimp_T1_1mm_skull_stripped.nii.gz/content",
+  "bytes": 455245,
+  "sha256": "df8524a7b1f900322bb7ac5921d44be27f55b94fc611c7d3333f11a400a4d036",
+  "licence": "CC BY 4.0"
+ },
+ {
+  "path": "data/raw/chimpanzee/Davi130_1mm.nii.gz",
+  "url": "https://zenodo.org/api/records/4738619/files/Davi130_1mm.nii.gz/content",
+  "bytes": 88342,
+  "sha256": "3d0081137641efa07a7d691c351e9ab28fa9315c42474dd8e38e22ea8d493560",
+  "licence": "CC BY 4.0"
+ },
+ {
+  "path": "data/raw/chimpanzee/Davi130.csv",
+  "url": "https://zenodo.org/api/records/4738619/files/Davi130.csv/content",
+  "bytes": 7247,
+  "sha256": "fa7ed8c8c9f9dd711889ee72d7c65628474c8d4e671452d851b2db1ff97a476f",
+  "licence": "CC BY 4.0"
+ },
+ {
+  "path": "data/raw/chimpanzee/DemoThesis2.wav",
+  "url": "https://zenodo.org/api/records/4986320/files/Demo%20Thesis%202.wav/content",
+  "bytes": 390495214,
+  "sha256": "285873e260e1103cb12c8a4184caa7a4ff2488a13e3c9a1962fae0a171f9cef8",
+  "licence": "CC0 1.0"
+ },
+ {
+  "path": "data/raw/chimpanzee/DemoThesis3.wav",
+  "url": "https://zenodo.org/api/records/4986320/files/Demo%20Thesis%203.wav/content",
+  "bytes": 329009284,
+  "sha256": "39a3bf90d86405ab13f2ba874a95c94068fb63bf8ac919b61ca3d3bf9bb44254",
+  "licence": "CC0 1.0"
+ },
+ {
+  "path": "data/raw/chimpanzee/infants_v2.xlsx",
+  "url": "https://zenodo.org/api/records/4986320/files/All%20Infants_3July2014final_v2.xlsx/content",
+  "bytes": 544534,
+  "sha256": "16e914c5f065d624c01758de7188e089a2f8887f6610e1afab1867daff0754b1",
+  "licence": "CC0 1.0"
+ },
+ {
+  "path": "data/raw/chimpanzee/AdultDirSounds.xls",
+  "url": "https://zenodo.org/api/records/4979944/files/AdultDirSounds11Dec14Final.xls/content",
+  "bytes": 561664,
+  "sha256": "63e7a7af6083b038306ed3bbacfb43cd6a09958c41c134837c44fc9cf9e4f795",
+  "licence": "CC0 1.0"
+ },
+ {
+  "path": "data/raw/chimpanzee/217300479.jpg",
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217300479/original.jpg",
+  "bytes": 238756,
+  "sha256": "8709575449d99ae09155730fbc7ce64e3dc40978dacc822693f77d32f8faf31e",
+  "licence": "CC BY 4.0"
+ }
+]
